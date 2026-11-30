@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T14:00:57.453Z",
+ "generatedAt": "2026-11-30T15:15:44.153Z",
  "articles": [
   {
    "title": "Security of EU electricity supply – 2026 Monitoring Report",
@@ -41,16 +41,6 @@
    "source": "The Guardian",
    "author": "Bill McGuire",
    "image": "https://i.guim.co.uk/img/media/904f33806851828efac1427076be27ed5ae9a1dd/580_0_4706_3765/master/4706.jpg?width=700&quality=85&auto=format&fit=max&s=80ccfce85a06da474b64a3be68026ae9",
-   "origin": "The Guardian · Opinion"
-  },
-  {
-   "title": "How many more ‘landmark’ reforms of benefits for disabled people are we expected to take?",
-   "summary": "The Timms review will be yet another trial for Pip claimants – where fixing welfare costs is brutally framed as a means of reducing stress on taxpayers",
-   "link": "https://www.theguardian.com/commentisfree/2026/nov/23/landmark-reforms-benefits-disabled-people-timms-review-pip",
-   "date": "2026-11-23T15:07:03.000Z",
-   "source": "The Guardian",
-   "author": "Frances Ryan",
-   "image": "https://i.guim.co.uk/img/media/f45df924b4b1addc71cf263507b873a6a621aaf2/773_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=799f53435eab257327f8e8d49aff8ff5",
    "origin": "The Guardian · Opinion"
   },
   {
@@ -321,6 +311,16 @@
    "origin": "The Guardian · Opinion"
   },
   {
+   "title": "Should we listen to disgraced public figures?",
+   "summary": "Explanation is not exoneration",
+   "link": "https://unherd.com/2026/11/should-we-listen-to-huw-edwards/?edition=us",
+   "date": "2026-11-30T00:02:21.000Z",
+   "source": "UnHerd",
+   "author": "Sarah Ditum",
+   "image": "https://unherd.com/wp-content/uploads/2026/11/GettyImages-150227954.jpg?w=300",
+   "origin": "UnHerd"
+  },
+  {
    "title": "Should we listen to Huw Edwards?",
    "summary": "Explanation is not exoneration",
    "link": "https://unherd.com/2026/11/should-we-listen-to-huw-edwards/",
@@ -453,7 +453,7 @@
   {
    "title": "Why do feminists defend fetishists?",
    "summary": "BDSM endangers fragile women",
-   "link": "https://unherd.com/2026/11/why-do-feminists-defend-fetishists/",
+   "link": "https://unherd.com/2026/11/why-do-feminists-defend-fetishists/?edition=us",
    "date": "2026-11-26T00:02:33.000Z",
    "source": "UnHerd",
    "author": "Poppy Sowerby",
@@ -499,17 +499,6 @@
    "image": "https://dl6pgk4f88hky.cloudfront.net/2026/11/25/monawebimage-800x418.jpg?1795632142",
    "imgChecked": true,
    "origin": "New Statesman"
-  },
-  {
-   "title": "UK Energy Bills Set to Soar 26% as Iran War Drives Up Gas Prices",
-   "summary": "Energy bills for households across Britain are set to rocket from the start of next year, in a further blow to households struggling with the cost of living. Bills will surge by 26 per cent from 1 January, energy regulator Ofgem has confirmed. Ofgem said the energy price cap will rise from £1,723…",
-   "link": "https://oilprice.com/Energy/Energy-General/UK-Energy-Bills-Set-to-Soar-26-as-Iran-War-Drives-Up-Gas-Prices.html",
-   "date": "2026-11-25T15:00:00.000Z",
-   "source": "OilPrice.com",
-   "author": "OilPrice.com",
-   "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-25_pvdnvt3qy6.jpg",
-   "imgChecked": true,
-   "origin": "OilPrice.com"
   },
   {
    "title": "What Does the ICJ Ruling Mean for Myanmar?",
@@ -648,6 +637,35 @@
    "origin": "New Statesman"
   },
   {
+   "title": "La democracia funciona: España elige el cambio con una participación histórica",
+   "summary": "El 29-N se resume en una palabra: “cambio”. En el foco de la campaña electoral, en la forma de acercarse a los votantes, en la postura que toman los partidos. Y, sobre todo, el cambio elegido por los españoles en las urnas.",
+   "link": "https://theconversation.com/la-democracia-funciona-espana-elige-el-cambio-con-una-participacion-historica-297465",
+   "date": "2026-11-30T14:04:08.000Z",
+   "source": "The Conversation España",
+   "image": "https://images.theconversation.com/files/775045/original/file-20261130-62-zltuih.jpg?ixlib=rb-4.1.1&rect=125%2C0%2C1350%2C900&q=45&auto=format&w=1050&h=700&fit=crop",
+   "origin": "The Conversation España"
+  },
+  {
+   "title": "In Spain, we’ve just called an end to eight years of progress. And it feels like a sad step back in time",
+   "summary": "Defeat for Pedro Sánchez’s government means the unravelling of policies that made Spain a better place to live and an outlier in Europe As a Spaniard born a few months after the first free election in the post-Franco era, it’s hard not to feel that this latest election outcome is a sad step…",
+   "link": "https://www.theguardian.com/commentisfree/2026/nov/30/spain-elections-ending-eight-years-of-progress-pedro-sanchez",
+   "date": "2026-11-30T14:02:09.000Z",
+   "source": "The Guardian",
+   "author": "María Ramírez",
+   "image": "https://i.guim.co.uk/img/media/8837ca6fa087010f587fca854792ad42471c8e6b/820_0_4100_3280/master/4100.jpg?width=700&quality=85&auto=format&fit=max&s=e9440d924d2999fb5448da2a818de91f",
+   "origin": "The Guardian · Opinion"
+  },
+  {
+   "title": "A patient’s daughter thanked me for not ‘writing off’ her mother due to old age. The revelation stunned me",
+   "summary": "In a society obsessed with longevity, it’s ironic that we have not worked out how to live with the consequences of older age On a busy morning, my secretary brings in a gift. The person who delivered it, she explains, did not want to interrupt my day. As someone who struggles with the aesthetics of…",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/01/daughters-revelation-stunned-me-elderly-patient-old-age-health",
+   "date": "2026-11-30T14:00:56.000Z",
+   "source": "The Guardian",
+   "author": "Ranjana Srivastava",
+   "image": "https://i.guim.co.uk/img/media/cb9d98c7d6af56a8ddc942e7ca0ecbd07ab9f309/1085_476_4128_3302/master/4128.jpg?width=700&quality=85&auto=format&fit=max&s=a6e15618ca730088d0820fd0594bdc61",
+   "origin": "The Guardian · Opinion"
+  },
+  {
    "title": "Ignore the excuses: Channel 4’s Huw Edwards documentary is about self-pity and ratings",
    "summary": "Getting inside the head of a man on the sex offenders’ register is one thing – but it is quite another when he’s trying to justify his crimes and promote himself Have you ever wondered what goes through the mind of a sex offender? What made them the way they are, or how they justify their crimes to…",
    "link": "https://www.theguardian.com/commentisfree/2026/nov/30/huw-edwards-documentary-channel-4-ratings",
@@ -668,7 +686,7 @@
   },
   {
    "title": "Sánchez se va, ¿se queda el 'sanchismo'?",
-   "summary": "No cabe duda de que Sánchez es una figura que tendría mucho que aportar en el debate sobre lo que se viene encima para España y para el socialismo. Lo que está por ver es qué PSOE surge tras las elecciones de mayo y, sobre todo, tras la elección del nuevo líder. Si lo que vamos a presenciar es una…",
+   "summary": "No cabe duda de que Sánchez es una figura que tendría mucho que aportar en el debate sobre lo que se vien para España y para el socialismo. Lo que está por ver es qué PSOE surge tras las elecciones de mayo próximo y, sobre todo, tras la elección del nuevo líder. Si lo que vamos a presenciar es una…",
    "link": "https://www.eldiario.es/opinion/zona-critica/sanchez-queda-sanchismo_129_13705492.html",
    "date": "2026-11-30T12:48:52.000Z",
    "source": "elDiario.es",
@@ -706,6 +724,16 @@
    "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/transmission-towers-close.jpg",
    "imgChecked": true,
    "origin": "pv magazine"
+  },
+  {
+   "title": "I Paesi che riconoscono la Palestina ora protestano perché non si vota",
+   "summary": "Da vent’anni l’Autorità palestinese rinvia le elezioni e Mahmoud Abbas resta al potere ben oltre la scadenza del suo mandato L'articolo I Paesi che riconoscono la Palestina ora protestano perché non si vota proviene da Linkiesta.it .",
+   "link": "https://www.linkiesta.it/2026/11/palestina-voto-elezioni-abbas/",
+   "date": "2026-11-30T11:05:47.000Z",
+   "source": "Linkiesta",
+   "author": "Marco Taradash",
+   "image": "https://www.linkiesta.it/wp-content/uploads/2026/11/24838517-small.jpg?x59767",
+   "origin": "Linkiesta"
   },
   {
    "title": "Perché soltanto chi muore è libero",
@@ -862,7 +890,7 @@
   {
    "title": "How evangelicals crashed the GOP",
    "summary": "Republicans must demote them to survive",
-   "link": "https://unherd.com/2026/11/how-evangelicals-crashed-the-gop/",
+   "link": "https://unherd.com/2026/11/how-evangelicals-crashed-the-gop/?edition=us",
    "date": "2026-11-30T00:15:24.000Z",
    "source": "UnHerd",
    "author": "Michael Lind",
@@ -1338,7 +1366,7 @@
   {
    "title": "The case for an English Republic",
    "summary": "What happens after the break-up of the UK?",
-   "link": "https://unherd.com/2026/11/the-case-for-an-english-republic/",
+   "link": "https://unherd.com/2026/11/the-case-for-an-english-republic/?edition=us",
    "date": "2026-11-27T00:00:37.000Z",
    "source": "UnHerd",
    "author": "Alex Niven",
@@ -1827,9 +1855,9 @@
    "origin": "The Conversation · Energy"
   },
   {
-   "title": "Why punk is bollocks",
+   "title": "Why punk is trash",
    "summary": "True rebels should become monks",
-   "link": "https://unherd.com/2026/11/why-punk-is-bollocks/",
+   "link": "https://unherd.com/2026/11/why-punk-is-bollocks/?edition=us",
    "date": "2026-11-25T00:03:00.000Z",
    "source": "UnHerd",
    "author": "Lias Saoudi",
@@ -1837,9 +1865,9 @@
    "origin": "UnHerd"
   },
   {
-   "title": "Why punk is trash",
+   "title": "Why punk is bollocks",
    "summary": "True rebels should become monks",
-   "link": "https://unherd.com/2026/11/why-punk-is-bollocks/?edition=us",
+   "link": "https://unherd.com/2026/11/why-punk-is-bollocks/",
    "date": "2026-11-25T00:03:00.000Z",
    "source": "UnHerd",
    "author": "Lias Saoudi",
@@ -2086,16 +2114,6 @@
    "author": "Nadia Khomami",
    "image": "https://i.guim.co.uk/img/media/6738d67405d622c14f288982b7fcf41aea4e2f99/427_0_4265_3412/master/4265.jpg?width=700&quality=85&auto=format&fit=max&s=2502e234b7530255f768b284a01dee76",
    "origin": "The Guardian · Opinion"
-  },
-  {
-   "title": "Democrats’ tantalizing dream of a Blue Utah",
-   "summary": "If someone asked which shift or flip was most surprising in this year’s blue tsunami, you might be hard-pressed to choose. Kansas elected its first Democratic senator in nearly a century. Republicans lost every statewide race in Texas. With Democrats winning in South Carolina and Mississippi…",
-   "link": "https://www.vox.com/politics/511625/utah-election-blue-democrat-battleground-mormon-lds-mike-lee-tsunami-latter-day",
-   "date": "2026-11-23T14:45:00.000Z",
-   "source": "Vox",
-   "author": "Christian Paz",
-   "image": "https://platform.vox.com/wp-content/uploads/sites/2/2026/11/gettyimages-2294034895.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "origin": "Vox"
   },
   {
    "title": "We must speed up delivery of invisible infrastructure",
@@ -2717,6 +2735,16 @@
    "source": "Deutschlandfunk",
    "image": "https://bilder.deutschlandfunk.de/5a/5d/89/85/5a5d8985-6e98-4785-b95f-2256a0a92f82/bundeswehr-im-klassenzimmer-100-1920x1920.jpg",
    "origin": "Deutschlandfunk · Hintergrund"
+  },
+  {
+   "title": "The Guardian view on pharmacy closures in England: jeopardising plans for a neighbourhood health service",
+   "summary": "The closure of local chemists in England is a loss for patients and an indictment of short-sighted budget cuts Pharmacists reduce pressure on GP surgeries, improve people’s health and identify the warning signs of serious conditions. In England, about 1,200 local chemists have closed since 2017…",
+   "link": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-pharmacy-closures-in-england-jeopardising-plans-for-a-neighbourhood-health-service",
+   "date": "2026-11-29T17:30:14.000Z",
+   "source": "The Guardian",
+   "author": "Editorial",
+   "image": "https://i.guim.co.uk/img/media/c38e9786a452b342bb695fa9b0704dff37e25009/127_0_2747_2198/master/2747.jpg?width=700&quality=85&auto=format&fit=max&s=ce6544c7d41ad75499d878c4668fcc95",
+   "origin": "The Guardian · Editorials"
   },
   {
    "title": "In Israele sono già falliti i negoziati per un governo di unità nazionale",
@@ -4553,22 +4581,6 @@
    "origin": "Carbon Brief"
   },
   {
-   "title": "Burnham's unhappy New Year: Labour accused of making energy crisis WORSE with EU deal as Britons face £443 bill hike in January - wiping out token Government help",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa2tISVdhMENEa1BwWFdnVlBnQTF6VXBMdFdFTTRwQVl6ODJnTTZtUThjSmYyZHZjSkdSdXhnSFgxX3BsT1lOeWh3Qk1HdXJjYVYyQXBJQWxPS084clRaRHcyVGJpQ01ZVjRCTXN1cWhFODRXUU9DT3NWZ0xlamZSZlNLTVRqOHRYR1pyS21hUTFBOHJZWUtJU1p0b1V3aEVWcFYyTdIBqgFBVV95cUxQUUVQOXJ1WXd1STBYWXNtLURaLTBMaW5xRXlWRURIQkdQUDlVdmpGbGxrUldHWENsV2VUZXFPSVpmR1pkd01XdUtrWFRiamdmTjRQTkMxUGpYTU52cU13QW95TjhnRjdUR1dreDVUMkhSdncyQ0RTM0wzQ1hPLWZCRmNDZEllZ2pvcmNMd0pYNHhCQ2prNXlTdkVQcmY0XzdUMTRnRVMzTUZYQQ?oc=5",
-   "date": "2026-11-25T15:06:36.000Z",
-   "source": "This is Money",
-   "origin": "Google News · Energy"
-  },
-  {
-   "title": "La Corea del Nord ha espulso uno degli ultimi diplomatici europei",
-   "summary": "Il capo dell'ufficio svizzero: c'entra l'accusa di ospitare bambini ucraini rapiti dai russi, ma non solo",
-   "link": "https://www.ilpost.it/2026/11/25/corea-del-nord-svizzera/",
-   "date": "2026-11-25T14:45:08.000Z",
-   "source": "Il Post",
-   "origin": "Il Post"
-  },
-  {
    "title": "La CE amplía hasta junio la flexibilidad que permite a los 27 compensar el sobrecoste energético por Ormuz",
    "summary": "La CE prorroga hasta junio el marco de ayudas estatales que da flexibilidad a los gobiernos para compensar el impacto económico de la crisis en el Estrecho de Ormuz.",
    "link": "https://elperiodicodelaenergia.com/la-ce-amplia-hasta-junio-la-flexibilidad-que-permite-a-los-27-compensar-el-sobrecoste-energetico-por-ormuz/",
@@ -4759,33 +4771,6 @@
    "source": "Rivista Energia",
    "image": "https://www.rivistaenergia.it/wp-content/uploads/2026/11/copertina-web.jpg",
    "origin": "Rivista Energia"
-  },
-  {
-   "title": "BESS, PTS: 2 punti in più sui titoli di Stato fanno salire costo del capitale da 12,1% al 14,6% per progetti merchant",
-   "summary": "\"Il messaggio principale è che ridurre il rischio costa meno che pagarlo. Alcune misure, come pubblicare dati e dare un calendario certo delle aste, si possono avviare in pochi mesi e a costo contenuto\", ha detto Paolo Verna, partner di PTS, a pv magazine Italia .",
-   "link": "https://www.pv-magazine.it/2026/11/24/bess-pts-2-punti-in-piu-sui-titoli-di-stato-fanno-salire-costo-del-capitale-da-121-al-146-per-progetti-merchant/",
-   "date": "2026-11-24T14:44:00.000Z",
-   "source": "pv magazine Italia",
-   "author": "Sergio Matalucci",
-   "origin": "pv magazine Italia"
-  },
-  {
-   "title": "Il problema dell’Europa è la “povertà dei trasporti”. Perché è esplosa la protesta sul carburante",
-   "summary": "Le proteste contro il caro carburanti in Italia e in Francia hanno rilevato soprattutto una povertà dei trasporti, più che una rivolta contro le politiche climatiche. Servono aiuti che proteggano i più esposti senza compromettere la transizione",
-   "link": "https://www.repubblica.it/economia/2026/11/24/news/il_problema_dell_europa_e_la_poverta_dei_trasporti_perche_e_esplosa_la_protesta_sul_carburante-425746633/?rss",
-   "date": "2026-11-24T14:43:41.000Z",
-   "source": "la Repubblica",
-   "image": "https://www.repstatic.it/content/nazionale/img/2026/11/24/154329654-a7479a6d-91b2-43c8-89be-505146e6f783.jpg",
-   "origin": "la Repubblica · Economia"
-  },
-  {
-   "title": "Irán teme un duro invierno de apagones, escasez de gas y parálisis industrial",
-   "summary": "Irán se enfrenta a un invierno con un déficit energético agravado por los ataques de Estados Unidos e Israel contra instalaciones energéticas.",
-   "link": "https://elperiodicodelaenergia.com/iran-teme-un-duro-invierno-de-apagones-escasez-de-gas-y-paralisis-industrial/",
-   "date": "2026-11-24T14:41:00.000Z",
-   "source": "El Periódico de la Energía",
-   "image": "https://cdn.elperiodicodelaenergia.com/2026/07/6a5f85bee558868b53e1ea29.jpg",
-   "origin": "El Periódico de la Energía"
   },
   {
    "title": "Is a Financial-Market Reckoning Imminent?",
@@ -5040,6 +5025,84 @@
    "origin": "New Statesman"
   },
   {
+   "title": "Dangote Refinery IPO Raises $2 Billion Amid Strong Interest",
+   "summary": "Dangote Petroleum Refinery and Petrochemicals will start trading on the Nigeria stock exchange on Tuesday after raising $2 billion in Africa’s biggest IPO The Dangote refinery on Monday announced it had increased the share sale by 30%, exercising the so-called greenshoe option, due to the strong…",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-IPO-Raises-2-Billion-Amid-Strong-Interest.html",
+   "date": "2026-11-30T14:30:00.000Z",
+   "source": "OilPrice.com",
+   "author": "Charles Kennedy",
+   "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-11-30_cgpvf2jws6.jpg",
+   "imgChecked": true,
+   "origin": "OilPrice.com"
+  },
+  {
+   "title": "Israel: Netanjahu wird alles versuchen, um das Blatt noch zu wenden",
+   "summary": "Rivale Gadi Eisenkot soll zwar eine Regierung bilden, doch ob das gelingt, ist keineswegs sicher. Und das politische Genie des geschäftsführenden Ministerpräsidenten ist berüchtigt.",
+   "link": "https://www.sueddeutsche.de/meinung/israel-benjamin-netanjahu-optionen-macht-eisenkot-kommentar-li.3588158",
+   "date": "2026-11-30T14:26:35.000Z",
+   "source": "Süddeutsche Zeitung",
+   "author": "Kristiana Ludwig",
+   "image": "https://www.sueddeutsche.de/2026/11/30/4874c0f1-c2ec-47bd-8f19-1d26cdf30491.jpg?rect=222%2C0%2C3556%2C2667&width=1000&fm=jpg&q=60",
+   "origin": "Süddeutsche Zeitung · Meinung"
+  },
+  {
+   "title": "Scharfer Protest gegen eine rechtsextreme Landesregierung ist geboten",
+   "summary": "Dass auch die SPD-Fraktion gegen die extrem Rechten in Magdeburg auf die Straße geht, ist ein ungewöhnliches Signal – aber eins, das auch ihr Koalitionspartner im Bund dringend hören muss",
+   "link": "https://www.fr.de/meinung/kommentare/scharfer-protest-gegen-eine-rechtsextreme-landesregierung-ist-geboten-94615344.html",
+   "date": "2026-11-30T14:17:40.000Z",
+   "source": "Frankfurter Rundschau",
+   "author": "Pitt von Bebenburg",
+   "image": "https://www.fr.de/assets/images/45/70/45070402-19-11-2026-politik-sitzung-des-landtages-von-sachsen-anhalt-ulrich-siegmund-afd-wahl-waehlt-wahlen-stimme-stimmabgabe-stimmzettel-wahlzettel-foto-def.jpg",
+   "origin": "Frankfurter Rundschau · Meinung"
+  },
+  {
+   "title": "Le notizie di scienza della settimana",
+   "summary": "I ricordi dei bambini di tre anni, altri tipi di particelle oltre ai bosoni e ai fermioni, il quasar più antico di sempre: l’attualità scientifica, in breve Leggi",
+   "link": "https://www.internazionale.it/notizie/2026/11/30/quasar-piu-antico-notizie-scienza",
+   "date": "2026-11-30T14:17:17.000Z",
+   "source": "Internazionale",
+   "author": "Internazionale",
+   "image": "https://media.internazionale.it/images/2026/11/30/365160-hd.jpg",
+   "origin": "Internazionale"
+  },
+  {
+   "title": "Con “Autoritratto da annegato” Siti inventa l’auto-crime",
+   "summary": "Walter Siti, l’autore che ha portato l’ autofiction al suo vertice per poi stufarsene, ha scritto un giallo in cui decostruisce un vecchio caso, reintroducendo nei personaggi la psicologia che le convenzioni del genere aborriscono. Il suo è un «cold case esistenziale» in cui il genere di partenza…",
+   "link": "https://www.editorialedomani.it/idee/cultura/con-autoritratto-da-annegato-walter-siti-inventa-lauto-crime-giallo-gxfm66bw",
+   "date": "2026-11-30T14:16:40.000Z",
+   "source": "Domani",
+   "author": "Andrea Cortellessa",
+   "image": "https://immagini.editorialedomani.it/version/c:OTViZjE4NWItNDk3NC00:ODM2ZDkxMjEtZDk1YS00/obj93477691_1.jpg?w=900",
+   "origin": "Domani"
+  },
+  {
+   "title": "Ganvam pide al próximo Gobierno un marco de estabilidad fiscal y la renovación del parque móvil",
+   "summary": "Ganvam ha pedido al nuevo Gobierno que garantice un marco de estabilidad fiscal y que active el plan nacional de renovación del parque con apoyo a todas las tecnologías.",
+   "link": "https://elperiodicodelaenergia.com/ganvam-pide-al-proximo-gobierno-un-marco-de-estabilidad-fiscal-y-la-renovacion-del-parque-movil/",
+   "date": "2026-11-30T14:14:00.000Z",
+   "source": "El Periódico de la Energía",
+   "image": "https://cdn.elperiodicodelaenergia.com/2022/11/259432.jpg",
+   "origin": "El Periódico de la Energía"
+  },
+  {
+   "title": "Faconauto tiende la mano al próximo Gobierno para trabajar \"por la competitividad del automóvil\"",
+   "summary": "Faconauto ha mostrado su colaboración a trabajar con el próximo Gobierno de España \"con diálogo y lealtad institucional\" por la competitividad del automóvil.",
+   "link": "https://elperiodicodelaenergia.com/faconauto-tiende-la-mano-al-proximo-gobierno-para-trabajar-por-la-competitividad-del-automovil/",
+   "date": "2026-11-30T14:03:00.000Z",
+   "source": "El Periódico de la Energía",
+   "image": "https://cdn.elperiodicodelaenergia.com/2026/11/6b0d8052c02da75506ba9647.jpg",
+   "origin": "El Periódico de la Energía"
+  },
+  {
+   "title": "29-N: lecciones aprendidas y retos de Alberto Núñez Feijóo",
+   "summary": "El PP y Vox suman la mayoría absoluta tras unas elecciones en las que los sondeos vaticinaban los resultados, una participación histórica y dos bloques férreos. Los resultados llevan a Pedro Sánchez a dimitir.",
+   "link": "https://theconversation.com/29-n-lecciones-aprendidas-y-retos-de-alberto-nunez-feijoo-297462",
+   "date": "2026-11-30T13:42:09.000Z",
+   "source": "The Conversation España",
+   "image": "https://images.theconversation.com/files/775016/original/file-20261130-76-sp3to5.jpg?ixlib=rb-4.1.1&rect=312%2C0%2C3375%2C2250&q=45&auto=format&w=1050&h=700&fit=crop",
+   "origin": "The Conversation España"
+  },
+  {
    "title": "Ex-Philippine leader Rodrigo Duterte on ICC trial: What should we expect?",
    "summary": "The trial is expected to last for months and extend into 2027, with a verdict unlikely before 2028.",
    "link": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-rodrigo-duterte-on-icc-trial-what-should-we-expect?traffic_source=rss",
@@ -5273,6 +5336,8 @@
    "date": "2026-11-30T10:13:20.000Z",
    "source": "pv magazine",
    "author": "Patrick Jowett",
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/05/amadeus-moga-hUChQE8I4z8-unsplash-scaled-e1779097857676.jpg",
+   "imgChecked": true,
    "origin": "pv magazine"
   },
   {
@@ -5379,6 +5444,16 @@
    "origin": "QualEnergia"
   },
   {
+   "title": "Bandi e appalti del giorno (4)",
+   "summary": "Per gli abbonati a QualEnergia.it PRO ogni giorno bandi e finanziamenti locali, regionali, nazionali ed europei e gare d’appalto per la fornitura di beni e servizi su energia, rinnovabili, edilizia, efficienza energetica, mobilità sostenibile. I bandi pubblicati oggi, 30 novembre 2026, su…",
+   "link": "https://www.qualenergia.it/pro/articoli-pro/bandi-e-appalti-del-giorno/",
+   "date": "2026-11-30T07:30:17.000Z",
+   "source": "QualEnergia",
+   "author": "Maria Stella Scarpinella",
+   "image": "https://www.qualenergia.it/wp-content/uploads/2021/12/800x600-archivio-bandi-appalti-300x225.jpg",
+   "origin": "QualEnergia"
+  },
+  {
    "title": "La libertà del cane",
    "summary": "Siamo abituati a pensare al cane come un fedele compagno dell’essere umano, ma la maggior parte dei cani nel mondo vivono liberi e senza padrone. E hanno una vita sociale molto più complessa di quanto si creda. L'articolo La libertà del cane proviene da Il Tascabile .",
    "link": "https://www.iltascabile.com/scienze/liberta-cane/",
@@ -5455,6 +5530,24 @@
    "author": "Marco Taradash",
    "image": "https://www.linkiesta.it/wp-content/uploads/2026/11/dipie.png?x59767",
    "origin": "Linkiesta"
+  },
+  {
+   "title": "Efficientamento energetico del palazzo comunale di Tergu (SS)",
+   "summary": "Avviso pubblico di manifestazione di interesse per l’espletamento di procedura negoziata senza previa pubblicazione di un bando di gara per l’affidamento di ristrutturazione edilizia per l’efficientamento energetico dell’edificio polifunzionale sito in via Italia, del palazzo comunale e dei locali…",
+   "link": "https://www.qualenergia.it/pro/documenti/efficientamento-energetico-del-palazzo-comunale-di-tergu-ss/",
+   "date": "2026-11-30T06:00:57.000Z",
+   "source": "QualEnergia",
+   "author": "Maria Stella Scarpinella",
+   "origin": "QualEnergia"
+  },
+  {
+   "title": "Efficientamento energetico illuminazione pubblica del centro storico di Serracapriola (FG)",
+   "summary": "Intervento di efficientamento energetico dell’impianto di illuminazione pubblica del centro storico di Serracapriola (FG). Ente appaltate: C.U.C. Termoli. Importo: 574.074 € Scadenza: 17/12/2026 Bando (zip) Bandi del giorno Archivio Bandi Per gare di appalto in altri settori: Infoplus The post…",
+   "link": "https://www.qualenergia.it/pro/documenti/efficientamento-energetico-illuminazione-pubblica-del-centro-storico-di-serracapriola-fg/",
+   "date": "2026-11-30T06:00:57.000Z",
+   "source": "QualEnergia",
+   "author": "Maria Stella Scarpinella",
+   "origin": "QualEnergia"
   },
   {
    "title": "In Spagna vince la destra, e il Pp governerà con Vox",
@@ -5586,7 +5679,7 @@
   },
   {
    "title": "BANDI E APPALTI",
-   "summary": "Sommario BANDI E APPALTI DEL GIORNO I nuovi bandi e finanziamenti locali, regionali e nazionali e gare d’appalto per fornitura di beni e servizi su energia, edilizia, rinnovabili, efficienza energetica, mobilità sostenibile. Il giorno 27 novembre pubblicati 5 bandi (Lombardia, Friuli V.G…",
+   "summary": "Sommario BANDI E APPALTI DEL GIORNO I nuovi bandi e finanziamenti locali, regionali e nazionali e gare d’appalto per fornitura di beni e servizi su energia, edilizia, rinnovabili, efficienza energetica, mobilità sostenibile. Il giorno 30 novembre pubblicati 4 bandi (Liguria, Puglia, Sardegna) per…",
    "link": "https://www.qualenergia.it/pro/documenti/archivio-bandi/",
    "date": "2026-11-30T05:00:00.000Z",
    "source": "QualEnergia",
@@ -5725,21 +5818,11 @@
   {
    "title": "If AI can crack Riemann, it can do your job",
    "summary": "This moment will define our century",
-   "link": "https://unherd.com/2026/11/if-ai-can-crack-riemann-it-can-do-your-job/",
+   "link": "https://unherd.com/2026/11/if-ai-can-crack-riemann-it-can-do-your-job/?edition=us",
    "date": "2026-11-30T00:03:29.000Z",
    "source": "UnHerd",
    "author": "Wolfgang Munchau",
    "image": "https://unherd.com/wp-content/uploads/2026/11/GettyImages-2205754284.jpg?w=300",
-   "origin": "UnHerd"
-  },
-  {
-   "title": "Giuliano da Empoli: centrism’s false prophet",
-   "summary": "His foes are in rapid retreat",
-   "link": "https://unherd.com/2026/11/giuliano-da-empoli-centrisms-false-prophet/",
-   "date": "2026-11-30T00:01:09.000Z",
-   "source": "UnHerd",
-   "author": "Boyd Tonkin",
-   "image": "https://unherd.com/wp-content/uploads/2025/09/GettyImages-138720532-1-e1759058341651.jpg?w=300",
    "origin": "UnHerd"
   },
   {
@@ -5961,16 +6044,6 @@
    "source": "Klimareporter",
    "image": "https://images/karo3imgmanager/resized/5401-5500/Kemfert-5495-416-277-80-c.jpg",
    "origin": "Klimareporter"
-  },
-  {
-   "title": "Journalism is quietly stifled across Latin America",
-   "summary": "Journalists face not just brutal violence but also growing political and economic pressure that silences them.",
-   "link": "https://www.aljazeera.com/opinions/2026/11/29/journalism-is-quietly-stifled-across-latin-america?traffic_source=rss",
-   "date": "2026-11-29T06:41:06.000Z",
-   "source": "Al Jazeera",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2025-02-10T194114Z_1523036779_RC2QRCAB83EZ_RTRMADP_3_ECUADOR-ELECTION-1795934111.jpg?resize=1920%2C1440",
-   "imgChecked": true,
-   "origin": "Al Jazeera · Opinion"
   },
   {
    "title": "What Nathan Fielder knows about love",
@@ -6781,15 +6854,6 @@
    "origin": "Frankfurter Rundschau · Meinung"
   },
   {
-   "title": "Il caso De Gennaro e le altre notizie della settimana",
-   "summary": "Uno sguardo ai contenuti pubblicati sul sito. L'articolo Il caso De Gennaro e le altre notizie della settimana proviene da MicroMega .",
-   "link": "https://www.micromega.net/il-caso-de-gennaro-e-le-altre-notizie-della-settimana/",
-   "date": "2026-11-27T14:00:59.000Z",
-   "source": "MicroMega",
-   "image": "https://static.mitigo.systems/micromega-mitigo/2026/11/VARIE-CONDIVISO-INGRID12.jpg",
-   "origin": "MicroMega"
-  },
-  {
    "title": "Nach Ziegen und Kartoffeln: Wird auch KI das Erbgut des Menschen verändern?",
    "summary": "Als Homo sapiens begann, Ziegen zu halten oder Kartoffeln anzubauen, veränderte das sein Erbgut. Passiert das auch schon infolge von Smartphone, Internet und KI?",
    "link": "https://www.tagesspiegel.de/wissen/nach-ziegen-und-kartoffeln-wird-auch-ki-das-erbgut-des-menschen-verandern-16333100.html",
@@ -6808,16 +6872,6 @@
    "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/Screenshot-2026-11-27-at-14.15.07.png",
    "imgChecked": true,
    "origin": "pv magazine"
-  },
-  {
-   "title": "Gli album da ascoltare",
-   "summary": "Da Atlas Sound di Thanatos a Sheherazaad di Khudgarzi. Le recensioni della stampa straniera Leggi",
-   "link": "https://www.internazionale.it/redirect/2026/11/27/atlas-sound-thanatos-album-recensioni",
-   "date": "2026-11-27T13:37:17.000Z",
-   "source": "Internazionale",
-   "author": "Internazionale",
-   "image": "https://media.internazionale.it/images/2026/11/25/364838-hd.jpg",
-   "origin": "Internazionale"
   },
   {
    "title": "Geschichtsbild: Grand Theft Auto",
@@ -7143,16 +7197,6 @@
    "origin": "New Statesman"
   },
   {
-   "title": "Bandi e appalti del giorno (5)",
-   "summary": "Per gli abbonati a QualEnergia.it PRO ogni giorno bandi e finanziamenti locali, regionali, nazionali ed europei e gare d’appalto per la fornitura di beni e servizi su energia, rinnovabili, edilizia, efficienza energetica, mobilità sostenibile. I bandi pubblicati oggi, 27 novembre 2026, su…",
-   "link": "https://www.qualenergia.it/pro/articoli-pro/bandi-e-appalti-del-giorno/",
-   "date": "2026-11-27T07:30:17.000Z",
-   "source": "QualEnergia",
-   "author": "Maria Stella Scarpinella",
-   "image": "https://www.qualenergia.it/wp-content/uploads/2021/12/800x600-archivio-bandi-appalti-300x225.jpg",
-   "origin": "QualEnergia"
-  },
-  {
    "title": "Australia Passes Landmark Law to Reserve Gas for Domestic Consumers",
    "summary": "The Australian parliament today passed a law that would mandate LNG exporters to set aside gas equivalent to up to 20% of their annual export volumes for the domestic market, beginning in 2028. The scheme, a brainchild of the Labor government, aims to make sure Australia does not over-export its…",
    "link": "https://oilprice.com/Latest-Energy-News/World-News/Australia-Passes-Landmark-Law-to-Reserve-Gas-for-Domestic-Consumers.html",
@@ -7345,16 +7389,6 @@
    "origin": "El Salto · Opinión"
   },
   {
-   "title": "Centros de deportación y erosión democrática: la urgencia de alternativas migratorias ante las urnas",
-   "summary": "Las mismas narrativas que criminalizan a la población extranjera suelen ser el primer paso para atacar la independencia de los jueces, arrinconar a la prensa crítica, investigar a la oposición e intimidar a las ONG y a los colectivos solidarios. Temas principal: Opinión Leer artículo completo",
-   "link": "https://www.elsaltodiario.com/opinion/centros-deportacion-erosion-democratica-urgencia-alternativas-migratorias-urnas?utm_source=feed",
-   "date": "2026-11-27T04:00:00.000Z",
-   "source": "El Salto",
-   "author": "Jokin Alberdi",
-   "image": "https://www.elsaltodiario.com/uploads/fotos/h300/ddfaf081/frontex.jpg?v=63780537453",
-   "origin": "El Salto · Opinión"
-  },
-  {
    "title": "Lorenzo Kamel, provincializzare l'Europa",
    "summary": "Lorenzo Kamel, provincializzare l'Europa Vincenzo Sorella Anita Romanello Ven, 27/11/2026 - 03:10 Nel 2009 cinque cittadini keniani denunciarono all’Alta Corte di Giustizia il governo britannico per le torture e gli abusi sistematici inflitti dall’amministrazione coloniale tra il 1952 e il 1960…",
    "link": "https://www.doppiozero.com/lorenzo-kamel-provincializzare-leuropa",
@@ -7411,15 +7445,6 @@
    "source": "Deutschlandfunk Kultur",
    "image": "https://bilder.deutschlandfunk.de/82/83/39/70/82833970-e554-4686-97dd-73102d0fd351/dlf-kultur-zeitfragen-100-1920x1920.jpg",
    "origin": "Deutschlandfunk Kultur · Zeitfragen"
-  },
-  {
-   "title": "Multas o imposibilidad de obtener un pasaporte: así funciona el voto obligatorio en el mundo",
-   "summary": "Votar es un derecho, pero en algunos países también es un deber legal. La obligación dispara la participación, pero no garantiza elecciones libres ni ciudadanos más comprometidos.",
-   "link": "https://theconversation.com/multas-o-imposibilidad-de-obtener-un-pasaporte-asi-funciona-el-voto-obligatorio-en-el-mundo-297096",
-   "date": "2026-11-26T17:09:21.000Z",
-   "source": "The Conversation España",
-   "image": "https://images.theconversation.com/files/774350/original/file-20261125-76-p2uxpw.jpg?ixlib=rb-4.1.1&rect=0%2C0%2C5184%2C3455&q=45&auto=format&w=1050&h=700&fit=crop",
-   "origin": "The Conversation España"
   },
   {
    "title": "Rente: Die SPD muss sich fragen, ob sie diese Koalition überhaupt noch will – Meinung",
@@ -8241,64 +8266,6 @@
    "origin": "El Periódico de la Energía"
   },
   {
-   "title": "Merz fordert Grundwohlwollen – aber an echte Reformen traut er sich nicht",
-   "summary": "Bundeskanzler Merz wirbt in der Haushaltsdebatte für Großzügigkeit und einen neuen Ton. Doch echte Reformansätze kommen in seiner Sparagenda nicht vor. Der Kommentar",
-   "link": "https://www.fr.de/meinung/kommentare/merz-fordert-grundwohlwollen-aber-echte-reformen-traut-er-sich-nicht-94607990.html",
-   "date": "2026-11-25T15:06:27.000Z",
-   "source": "Frankfurter Rundschau",
-   "author": "Christine Dankbar",
-   "image": "https://www.fr.de/assets/images/45/9/45009878-25-11-2026-berlin-bundeskanzler-friedrich-merz-cdu-nimmt-an-der-generaldebatte-zum-bundeshalt-in-der-haushaltswoche-des-parlaments-teil-foto-michael-2sef.jpg",
-   "origin": "Frankfurter Rundschau · Meinung"
-  },
-  {
-   "title": "Energy bills to rise by 26% from January after gas prices surge",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVUQyRjR6YkRzaTh2R0tkbkJWS3k5VlkxR1FGeDNCcFJOdGQtQnhXdlo5RkRVRlpjczF3b1hqMTZ2RThVSnZQNlZRb2JKV2lKMXdGa2NnRE5QRWpSRVFGbDZ5R2dlOE16bXE5UHloSzZHczVmc2VnNk5RdWZiWG5MR0JiN2I2clZEektVUQ?oc=5",
-   "date": "2026-11-25T14:52:16.000Z",
-   "source": "AOL.co.uk",
-   "origin": "Google News · Energy"
-  },
-  {
-   "title": "Die Wolfs-Produktion in Deutschland stagniert",
-   "summary": "Dabei galt Wolf lange als krisensicherer Ausbildungsberuf.",
-   "link": "https://www.welt.de/debatte/kolumnen/zippert_zappt/article6b06f1ed5b0e340c047acb2f/zippert-zappt-die-wolfs-produktion-in-deutschland-stagniert.html",
-   "date": "2026-11-25T14:40:54.000Z",
-   "source": "WELT",
-   "author": "Hans Zippert",
-   "image": "https://images.welt.de/6b06f1ed5b0e340c047acb2f/044b0f99d25fd58dfcfebe8493802728/ci23x11-w1200/dscf3016-17d43f3d-f1fc-4428-b7b6-c4ecd8612851-jpg",
-   "origin": "WELT · Debatte"
-  },
-  {
-   "title": "Israel: Die Pager-Attacke auf die Hisbollah war kein Verbrechen",
-   "summary": "Weil der Mossad 2024 die Funkempfänger der Hisbollah explodieren ließ, fordern einige Linke und Grüne, den ehemaligen Chef bei seinem Besuch in Berlin zu verhaften. Dafür gibt es aber keine Grundlage.",
-   "link": "https://www.sueddeutsche.de/meinung/israel-hisbollah-mossad-bundestag-linke-gruene-voelkerrecht-li.3585875",
-   "date": "2026-11-25T14:23:31.000Z",
-   "source": "Süddeutsche Zeitung",
-   "author": "Ronen Steinke",
-   "image": "https://www.sueddeutsche.de/2024/03/18/0899756b-0ceb-4b76-8508-00cf83c49c51.jpeg?rect=0%2C0%2C1200%2C900&width=1000&fm=jpg&q=60",
-   "origin": "Süddeutsche Zeitung · Meinung"
-  },
-  {
-   "title": "Fernverkehr: Es ist gut, wenn man Flixtrain-Tickets auch bei der Bahn kaufen kann",
-   "summary": "Über die Navigator-App der DB gibt es bald auch Fahrkarten der Konkurrenz. Selbst wenn das nur ein Anfang ist: Es macht das Zugfahren attraktiver.",
-   "link": "https://www.sueddeutsche.de/meinung/deutsche-bahn-flixtrain-kommentar-wettbewerb-bahn-navigator-li.3586005",
-   "date": "2026-11-25T14:22:36.000Z",
-   "source": "Süddeutsche Zeitung",
-   "author": "Caspar Busse",
-   "image": "https://www.sueddeutsche.de/2022/06/07/4fb539c1-ea2a-408d-82d6-710858dafece.jpeg?rect=72%2C0%2C1200%2C900&width=1000&fm=jpg&q=60",
-   "origin": "Süddeutsche Zeitung · Meinung"
-  },
-  {
-   "title": "Nach Einsatz im Waldstadion: Die Forderung der Polizeigewerkschaft ist dreist",
-   "summary": "Eintracht-Boss Axel Hellmann soll sich entschuldigen, weil er völlig zu Recht einen sehr problematischen Polizeieinsatz im Stadion hinterfragt. Die Forderung der Gewerkschaft zeigt, dass sie nicht verstanden hat, was die Polizei damals angerichtet hat. Ein Kommentar.",
-   "link": "https://www.fr.de/meinung/kommentare/ermittlungen-eingestellt-polizeigewerkschaft-feiert-und-fordert-entschuldigung-94607811.html",
-   "date": "2026-11-25T14:21:35.000Z",
-   "source": "Frankfurter Rundschau",
-   "author": "Georg Leppert",
-   "image": "https://www.fr.de/assets/images/45/8/45008807-fussball-uefa-europa-conference-league-eintracht-frankfurt-paok-saloniki-gruppenphase-gruppe-spieltag-im-deutsche-bank-park-polizeibeamte-stehen-bei-3Vef.jpg",
-   "origin": "Frankfurter Rundschau · Meinung"
-  },
-  {
    "title": "PMQs: Badenoch gives Burnham a vibe check",
    "summary": "The Tory leader has honed her attack lines against the Prime Minister",
    "link": "https://www.newstatesman.com/politics/2026/11/pmqs-badenoch-gives-burnham-a-vibe-check",
@@ -8794,24 +8761,6 @@
    "origin": "El Periódico de la Energía"
   },
   {
-   "title": "Wir Wohltäter",
-   "summary": "In Europa ist man sich einig: Schuld an der Klimagipfel-Pleite sind Saudis und Co. Dass Klima-Champion Europa schon vorab jede Debatte über Klimafinanzierung abgeblockt hat, geht dabei gern unter. Welch Glück, dass es andere gibt, auf die man zeigen kann.",
-   "link": "https://klimareporter.de/klimakonferenzen/wir-wohltaeter",
-   "date": "2026-11-24T15:06:04.000Z",
-   "source": "Klimareporter",
-   "image": "https://images/karo3imgmanager/resized/standard-1/unfccc-cop31-3881-416-277-80-c.jpg",
-   "origin": "Klimareporter"
-  },
-  {
-   "title": "La automatización de los vehículos avanza por delante de su desarrollo normativo en España",
-   "summary": "El 79% de los turismos a la venta en España ya puede adquirirse con nivel SAE 2 de conducción autónoma y un 11% hasta con el nivel SAE 3.",
-   "link": "https://elperiodicodelaenergia.com/la-automatizacion-de-los-vehiculos-avanza-por-delante-de-su-desarrollo-normativo-en-espana/",
-   "date": "2026-11-24T14:48:00.000Z",
-   "source": "El Periódico de la Energía",
-   "image": "https://cdn.elperiodicodelaenergia.com/2026/11/6b05a2cfdda3227cc5c9097b.jpg",
-   "origin": "El Periódico de la Energía"
-  },
-  {
    "title": "Jensen Huang’s fate is now tied to Donald Trump’s",
    "summary": "Trump thinks he has to sustain the AI stock boom to protect his presidency",
    "link": "https://www.newstatesman.com/business/finance/2026/11/jensen-huangs-fate-is-now-tied-to-donald-trumps",
@@ -8819,14 +8768,6 @@
    "source": "New Statesman",
    "author": "Katie Stallard",
    "origin": "New Statesman"
-  },
-  {
-   "title": "Französischer Gaspreis Dezember 2026: +5,8 % auf Rekordhoch",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdGpHd2g2TzI2NDEweXpWQ1BKcnJqLVg4TmxEUWdCV2dVelVYcTZRZi0tQ0VkSDRFRnZsYnVnMFRubHNNd2ZBTHJ3S3ZXMkd2cmlJZEJ4VmJJeC1tb2FXVjFTRTZoYW9vZXZjRTFOU0ZSZHIxeU00YkV6VUFHcWJFRGY0TGFocGp0ZEVCSEl5UHkxNDQ?oc=5",
-   "date": "2026-11-24T14:22:08.000Z",
-   "source": "Admirals",
-   "origin": "Google News · Energie"
   },
   {
    "title": "Is mental illness universal?",
@@ -9596,15 +9537,6 @@
    "origin": "New Statesman"
   },
   {
-   "title": "Why marine climate refugia matters for safeguarding the world’s oceans",
-   "summary": "“Climate refugia” plays a key role in ocean conservation by providing safe havens for the biodiversity which underpins the health of our seas.",
-   "link": "https://theconversation.com/why-marine-climate-refugia-matters-for-safeguarding-the-worlds-oceans-282901",
-   "date": "2026-11-16T14:20:33.000Z",
-   "source": "The Conversation",
-   "image": "https://counter.theconversation.com/content/282901/count.gif",
-   "origin": "The Conversation · Energy"
-  },
-  {
    "title": "The last klavern",
    "summary": "Inside one of America’s last Ku Klux Klan halls, architects, historians and residents reckon with preserving Fort Worth’s past - by Aeon Video Watch on Aeon",
    "link": "https://aeon.co/videos/how-a-texas-community-chose-to-transform-a-former-klan-headquarters",
@@ -9943,13 +9875,23 @@
    "origin": "Psyche"
   },
   {
-   "title": "Why Ancient Doctors Prescribed Disgusting Remedies",
-   "summary": "Greek and Roman physicians used bodily waste to treat illness. The disgust it inspired may have been part of the appeal.",
-   "link": "https://daily.jstor.org/why-ancient-doctors-prescribed-disgusting-remedies/",
-   "date": "2026-11-09T14:55:22.000Z",
+   "title": "España mantiene altos ingresos para los BESS, con 458.000 euros/MW/año en octubre",
+   "summary": "Clean Horizon sitúa en 458.000 euros/MW/año los ingresos de un BESS de dos horas en España durante octubre, un 19% menos que en septiembre, pero todavía entre los niveles más elevados de los mercados europeos analizados. La caída se debió principalmente a menores precios de capacidad en aFRR y, en…",
+   "link": "https://www.pv-magazine.es/2026/11/30/espana-mantiene-altos-ingresos-para-los-bess-con-458-000-euros-mw-ano-en-octubre/",
+   "date": "2026-11-30T15:13:00.000Z",
+   "source": "pv magazine España",
+   "author": "Pilar Sánchez Molina",
+   "image": "https://www.pv-magazine.es/wp-content/uploads/2026/11/Captura-de-pantalla-2026-11-30-a-las-14.42.19-1024x499.png",
+   "origin": "pv magazine España"
+  },
+  {
+   "title": "The 1891 New Orleans Lynching That Shocked the World",
+   "summary": "Hundreds of Black Americans had been murdered by mobs with little outcry. The killing of eleven Italian immigrants changed that.",
+   "link": "https://daily.jstor.org/the-1891-new-orleans-lynching-that-shocked-the-world/",
+   "date": "2026-11-30T14:43:44.000Z",
    "source": "JSTOR Daily",
    "author": "Matthew Wills",
-   "image": "https://daily.jstor.org/wp-content/uploads/2024/11/the_anatomists_of_ancient_alexandria_1050x700.jpg",
+   "image": "https://daily.jstor.org/wp-content/uploads/2025/04/how_white_women_organized_against_lynching_1050x700.jpg",
    "origin": "JSTOR Daily"
   },
   {
@@ -11906,14 +11848,6 @@
    "origin": "The Guardian · Art and design"
   },
   {
-   "title": "UK Homeowners Face £443 Energy Bill Hike as Ofgem Confirms 26% Price Cap Rise",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcHlpMFktNGxqVXE2Rm5QX3Jna0txNE9FNWJ0T3lPdDBzNjN1ZFdHS3ZCSk1Rdk5JcTBJeXFXM2pvY25LMXhoWGZETW9qejlPV2ZJTHNMRHpmRTFJVXNMdUtkelRTWE1TWEJvV21GUWdOZGRLcy1SMlQ0dFktZF9EVGJ3N1RCeERCc190ekJVMzNhMUZ2RTVtTnhiNzI5UkM3d0tzd3V3?oc=5",
-   "date": "2026-11-25T14:41:21.000Z",
-   "source": "FF News",
-   "origin": "Google News · Energy"
-  },
-  {
    "title": "Flax Seeds of Revolution",
    "summary": "Revolutionary-era women spun flax as resistance against British rule and colonial gender norms.",
    "link": "https://daily.jstor.org/flax-seeds-of-revolution/",
@@ -11932,14 +11866,6 @@
    "author": "Eddy Frankel",
    "image": "https://i.guim.co.uk/img/media/157faacb03e3f42a8adcb9b743ff70faf86ec589/1210_0_6863_5490/master/6863.jpg?width=700&quality=85&auto=format&fit=max&s=da84c89f4a3235204a4ab91d8f4d70f4",
    "origin": "The Guardian · Art and design"
-  },
-  {
-   "title": "LNG-ready ships stick to oil as Hormuz crisis keeps gas prices high",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNDdFMi1wLXhseTZYa2lMLVlHUkM2b0FSZU9UVktQZXNDNC05WTVsMkNIcElvdEZicW5SWlZzYkxRRDMyVGhPS1JqbU1Hb1lMcEg4X2ZkTXNtZWxJOFRpbTNzTFpNMUxKWkp0VUNoUzN4T2FTR0JXOWdHVTBjSjlubGhkeFRwSkhERG1heVpvbzQ1UDI5cWhQSEpyOFY2SHlLRlV1UFFtSQ?oc=5",
-   "date": "2026-11-25T14:19:59.000Z",
-   "source": "Lloyd's List",
-   "origin": "Google News · Energy"
   },
   {
    "title": "Italy's second MACSE auction buys 16 GWh of battery storage at a price 12% below the first",
@@ -13004,16 +12930,6 @@
    "origin": "Zollverein"
   },
   {
-   "title": "Market reforms bolster grid, may lower costs this winter: FERC",
-   "summary": "Improved coordination in the West will help offset lower hydropower output due to historically low water levels in the Colorado River basin, while New England risks overreliance on oil, FERC’s winter market and reliability report says.",
-   "link": "https://www.utilitydive.com/news/western-northeast-market-reforms-drought-grid-ferc/875311/",
-   "date": "2026-11-20T14:32:25.000Z",
-   "source": "Utility Dive",
-   "author": "Ethan Howland",
-   "image": "https://imgproxy.divecdn.com/BUTrdgMqFFYhoRZNSnYea_tQAWIGibTDl3f6-hxGt9s/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjg3NjUyNzQwLmpwZw==.webp",
-   "origin": "Utility Dive"
-  },
-  {
    "title": "The Libels of James VI and I",
    "summary": "The Libels of James VI and I James Hoare Fri, 11/20/2026 - 09:10 James VI and I’s detractors skirted censorship laws and disguised their critiques by invoking the ghosts of scandals past.",
    "link": "https://www.historytoday.com/archive/feature/libels-james-vi-and-i",
@@ -13478,6 +13394,105 @@
    "origin": "History Today"
   },
   {
+   "title": "El insólito caso del 'Doctor Giráldez'",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcnBld0NobTE0U1hXbUIwODVIRjFET28yUEdRaXA1Rk1UdzFBX0JNRWpveUZUaDRtUks2Uy1ld29Ib3FDcXVJQXpIeG5wejFadVBSREp1Rl9RbnBPcy1fSTlBOHZHZk01c0w0SHUzX3JVZzJRZFNiem0zcUt2TlVia2UzR1hzUHdYUEZFdG5ZTFNTT0RoWkZBeXYyMNIBoAFBVV95cUxPb25hTzdUZ1YtdDN5TjBOaWFzZy1nbHdpRVpTa0xYeXdsQS1Va2wzT3BsSEw5cW10Y1VUVXA4Rk9fUE5raE4tcXJsQ0FrTUxMTVlHcTF1SUx0WWMtcWNTRlNqdFNpNHFOOEM0bUwtTVFZOVpWYmlrTXB5RC00czFZQTJveTljajFpVnFVaXNjWGZVaVE0TzFOSDdFZmRubldY?oc=5",
+   "date": "2026-11-30T14:59:20.000Z",
+   "source": "Faro de Vigo",
+   "origin": "Google News · Insólito"
+  },
+  {
+   "title": "Uber Drivers Are Flocking to EVs",
+   "summary": "This story was originally published by Canary Media. U.S. electric vehicle sales fell off a cliff last year after Republicans deleted the federal EV tax credit. But sky-high gasoline prices are causing EV adoption to soar among one of the populations most exposed to fuel costs: Uber drivers. The…",
+   "link": "https://reasonstobecheerful.world/uber-drivers-are-flocking-to-evs/",
+   "date": "2026-11-30T14:58:47.000Z",
+   "source": "Reasons to be Cheerful",
+   "author": "Julian Spector",
+   "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/11/Canary-EV-chart.webp",
+   "origin": "Reasons to be Cheerful"
+  },
+  {
+   "title": "Plagiatsvorwurf: Universität Belfast entlastet Jason Arday",
+   "summary": "Die Universität Belfast entlastet den tragisch ums Leben gekommenen Cambridge-Professor Jason Arday von einem Plagiatsvorwurf. Eine vollständige Rehabilitation ist dies allerdings noch nicht.",
+   "link": "https://www.faz.net/aktuell/feuilleton/debatten/universitaet-belfast-entlastet-verstorbenen-cambridge-professor-jason-arday-201730493.html",
+   "date": "2026-11-30T14:51:44.000Z",
+   "source": "FAZ",
+   "author": "Thomas Thiel",
+   "image": "https://media0.faz.net/image/9de1e674dfc4/w4004h2252x605y742/202608/43601.0.2454859377/grosse-anteilnahme-nach-seinem.webp",
+   "origin": "FAZ · Feuilleton"
+  },
+  {
+   "title": "Kowalczuk über Biermann: Liebeserklärung mit Tendenz zum Rufmord",
+   "summary": "„Sexueller Freistil“ und doch keine Abkehr vom Kommunismus? Zum Jubiläum hat Ilko-Sascha Kowalczuk die Tagebücher Wolf Biermanns herausgegeben. Nun tritt er per Interview gegen seinen Freund nach.",
+   "link": "https://www.faz.net/aktuell/feuilleton/debatten/zwischen-liebeserklaerung-und-rufmord-kowalczuk-ueber-biermann-201729665.html",
+   "date": "2026-11-30T14:51:41.000Z",
+   "source": "FAZ",
+   "author": "Jan Wiele",
+   "image": "https://media0.faz.net/image/098ef3832634/w4183h2353x1467y1979/202305/43600.0.1779914243/zerfreundet-ilko-sascha.webp",
+   "origin": "FAZ · Feuilleton"
+  },
+  {
+   "title": "Awfully Glam: Elizabeth Jane Howard and the Cazalet Chronicles",
+   "summary": "“Howard is perhaps my all-­time favorite purveyor of free indirect style.”",
+   "link": "https://www.theparisreview.org/blog/2026/11/30/cazalet-chronicles-elizabeth-jane-howard-jia-tolentino/",
+   "date": "2026-11-30T14:30:03.000Z",
+   "source": "The Paris Review",
+   "author": "Jia Tolentino",
+   "image": "https://www.theparisreview.org/blog/wp-content/uploads/2026/11/jia-1-1024x731.jpg",
+   "origin": "The Paris Review"
+  },
+  {
+   "title": "Ukraine curbing news reports on Russian strikes criticised by press freedom group",
+   "summary": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
+   "link": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T14:28:39.000Z",
+   "source": "BBC News",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3e4e/live/42f9ab40-eccf-11f1-99b6-a35a62fa4264.jpg",
+   "origin": "BBC News · World"
+  },
+  {
+   "title": "El rocambolesco robo de una autocaravana en Ibiza",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTkcxVTRlcmE2VV82clJvSHpydUQzQ1BaaWZUa1FYRlUtOXBkWW1jZU90RkRKaXNHX2RaT0ZWbDdIdHdfd0p0ZExiallWSEpTMUgtUmdMRERpOUNJZDMtOUFuSERncElFdUpUeEh2WENxSWRZSUxPWG1DS19EVVZ5U1JENlJlRW9fODZkVTNpdXAzWGhyNlNNblRJV3BiUERDVndxQVdOdXVLUnVV?oc=5",
+   "date": "2026-11-30T14:22:20.000Z",
+   "source": "Noudiari.es",
+   "origin": "Google News · Insólito"
+  },
+  {
+   "title": "Argentina LNG, via libera all’investimento da 50 miliardi: la firma di Eni, YPF e XRG",
+   "summary": "L’intesa, siglata alla presenza del presidente Javier Milei, avvia la fase esecutiva del più grande progetto energetico nella storia del Paese sudamericano. Primo gas atteso per il 2030. L'articolo Argentina LNG, via libera all’investimento da 50 miliardi: la firma di Eni, YPF e XRG proviene da…",
+   "link": "https://www.canaleenergia.com/rubriche/scenari/argentina-lng-via-libera-investimento-50-miliardi-eni-ypf-e-xrg-firmano/",
+   "date": "2026-11-30T14:17:18.000Z",
+   "source": "Canale Energia",
+   "origin": "Canale Energia"
+  },
+  {
+   "title": "El frío y la contaminación atrapados en la superficie arrancarán un invierno climatológico insólito",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ3AyRVNfNXlDUkpkSmJ1YXZGbWhRMENBRTVsY3JPanp1RXlkcVR4QWNJblhaTjJyc0oySUhaUXdqNlAyQkh6TFl5Z0g4dS1OU1dWT09lYWN3TlR2dHV1eGFjb2RoRW1FdFJtbDJ2QUxjOGRnR1FsVmRhbFRjLWpNWTEwck9VNll5b3o4eEZxZUVWQ3Nxd0FReThIcGE1RjBNa3l4YnhMcWNncGRUTHZLbDdvTHNndFJhUDJWMmNIZ1JaNXU4eHZieWwteS1oQnA20gHWAUFVX3lxTFBMOGdBRlZ0b0MyYkNmOGRUTW91SWlOWGZXdXBqNVY5NWI4VGlPSk5wZ2QxSDNpWE1PWWlVdXgzLTNCak9EdjJ3d1JwWU9UbmtSTS1aYkFWVk12bERwN0FEQVR0SGVYOFd0NXU1RnJuVHZoVXN1VTVyVE5BMklZb2lzdms4RE1OSHhIOXJmNno4aDh0aXRzVnFxOEg0TWhRLXRNWGdxdmJZTHRoNWw3Vk5yWHZFeXIxWHdYTlRZb0xfcXN1NTloWFhwXzJlQ3ZxaTZkNkhNSUE?oc=5",
+   "date": "2026-11-30T14:12:29.000Z",
+   "source": "Diario de León",
+   "origin": "Google News · Insólito"
+  },
+  {
+   "title": "Siemens Energy refuerza la red eléctrica de Arabia Saudí por 1.400 millones de euros",
+   "summary": "La empresa de tecnología de la Siemens Energy va a reforzar la red eléctrica de Arabia Saudí mediante un acuerdo de 1.400 millones de euros y producción local.",
+   "link": "https://elperiodicodelaenergia.com/siemens-energy-refuerza-la-red-electrica-de-arabia-saudi-por-1-400-millones-de-euros/",
+   "date": "2026-11-30T14:11:00.000Z",
+   "source": "El Periódico de la Energía",
+   "image": "https://cdn.elperiodicodelaenergia.com/2025/01/67987a549782a55a350d46bd.jpg",
+   "origin": "El Periódico de la Energía"
+  },
+  {
+   "title": "Spain's right wing heads for power as Sánchez resigns as Socialist Party leader",
+   "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+   "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T14:00:16.000Z",
+   "source": "BBC News",
+   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg",
+   "origin": "BBC News · World"
+  },
+  {
    "title": "Muere Zoe, la chihuaha que nació casi sin cerebro y cuya historia conmovió a las redes sociales: \"Hemos luchado muchísimo\"",
    "summary": "Su actual dueña decidió adoptarla y darle una oportunidad después de que su familia anterior se planteara eutanasiarla.",
    "link": "https://www.20minutos.es/gonzoo/muere-zoe-chihuaha-que-nacio-casi-sin-cerebro-cuya-historia-conmovio-las-redes-sociales-hemos-luchado-muchisimo_7067656_0.html",
@@ -13505,6 +13520,15 @@
    "origin": "Google News · Energia"
   },
   {
+   "title": "Rusia vende gasolina procedente de Egipto para paliar el déficit causado por los ataques de Kiev",
+   "summary": "En las gasolineras de San Petersburgo, la antigua capital zarista de Rusia, arrancó la venta de gasolina producida en Egipto, según ha informado Fontanka.",
+   "link": "https://elperiodicodelaenergia.com/rusia-vende-gasolina-procedente-de-egipto-para-paliar-el-deficit-causado-por-los-ataques-de-kiev/",
+   "date": "2026-11-30T13:42:00.000Z",
+   "source": "El Periódico de la Energía",
+   "image": "https://cdn.elperiodicodelaenergia.com/2025/06/6848303b70ab81f38a06a1a4.png",
+   "origin": "El Periódico de la Energía"
+  },
+  {
    "title": "Film-besessene in Paris: Die verrücktesten Kinofanatiker der Welt",
    "summary": "Nirgends gibt es so viele Cineasten wie in Paris. Manche ordnen ihre ganze Existenz dem Kino unter und schauen bis 1200 Filme pro Jahr. In einem neuen Interviewband kommen sie zu Wort.",
    "link": "https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/nirgends-gibt-es-so-viele-cineasten-wie-in-paris-201687970.html",
@@ -13521,6 +13545,15 @@
    "date": "2026-11-30T13:25:48.000Z",
    "source": "Admirals",
    "origin": "Google News · Energie"
+  },
+  {
+   "title": "Sorry, wenn ich Sie gerade überfahren habe",
+   "summary": "Sorry, wenn ich Sie gerade überfahren habe Daniel Völzke Mon, 11/30/2026 - 14:23",
+   "link": "https://www.monopol-magazin.de/gta-6-grand-theft-auto-vi",
+   "date": "2026-11-30T13:23:58.000Z",
+   "source": "Monopol",
+   "author": "Daniel Völzke",
+   "origin": "Monopol"
   },
   {
    "title": "Israel clears ‘stabilisation’ force to enter Gaza: What happens next?",
@@ -13633,15 +13666,6 @@
    "source": "El Periódico de la Energía",
    "author": "Ramón Roca",
    "image": "https://cdn.elperiodicodelaenergia.com/2026/11/6b0d1d3df75462afdbd17c3d.jpg",
-   "origin": "El Periódico de la Energía"
-  },
-  {
-   "title": "Rusia vende gasolina procedente de Egipto para paliar el déficit causado por los ataques de Kiev",
-   "summary": "En las gasolineras de San Petersburgo, la antigua capital zarista de Rusia, arrancó la venta de gasolina producida en Egipto, según ha informado Fontanka.",
-   "link": "https://elperiodicodelaenergia.com/rusia-vende-gasolina-procedente-de-egipto-para-paliar-el-deficit-causado-por-los-ataques-de-kiev/",
-   "date": "2026-11-30T12:22:00.000Z",
-   "source": "El Periódico de la Energía",
-   "image": "https://cdn.elperiodicodelaenergia.com/2025/06/6848303b70ab81f38a06a1a4.png",
    "origin": "El Periódico de la Energía"
   },
   {
@@ -13937,9 +13961,19 @@
    "origin": "BBC News · World"
   },
   {
+   "title": "‘I find immense comfort’: why Uncut Gems is my feelgood movie",
+   "summary": "The latest in our series of writers detailing their go-to comfort watches is an unlikely pick for the Safdies’ anxiety-inducing New York spiral Here’s a tip: if you’ve ever wanted to watch someone’s eyes go blank from sheer anxiety in a manner of seconds, just suggest a Safdies film for a casual…",
+   "link": "https://www.theguardian.com/film/2026/nov/30/uncut-gems-safdie-brothers-feelgood-movie",
+   "date": "2026-11-30T10:00:56.000Z",
+   "source": "The Guardian",
+   "author": "Larry Fitzmaurice",
+   "image": "https://i.guim.co.uk/img/media/4031b61b51ef874443dc1305e1b2a02996063495/435_0_2144_1716/master/2144.jpg?width=700&quality=85&auto=format&fit=max&s=73faa93be57c5401cd1ce308153d88e4",
+   "origin": "The Guardian · Culture"
+  },
+  {
    "title": "La surrealista historia de Melendi: de llenar neveras con resaca a que lo descubran sin maqueta y cambiar su vida",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQM1VHTUphV0ozXzhrRUhmWTdTS1FqWUxrTTJvMTNHeVlneFBFSS05anZtU1k0eU5PZTdfd3hOMzZyNjZNdENORHM5VnEtUW9iREF4cDlERm5zNjFGOW1KS0pBOWVBRzZFQlowdUtSRmZQcC1Ra0l5am1Td1VUckVEVmVXbjhrVVYyeXp5S3UwMU4tXzVsVDFYeTd2dWNiMnJTWWlxNEQtVHVKUHM3bmZDTFNrc244cGpEN0RvbWI5UlgzXzRZUkpXUjJpeDJrZjY2ZHFweVVmaVFpWFpsYl8wZjNlc0tkYkhtM21rN1ptYUFYNnc3eUtr0gH3AUFVX3lxTFAzVUdNSmFXSjNfOGtFSGZZN1NLUWpZTGtNMm8xM0d5WWd4UEVJLTlqdm1TWTR5Tk9lN193eE4zNnI2Nk10Q05EczlWcS1Rb2JEQXhwOURGbnM2MUY5bUpLSkE5ZUFHNkVCWjB1S1JGZlBwLVFrSXlqbVN3VVRyRURWZVduOGtVVjJ5enlLdTAxTi1fNWxUMVh5N3Z1Y2IyclNZaXE0RC1UdUpQczduZkNMU2tzbjhwakQ3RG9tYjlSWDNfNFlSSldSMml4MmtmNjZkcXB5VWZpUWlYWmxiXzBmM2VzS2RiSG0zbWs3Wm1hQVg2dzd5S2s?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQ1VYblNlX2V4VERWVFFXakVXYUczdkl5dUQxN2JNbjc2YXdtY0dvLXRsczlPekdGSGo0NW83YUxYNWpiWW1XTUkxODl5bnNZUGxsZzJtTlpFZWpxNmFOVHpuYWd1clNYam1hTElraUJlTUVXY2kzYy1aVmpZZkRNOUZoR003UkhBQ0l2S1l3ejFRbTUycTdXUUdSaGs3YTA2S3dvRC10RFd2NGRJdVFMbFJJQmUzbkFzeWxCR25qdm94eVRrOXgxcFRXcDVtb0xINE5xVDVlSERGV2I1eVdRNjdvUUREc1pUNDZ3dkRvaFdJNWgwTjhv0gH3AUFVX3lxTFAzVUdNSmFXSjNfOGtFSGZZN1NLUWpZTGtNMm8xM0d5WWd4UEVJLTlqdm1TWTR5Tk9lN193eE4zNnI2Nk10Q05EczlWcS1Rb2JEQXhwOURGbnM2MUY5bUpLSkE5ZUFHNkVCWjB1S1JGZlBwLVFrSXlqbVN3VVRyRURWZVduOGtVVjJ5enlLdTAxTi1fNWxUMVh5N3Z1Y2IyclNZaXE0RC1UdUpQczduZkNMU2tzbjhwakQ3RG9tYjlSWDNfNFlSSldSMml4MmtmNjZkcXB5VWZpUWlYWmxiXzBmM2VzS2RiSG0zbWs3Wm1hQVg2dzd5S2s?oc=5",
    "date": "2026-11-30T10:00:19.000Z",
    "source": "Antena 3",
    "origin": "Google News · Insólito"
@@ -14218,6 +14252,16 @@
    "origin": "Google News · Kurioses"
   },
   {
+   "title": "How real-life misfortune imitated fiction for the man behind the original Meet the Parents",
+   "summary": "Greg Glienna wrote and directed the first film version that Universal bought and remade – but a legal error meant he signed away his rights to his own original film Greg Glienna made the funniest film you didn’t know existed. In the case of his original 1992 version of Meet the Parents, it is less…",
+   "link": "https://www.theguardian.com/film/2026/nov/30/greg-glienna-original-meet-the-parents-fockers",
+   "date": "2026-11-30T07:08:23.000Z",
+   "source": "The Guardian",
+   "author": "Darren Richman",
+   "image": "https://i.guim.co.uk/img/media/bd77ac2a7052590a43a21cd4e0ee915b167a858b/15_0_1695_1356/master/1695.jpg?width=700&quality=85&auto=format&fit=max&s=4bbf0018b26972bc374da37661564cd5",
+   "origin": "The Guardian · Culture"
+  },
+  {
    "title": "Bitte nicht verwechseln!",
    "summary": "Bitte nicht verwechseln! Saskia Trebing Mon, 11/30/2026 - 08:08",
    "link": "https://www.monopol-magazin.de/kuenstler-namensvetter-nick-cave",
@@ -14387,6 +14431,16 @@
    "origin": "Google News · Insólito"
   },
   {
+   "title": "All shook up: Hollywood’s ‘queen of movement’ on how to channel Elvis, Freddie Mercury and the Beatles",
+   "summary": "With hits including Bohemian Rhapsody and Saltburn, Polly Bennett has become the film industry’s go-to movement director. She explains how her role is often overlooked and misunderstood There’s no way Rami Malek would have won an Oscar without Polly Bennett. Nor could Austin Butler have turned into…",
+   "link": "https://www.theguardian.com/stage/2026/nov/30/movement-director-polly-bennett-saltburn-bohemian-rhapsody-elvis-beatles",
+   "date": "2026-11-30T05:00:29.000Z",
+   "source": "The Guardian",
+   "author": "Lyndsey Winship",
+   "image": "https://i.guim.co.uk/img/media/ab82f83fd597b4fd3d071c7ac66d18789417634e/644_365_4407_3526/master/4407.jpg?width=700&quality=85&auto=format&fit=max&s=f02b09d57b4d6dbe6b393887320175f8",
+   "origin": "The Guardian · Culture"
+  },
+  {
    "title": "Eintracht Ickern kassiert kuriose Rote Karte: Und schlittert dann in den Keller",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRUlOczJtUDZaSkVTZldZWWR4TnlleUxldDZxSThoQzZmVnJSM0p4ek0yYmg5OHRvcS1mbmIxRUlWbGpUSlcxRS1JNGJxblBuY2V5VThLVHA1LUVXRFFvSEZ6cmgwQTRDQjN5b3RXc0xJN0RiSFVqVkhvdEZrNTAwb0NXUklxZVhWaS1LaTlaSGdySnVJR3RBcXN4ZV9Wa2ZFQW42OUNRWktGdFdFYXBqajI2QWMwR3I4QmhkeDd0dDJnNVdGRVRJRkNFajQtaXhaa0E?oc=5",
@@ -14486,7 +14540,7 @@
   {
    "title": "El insólito empate a votos de PP y PSOE en Ademuz",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeHFBeklpRnhvV0tIOGZ0ZEYyTzBQTTRfUy1nVWlDXzJ3dl9GS2NPM2tmeUxsYVA4cVdtZzZQdWh2XzJIRGhldXhzcWx1alg1amJLa3hkZ1piWWRCYXQ5R0lTYlhpRGVuWHo4UnFlLXlOTUtpMFpYd2FEb2JqdGlxaEw5N005NlhtZE16cHZKamhmWGUxbk5yR2tTbEFrVjJOYUt2dHdULVlCRkVwUDk5LWNHZGtKYXotMVNHVXpsSVRKekV4b3hSRzlzMjgydVVB0gHQAUFVX3lxTE14cUF6SWlGeG9XS0g4ZnRkRjJPMFBNNF9TLWdVaUNfMnd2X0ZLY08za2Z5TGxhUDhxV21nNlB1aHZfMkhEaGV1eHNxbHVqWDVqYktreGRnWmJZZEJhdDlHSVNiWGlEZW5YejhScWUteU5NS2kwWlh3YURvYmp0aXFoTDk3TTk2WG1kTXpwdkpqaGZYZTFuTnJHa1NsQWtWMk5hS3Z0d1QtWUJGRXBQOTktY0dka0phei0xU0dVemxJVEp6RXhveFJHOXMyODJ1VUE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN2xKZVozSERiMndGQngzMjB3dVdKNVEyLW9hVEdneFc0bXZDRGgyMHhsUnlsZHd1Uld1cWJjYVd0UFJibkhsZ2FnX3JESHlxRy1BdTNnWHlpTjBoX2NOV3d5NmZQUXFmY0FQbVFNelU3UlJaQ0lfUk1xU3Rwc2xfdkVYVk9GSlpOVzd4T0pVUnFBMThLd0YxVExiaGtOQW85OWxDQ2gxWktKMGl5TGpXSHNKUXpHUXpLMld2N2F3OW9XTzZySGtJNktKc9IB0AFBVV95cUxNeHFBeklpRnhvV0tIOGZ0ZEYyTzBQTTRfUy1nVWlDXzJ3dl9GS2NPM2tmeUxsYVA4cVdtZzZQdWh2XzJIRGhldXhzcWx1alg1amJLa3hkZ1piWWRCYXQ5R0lTYlhpRGVuWHo4UnFlLXlOTUtpMFpYd2FEb2JqdGlxaEw5N005NlhtZE16cHZKamhmWGUxbk5yR2tTbEFrVjJOYUt2dHdULVlCRkVwUDk5LWNHZGtKYXotMVNHVXpsSVRKekV4b3hSRzlzMjgydVVB?oc=5",
    "date": "2026-11-29T21:24:21.000Z",
    "source": "Levante-EMV",
    "origin": "Google News · Insólito"
@@ -14601,28 +14655,12 @@
    "origin": "Google News · Energía"
   },
   {
-   "title": "Un apagón obliga a votar con linternas del móvil en un colegio de Granada durante las elecciones del 29-N: qué ha pasado",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRnJweVlGWVdOdVBvZXRXOTQwNE9DUDhLYVhsQmg2dEFqOTJoSFJCdW42bFFBOWEtSm53bHBZcGFDc3F4X0xRUFczZC1MQXZwUXg0Tl9YZkxrcW83Ym5YUldqVENFRFp1eHgxSzU0VTBud0lCblJvVTcwRVhOX244eGNReHE3T3JrSUxxel81emdzZlptQTlGVUJTQTBQa0hHc1VxUVJ6SUoyeUpKemJmUUJaMA?oc=5",
-   "date": "2026-11-29T19:15:00.000Z",
-   "source": "El Confidencial",
-   "origin": "Google News · Energía"
-  },
-  {
    "title": "Antonelli destaca el rendimiento “surrealista” de Mercedes en Qatar y explica propuesta a Russell",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT2NVVUdjLUJuVzZvWWVjSDNJdFVMemRpX3NtdFdwVzVGVUJ0R0VOOE1odUo1a29EeWRwc2FYSW9VckZER0F5NVotRThyNVRaeUNBU2hXQndZRmdmUll2VFRIa2dlRW1Pd0YwcHVXeDhQOUhaY0I0a21kcWtuQ0pIazNXZTQ4R3d6?oc=5",
    "date": "2026-11-29T19:09:25.000Z",
    "source": "Grande Prêmio",
    "origin": "Google News · Insólito"
-  },
-  {
-   "title": "Un nuevo apagón en el distrito Norte de Granada deja sin luz a un colegio electoral en plena votación",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRHBVd2FBWFlVUHl4VV8ycVZRc2ZPREtwYXh1Y1dZQUVEejdjRm5vek1Dc214TTctX2lGNXYyX2JmNjFsT0VaSXNNbFlXcmdwcnZMbGNMWjR5YUwyblFJelRIOVZGdmpYYnN0ZjEzTlNCbVp3NllEVi1FTDhzV1pJaUtzYXg0Y2laQlVDUHZXQ3dmU2lmVXF3V0ptRmhuZVVYbWRDeHl3MVdCX2J0Z3oxT3Y4TWZjaWxlelNES0lBTllDdFNFZzB0c2RKd9IBywFBVV95cUxPRHBVd2FBWFlVUHl4VV8ycVZRc2ZPREtwYXh1Y1dZQUVEejdjRm5vek1Dc214TTctX2lGNXYyX2JmNjFsT0VaSXNNbFlXcmdwcnZMbGNMWjR5YUwyblFJelRIOVZGdmpYYnN0ZjEzTlNCbVp3NllEVi1FTDhzV1pJaUtzYXg0Y2laQlVDUHZXQ3dmU2lmVXF3V0ptRmhuZVVYbWRDeHl3MVdCX2J0Z3oxT3Y4TWZjaWxlelNES0lBTllDdFNFZzB0c2RKdw?oc=5",
-   "date": "2026-11-29T18:59:18.000Z",
-   "source": "elDiario.es",
-   "origin": "Google News · Energía"
   },
   {
    "title": "Final surrealista: el VAR le 'birla' un penalti clamoroso al City en el 96'",
@@ -14696,7 +14734,7 @@
   {
    "title": "Si te gusta 'Dune', no te puedes perder esta joya oculta surrealista del mismo director",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zSWN6cDU3czdPc0hlQW5YRWVEQ0V4VS1DdGlDWF9MQ2JLZnNkOWhqd0xfYlVyeWFmQ0RTb1hUUmVkbVJoYk5hR0ljRFp3X05QQ1ZxMlNMMUZiSFFpcUoyUVFxUE1aSWlmMWw4d1ZyYlfSAXBBVV95cUxOM0ljenA1N3M3T3NIZUFuWEVlRENFeFUtQ3RpQ1hfTENiS2ZzZDloandMX2JVcnlhZkNEU29YVFJlZG1SaGJOYUdJY0Rad19OUENWcTJTTDFGYkhRaXFKMlFRcVBNWklpZjFsOHdWcmJX?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFaWVqUnVGTDAwemhXT3A3Wl95SnJ4Z1NiMGNRTUE5ajZnem0xSlNvNEpROWZmXzdQT0xIejdLV1JrNDkwT3pQOWN5eTI4aDgxbzVkOVdrX1d5UWY3V05ocDFYd0hOLTZXU09Z0gFwQVVfeXFMTjNJY3pwNTdzN09zSGVBblhFZURDRXhVLUN0aUNYX0xDYktmc2Q5aGp3TF9iVXJ5YWZDRFNvWFRSZWRtUmhiTmFHSWNEWndfTlBDVnEyU0wxRmJIUWlxSjJRUXFQTVpJaWYxbDh3VnJiVw?oc=5",
    "date": "2026-11-29T17:30:00.000Z",
    "source": "SensaCine.com",
    "origin": "Google News · Insólito"
@@ -15538,15 +15576,6 @@
    "origin": "20minutos · Gonzoo"
   },
   {
-   "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-   "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-   "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-28T14:10:01.000Z",
-   "source": "BBC News",
-   "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg",
-   "origin": "BBC News · World"
-  },
-  {
    "title": "Verwaltungsrat schlägt vor: Nadja Scholz soll Intendantin des Deutschlandradios werden",
    "summary": "Das Deutschlandradio soll von einer Intendantin geführt werden. Das schlägt der Verwaltungsrat vor. Käme Nadja Scholz ins Amt, könnte sie den umstrittenen Radikalumbau des Programms fortführen. Wenn der Hörfunkrat zustimmt.",
    "link": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/nadja-scholz-soll-intendantin-des-deutschlandradios-werden-accg-201725892.html",
@@ -15782,7 +15811,7 @@
   {
    "title": "Una manada de elefantes carga contra un grupo de turistas en plena excursión y uno de ellos encuentra un insólito escondite",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNTnp3aG9VQ0szVmgyTU5hTEdhMktrZ3hZQ05NaHgyMGVZLUV2Y290eHUtTk9TS281RXo2cUcxTFlHWkFrb293aUFpN0tTcDR0REtmMFlqLTZCWTJ5YmhmYmFFUGxtb1FPVnNPb3ZhcktjS1JzTk1SN1NkY1JTWnp6LXNENG9qcWduYjM3djN3RGd4bEY0Q1BNWXRiT2RSM090eFFKelZGV0dKVW5KRkd4VFlFR1JuOENIdEppWnJDQ28xQWdjMXkyN1pxdXRaQUpBZDhudnFJVFlLMkxDYnpKWE9KQnc0eFMzTnZ6ay1OZWdFM2c5N1VjYjc1Z1FqSEhCdXZUdWFNVDVCXzJsVzRYR1BB0gGSAkFVX3lxTE1Oendob1VDSzNWaDJNTmFMR2EyS2tneFlDTk1oeDIwZVktRXZjb3R4dS1OT1NLbzVFejZxRzFMWUdaQWtvb3dpQWk3S1NwNHRES2YwWWotNkJZMnliaGZiYUVQbG1vUU9Wc09vdmFyS2NLUnNOTVI3U2RjUlNaenotc0Q0b2pxZ25iMzd2M3dEZ3hsRjRDUE1ZdGJPZFIzT3R4UUp6VkZXR0pVbkpGR3hUWUVHUm44Q0h0SmlackNDbzFBZ2MxeTI3WnF1dFpBSkFkOG52cUlUWUsyTENiekpYT0pCdzR4UzNOdnprLU5lZ0UzZzk3VWNiNzVnUWpISEJ1dlR1YU1UNUJfMmxXNFhHUEE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVS0xLWVxekp5Qlk0SDU5Vm5yUXNxUGZxZEluSDRlVnZoN1U3ZmprSFlLOVZsdlhhMmgxSFRiOU10Y1lJYjgxVjdGWEJvaHhRZ0hwTlNYa2FLT3J0N3lyZ3VNdlhFZ3NMeWVoYkRvQlRCOUZVczhtbTU1WkwzaGZVQ1lJRDIwN0xSaXl2eERXVGZCWUl3YXI1endkREF2SDhUTmdXd0RLcDhrZWxFckJZWXlEQ3dFNjRITGFXRS13V2ZoT3dPeWJhTkZVMGZJazliZUl2TEVSV3BjWkpwdG5xeDdoRTI3aVRvWmZmN1BzaUNFX1NYT0ZhbjdjanR3QdIBkgJBVV95cUxNTnp3aG9VQ0szVmgyTU5hTEdhMktrZ3hZQ05NaHgyMGVZLUV2Y290eHUtTk9TS281RXo2cUcxTFlHWkFrb293aUFpN0tTcDR0REtmMFlqLTZCWTJ5YmhmYmFFUGxtb1FPVnNPb3ZhcktjS1JzTk1SN1NkY1JTWnp6LXNENG9qcWduYjM3djN3RGd4bEY0Q1BNWXRiT2RSM090eFFKelZGV0dKVW5KRkd4VFlFR1JuOENIdEppWnJDQ28xQWdjMXkyN1pxdXRaQUpBZDhudnFJVFlLMkxDYnpKWE9KQnc0eFMzTnZ6ay1OZWdFM2c5N1VjYjc1Z1FqSEhCdXZUdWFNVDVCXzJsVzRYR1BB?oc=5",
    "date": "2026-11-28T09:32:15.000Z",
    "source": "La Razón",
    "origin": "Google News · Insólito"
@@ -15841,7 +15870,7 @@
   {
    "title": "El buen gesto de Doncic con una fan que acabó en trifulca: la escena es surrealista",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc1FZeW90ZXZ5MWhMajlSM1AtaXB3SGJuQzlvblhFX3JZOUZwWUtqM3RUMFlDUDVDZ2p1bHNISWZ6NThuV1pXRkxETl9ETVozU1VhTXVlMGJsSU9QaHo1cUF2SklNbm5HRmRVT3FuRDI0bmUxU1owcENvSl95WUJZSnJuZjN4RktjaHF6QU9QRVFreE9MMlN0WVVBV1RDY0oxQVRtOUhZekxlQkZZbXV1VEZELTkycFZSVkdSTTFiSno4a2hjbXFQNkFR0gHKAUFVX3lxTE1zUVl5b3RldnkxaExqOVIzUC1pcHdIYm5DOW9uWEVfclk5RnBZS2ozdFQwWUNQNUNnanVsc0hJZno1OG5XWldGTEROX0RNWjNTVWFNdWUwYmxJT1BoejVxQXZKSU1ubkdGZFVPcW5EMjRuZTFTWjBwQ29KX3lZQllKcm5mM3hGS2NocXpBT1BFUWt4T0wyU3RZVUFXVENjSjFBVG05SFl6TGVCRlltdXVURkQtOTJwVlJWR1JNMWJKejhraGNtcVA2QVE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaXBMYzNHV1Azend1TVFhcEtUbnA2UE41T0JPUTlRV1hEbVJpSEZ4d0NGQTJTWWNZZDgySllEQ2xhd28zQ2xZU0dCaTVucFR4bFhxZnNPTUZOUkJDZ0xuclIyb2I1ZTZOT3haU1VXbnpaZFlXNF9EUHB2ZXpfazFrbWtDZXVpOWFTeHN3eWJFNkxtaEtyRWNxMzdaRVYzTVZFSFEyakRveUYydGNzcWRpdzNia3R4UdIBygFBVV95cUxNc1FZeW90ZXZ5MWhMajlSM1AtaXB3SGJuQzlvblhFX3JZOUZwWUtqM3RUMFlDUDVDZ2p1bHNISWZ6NThuV1pXRkxETl9ETVozU1VhTXVlMGJsSU9QaHo1cUF2SklNbm5HRmRVT3FuRDI0bmUxU1owcENvSl95WUJZSnJuZjN4RktjaHF6QU9QRVFreE9MMlN0WVVBV1RDY0oxQVRtOUhZekxlQkZZbXV1VEZELTkycFZSVkdSTTFiSno4a2hjbXFQNkFR?oc=5",
    "date": "2026-11-28T08:05:37.000Z",
    "source": "Diario AS",
    "origin": "Google News · Insólito"
@@ -15912,6 +15941,16 @@
    "date": "2026-11-28T06:02:55.000Z",
    "source": "Euronews.com",
    "origin": "Google News · Energia"
+  },
+  {
+   "title": "‘Who asked that? You should be ashamed of yourself!’: Judi Dench answers questions from Ian McKellen, Lorraine Kelly, David Hare and more",
+   "summary": "Fans and famous friends put their nosiest questions to the 91-year-old actor It’s mid-afternoon and Judi Dench and I are sitting in the “den” of her country house in Surrey. It’s one of the smallest rooms in her Elizabethan home: timber beams, terracotta-painted walls, her father’s consulting-room…",
+   "link": "https://www.theguardian.com/culture/2026/nov/28/judi-dench-actor-interview-answers-questions-ian-mckellen-celia-imrie-lethal-bizzle",
+   "date": "2026-11-28T06:00:35.000Z",
+   "source": "The Guardian",
+   "author": "Brendan O'Hea",
+   "image": "https://i.guim.co.uk/img/media/cf8de296e1c9dea782b0b4470633286a02059dd1/1835_1509_1477_1182/master/1477.png?width=700&quality=85&auto=format&fit=max&s=38230348015ef31b41d7793d313c51bf",
+   "origin": "The Guardian · Culture"
   },
   {
    "title": "Kurios: Ausschuss beschlussunfähig - CDU schickt Mitglied heim",
@@ -17231,7 +17270,7 @@
   {
    "title": "Isack Hadjar explica el insólito fallo que hizo explotar su alerón delantero luchando por ganar en Las Vegas: “Fue una tormenta perfecta”",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQa0t6M2FvQzdnaEsxQXBQMV9TSlhwejZQd1ozVW92d0IyQTZ2cllBeU1CNl81NlM1ek9xeWJ4ejd6RkV6cnBXMkQ3SFczcVQzVFl2NnRNZ1R1SzNKdG5wY1paZVN6MnRNYUE0cFhyWHdBOXc2NGdJaDhVMExSaVFxcXVXeDh4d2tTeGR0eTl4YVA1XzhTd3M3X1FHUFU4Z185NmE2QWVyUHluSF9KVWhqZkp3Mi1tM0doRU9BUTk2QjNSckNGVHliNG5xUUNlcncwLXkxUW9tWGFRMm5HUy1QYUFac3RIOFotVXlNejJaSExhcTZNcUNTSUdHZXI5UVFZT0d2eE5EX0NFYTdGenNwZTliN0pKaFphU2c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOU1Z1d1c3YzBDcmI0UUVfejllUWlOSjlWS2dvX2ZLcVplVGk5Wms4QjdwRUpkTncwSVZTOXlLYUlSNzRsSVRNRjdfbTN4d0dzcHBieXliQ2xPVzk0TDB1clBzUmZPMzJETlM0aXZMV1VYb1FCSFdOTXNndmF5aTVLV18zR1dVWWVhVGpXZG0tZjJHR2ZKUDFKM1JTUFhUeXZnSEhOdTNDNEVRT2F0RzNGQ1VxSF83cXNvRVZSR0N2Y21PSDNaVWpFT0tTM1l2aTlOU0d2OEFSSGkzWGNTdGZ6aFZkWkRVTG9zZWFCcm1PVURnaU9MblBHell1VFlGVENzcTBCM1pmNjJxQQ?oc=5",
    "date": "2026-11-26T15:58:42.000Z",
    "source": "DAZN",
    "origin": "Google News · Insólito"
@@ -18844,6 +18883,14 @@
    "origin": "The Guardian · Books"
   },
   {
+   "title": "Stefan Kühne über sein Aus: \"So kurios habe ich es noch nicht erlebt\"",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbXBjY05PX1BTZmFxRjJEUDh4QjNXNTJHOWhSSVZBd0wzck5sR21lblRzNHhMM1c2Ml9sYzJzR0ZiRjFWQ0hmTU41cUtUOURHNWdldFB2WHR1SVVXYmpwSDFYdVlmRmJTMERKajdLZWpWSDlLV1d5NVROZGRwSFoyekhwRnE2MjVaOGRlM0RkcmlsRnhyYzRMa0JtZWFsZzZZSm9BSA?oc=5",
+   "date": "2026-11-25T06:52:31.000Z",
+   "source": "FuPa ⚽️",
+   "origin": "Google News · Kurioses"
+  },
+  {
    "title": "Yves Klein führt das Rennen an",
    "summary": "Yves Klein führt das Rennen an Alia Lübben Wed, 11/25/2026 - 07:48",
    "link": "https://www.monopol-magazin.de/die-highlights-aus-den-deutschen-herbstauktionen",
@@ -18939,31 +18986,6 @@
    "date": "2026-11-25T01:14:13.000Z",
    "source": "Vietnam.vn",
    "origin": "Google News · Insolito"
-  },
-  {
-   "title": "De ganar un concurso a entrenar en la Champions: la insólita historia del técnico del Sabah, rival del Barça",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUU5YOTdDZlg4dXBSWW9Pbzc4aGhkLV80OVRLM3Y3T1ZXWGUtVkNVWGwtdmJMTHlVU0lkRlUyMG1XUlBkR2ZqdkZpa1Y3bkhxOE5zNnpSQnBxVlJISWc2Wmc5UWtMWTJ6YlFsX3oyaEROYzZKUXdWZF9KZDJWbXFoZ3hDbWRzZE1lVHlzcy1kejRFMjNFckZCU0oxRTN0dlZvX1M2cmZENm9JZGVGLUN5MTZXbkVuaVVyS0xmVtIBwgFBVV95cUxQZy0wc21lcEhRcGpZZEtSd3RlSng2SWFrV01Td0RVVHBnRW5hRmdZMmd2Wmp3SVozaG5tRlZmak9VOFdoel9uVFhyaElkZHBTR09XMUJTLTJWRFBkay1ncFBlYV8tYi1kMkt5bUItNXQwcGpadDEzVHozVGQ0YjNSbWlYMjV3aW1zNl9MWVlxYk5uMnc4RGMyTWhjeTltcTNLbFpnTWhjNlJib2U3T3pSYXZoQ0p5SzlWYzM0Y2R1X1dDZw?oc=5",
-   "date": "2026-11-25T00:57:04.000Z",
-   "source": "ABC",
-   "origin": "Google News · Insólito"
-  },
-  {
-   "title": "¡Insólito! Senegal recuperó el título de la Copa Africana tras una decisión del TAS y Marruecos anuncia otra batalla legal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbkhzNXdQS0ZBRXg3dU1DdThDa283eHhibjBFZlhPT1RCOFpOUGlTZmdERFg0eVU5bzRLWjJDbUJ6MGd5Qm1Jdy02Y1kwOEYyU0hLbWhPdC1qRmJzZjR2V2NTZ2czVVRGeEh5ajdhejMwcHppWjBSQXpsa1FUdDJOMDAtYzFCRlVRempxek5odm9Nb1BpZnhfeWZFS3pWMjhRczRpN054dlRQU2pVSTUxcjQ4LU9BTVg40gG-AUFVX3lxTE94Qjd4TTRtc2lBS0lJaGZlQjU1RGx1ZHd2N3FBZ2l4UGozakRGMWhyLXpUODBtZUdoYW5lZEFnNDlNZ1lkbDM0aFNzR19YVkZPdDh1SllXZW1rWUlOOGtFWThHb0NrS1hyMHNtNEZtcHk3S05uNXNObVBxYTgyWnNMSkpsS21PRDkxNWM0dWpDY3dKZEZ0MzRMeG50ZlBhUGc3ZENBMm1KRURaTC1lazdISm5sSlQ2SmkxZWI3SXc?oc=5",
-   "date": "2026-11-25T00:41:26.000Z",
-   "source": "El Colombiano",
-   "author": "El Colombiano",
-   "origin": "Google News · Insólito"
-  },
-  {
-   "title": "\"Cometí una locura\": Naya Fácil sorprende con insólita compra y anuncia regalo para sus seguidores",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVkFyeU5DS0ZNWk96UXJmMmJFbHlTMjlNVDVRNjhhcVQ5b2t2VWd5aWhUYVhkQXptVDRiN3dtMV93RGlkSE1laThHeU85N1o2VUJWWWZCM1VrOVN0NHVsc1QtMV85RWliX2JneWF0NnIyR1U3MVZFY0pCSkV1YUxrWUtPM29UOW92a2FNLXhWYlJ6SU1JR1JrZE9ZVUZ5TEo2aGVJZk5UcWx5Sm_SAbABQVVfeXFMT3paUWc3TWpIaE9CVVkxc1pjUzdnd3NTb29rUFAzbmtYU20tX0xxbmVoUVNEaWdKcWc5RkhLdm5YaVJXck92OFRLMTVEY1lCcE82cEk0WWxRYzNLUWdVNmNGVnctWGVsNzBVajZYRTdFbzNsT0lMRXV1aklPNVVjT0prS0hWbm1WRlZKeXFIY0xrV3o5b3NxRHlDdVdUTlJkRmxVTVh3TlVYTVZfMlRYSzU?oc=5",
-   "date": "2026-11-25T00:21:00.000Z",
-   "source": "24horas",
-   "origin": "Google News · Insólito"
   },
   {
    "title": "La NASA centra un asteroide: Hera svela un mondo insolito",
@@ -19296,16 +19318,6 @@
    "origin": "Google News · Kurioses"
   },
   {
-   "title": "Tabus vermeiden: Was meine Kinder über meine Mutter wissen sollen",
-   "summary": "Wenn die eine Oma keine Geschenke macht und nie zum Geburtstag gratuliert: Der Umgang mit den Gebrechen der eigenen Eltern vor den eigenen Kindern ist eine Herausforderung. Über eine Entscheidung zur Aufrichtigkeit.",
-   "link": "https://www.faz.net/aktuell/feuilleton/kolumnen/schlaflos/sollen-kinder-die-wahrheit-ueber-ihre-grosseltern-wissen-accg-201693639.html",
-   "date": "2026-11-24T13:17:52.000Z",
-   "source": "FAZ",
-   "author": "Matthias Heinrich",
-   "image": "https://media0.faz.net/image/3c77f4dec4a7/w5700h3206x0y594/202611/de0bee7a-e8c0-45f0-a732-ce417e6299ec/die-kinder-merken-es-ja-doch.webp",
-   "origin": "FAZ · Feuilleton"
-  },
-  {
    "title": "My Whale Poem",
    "summary": "“In 2026, I noticed people discussing my poem on X. Pangram had identified it as 100 percent AI-generated.”",
    "link": "https://www.theparisreview.org/blog/2026/11/24/my-whale-poem-tao-lin/",
@@ -19365,25 +19377,6 @@
    "author": "Maeve McClenaghan and Rachael Healy",
    "image": "https://i.guim.co.uk/img/media/b8334fd711ff695b45c619061e440a6bb99aeee5/1_0_4998_4000/master/4998.jpg?width=700&quality=85&auto=format&fit=max&s=d520714c749fd98b35ccd79086255ae5",
    "origin": "The Guardian · Books"
-  },
-  {
-   "title": "Tagebuch des Papstes: Er sah mich mit feurigen Augen an",
-   "summary": "Papst Franziskus begegnete mehrmals dem Teufel. Das vertraute er seinem Tagebuch an. In Italien sind die Aufzeichnungen jetzt als Buch erschienen.",
-   "link": "https://www.faz.net/aktuell/feuilleton/debatten/tagebuch-papst-franziskus-auge-in-auge-mit-dem-teufel-accg-201712179.html",
-   "date": "2026-11-24T11:59:25.000Z",
-   "source": "FAZ",
-   "author": "Karen Krüger, Mailand",
-   "image": "https://media0.faz.net/image/b64157c9c568/w4957h2788x0y296/202511/43600.0.203543045/ich-habe-entdeckt-dass-der.webp",
-   "origin": "FAZ · Feuilleton"
-  },
-  {
-   "title": "Shortlist-Ausstellung zum Young Generation Art Award in Berlin",
-   "summary": "Shortlist-Ausstellung zum Young Generation Art Award in Berlin Saskia Trebing Tue, 11/24/2026 - 12:43",
-   "link": "https://www.monopol-magazin.de/shortlist-ausstellung-zum-young-generation-art-award-berlin",
-   "date": "2026-11-24T11:43:12.000Z",
-   "source": "Monopol",
-   "author": "Saskia Trebing",
-   "origin": "Monopol"
   },
   {
    "title": "Tierisch gute Kombination: Schweineidylle mit Couchfaktor und Auslauf",
@@ -20790,30 +20783,6 @@
    "origin": "Google News · Insolito"
   },
   {
-   "title": "Niente emoji 3D di Google sui Galaxy: il motivo è bizzarro",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQWdHYWo4Q1RPYV9CN1hUWXQ3Ri1Ha0Q1akQ0V2FVNWJydnM2T3pieXZ6OGVXNnN3S2NXeEd6OV94Y01VOHhOU3dOdGdxV2ZGZmo4NlZLc1dmZldLc3pmU1dQamdiRjMyaVhPejBUUTkyUDFydWhIWTJzMFhTbnlCdDlzRVNUVndOQkVVUFpmaG5DU0pqMzhPNU5OSQ?oc=5",
-   "date": "2026-11-20T14:57:17.000Z",
-   "source": "Tom's Hardware",
-   "origin": "Google News · Insolito"
-  },
-  {
-   "title": "Teatro Martinitt | va in scena il surreale spettacolo UBU 30 novembre",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVXd4Z21zUU1mTWljcDZ2NkhmM01BdTVNVDkxZ1BxVmx6N1VyMzIyVFRaZFFvalBONk8zMmFNMXpyWlhVNTI2eXE0ZUVsQTAycFRLd2lQRERCaVRNS2kzMEl3ZUNxLU1peldxb0hlZFktQkxsNVF0WnltU29KVHRZbHlpYlMyTDVHY25YU19mcHluV2Z0aUJiNEFycXFNNUJmcy1wUXlDYlN6SENkanRv?oc=5",
-   "date": "2026-11-20T14:16:35.000Z",
-   "source": "Zazoom Social News",
-   "origin": "Google News · Insolito"
-  },
-  {
-   "title": "Noemi Bocchi si è presentata nel salotto di Ballando segreto con una maglia insolita | una felpa grigia con sopra il codice fiscale dell’ex capitano della Roma",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQQ25zMVNfRm1adGFFRXVDR2JRNGE5UjJYdWZ3UGxsRERJM0dVSjZwYlhGYkR6SHdSX3FWanZnMkwzRlBQYTNVanhOdklmRy14V0NzbW9GYTNON1BZM3pkdlhrQlh2ZDg5QmlZYkEwRWk1QU5JcmxLZkYwMjlqclJadG5JSkIzd1FudHRRSmtTamVvTjVQc2RhUXZkUlpMcXFDemxHTGZxRVVLWS1BSzZtU0xiUVMtbGZRYjRDUTh2WktvbmRnUW1CNWpCc0xmbl9WeVpjMmxSTUh1S2R1MUhkRUgyOFRESzVuc0F6SWh3SGcydlBqRjlYWmwxbUdZZzE2UVNDam1OYkxkblRnNUJOVm55V2ZmWEZGVzFXN240aXJjM25LWHc?oc=5",
-   "date": "2026-11-20T14:01:35.000Z",
-   "source": "Zazoom Social News",
-   "origin": "Google News · Insolito"
-  },
-  {
    "title": "In Peacock's 'Dig,' Amy Poehler Plays an Archaeologist Who Discovers an Extraordinary Statue in Greece. What Do Real Experts Think of the TV Series?",
    "summary": "Co-created by Michael Schur, the show is based on Kate Myers' 2023 novel, \"Excavations.\" All ten episodes will be available to stream on November 23",
    "link": "https://www.smithsonianmag.com/history/in-peacocks-dig-amy-poehler-plays-an-archaeologist-who-discovers-an-extraordinary-statue-in-greece-what-do-real-experts-think-of-the-tv-series-180989869/",
@@ -21054,6 +21023,219 @@
    "origin": "Open Culture"
   },
   {
+   "title": "Adnoc’s XRG backs Argentina deal as $51 billion LNG project gets final go-ahead",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU3B6XzM4UHNJVWhnWC1McjBCQXFLVWdqWUNsUGVVb2lhbTRVT1VINXRyNVFQWXVjTEltbl9oaThNOHBVanBiMURiS2d0dFJWSDRLTnBxalpLMTcyTVZaYXlOUnpHX3pVU29kQmxlVE1iZTIyRUJNUEZYU3A4OE11WEV4TEF0YlVYNW9iNVBoTXZpUEJObXFhc0lOT3FyVjF4bFRLMVl3dmF5djRhc05xZWFseUtLZ9IBvgFBVV95cUxQbkNGZG1tbEg5UGd4Mk1feURlckZlNFQ4OWJXaENHbHc4Vk9HM2F4QXk4N3d3SG42NV9zS21qRjRsRElsVUF3c1A4UVlObm1Lb3RjU1V4SDZuck51NEU3Mmd4Z3BNR19sTWJwNkVuc3FUSW5FWVVhVWh0VGFGWjZRaGc4NGlUcFlpNVktSGkzWVFsaHpKWm1ISEo1eEF6Y1ZfRmg5VXptLUprckZ2bFBQeW0xQXRURTJ6RFl5cldR?oc=5",
+   "date": "2026-11-30T15:07:42.000Z",
+   "source": "Khaleej Times",
+   "origin": "Google News · Energy"
+  },
+  {
+   "title": "Eni raggiunge la decisione finale di investimento per il Gnl di Vaca Muerta in Argentina",
+   "summary": "Nel 2030 il primo gas dall’accordo con la partecipata Ypf e Xrg, il braccio operativo di Adnoc. Descalzi: “Abbiamo bisogno di più gas per la sicurezza energetica”",
+   "link": "https://www.repubblica.it/economia/2026/11/30/news/eni_decisione_finale_investimento_gas_vaca_muerta_argentina-425761098/?rss",
+   "date": "2026-11-30T15:06:24.000Z",
+   "source": "la Repubblica",
+   "image": "https://www.repstatic.it/content/nazionale/img/2026/11/30/160610278-8bcb423e-fd68-497b-a30e-dc7ae03dd9b7.jpg",
+   "origin": "la Repubblica · Economia"
+  },
+  {
+   "title": "Merz warns Ukraine not to widen war with strikes on Russian ships",
+   "summary": "The German chancellor said Ukrainian attacks on Russian ships in the Mediterranean and the Baltic may be \"legitimate,\" but nevertheless \"we do not want it.\"",
+   "link": "https://www.politico.eu/article/friedrich-merz-warns-ukraine-not-to-widen-war-with-strikes-on-russian-ships/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "date": "2026-11-30T15:03:27.000Z",
+   "source": "POLITICO Europe",
+   "author": "Thibault Krause",
+   "origin": "POLITICO Europe"
+  },
+  {
+   "title": "Ato Vallecamonica, dopo il via libera di Arera ora tocca alla Regione",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDNCa3BsS2tTMjg0RXhfNGlIaE5BcGVfSC1PNlBHS2J0YkluZzdlMng1ZVFJMnZHUUZMNWR5WGFWbXdNVUpBSnRhZXJWazJ5RFVkU0RHdkRiNzk5dmQ4NzJNMEFXSzJrUmhBdDVLcmdjc25RTmJPVGRuWmh5TUNVZkQya1I3LW5jR25ySVRrV0JDUmxMczlWOXdfRzRVS1BCYWh4Zm9sTlVxanJ3dHRwRTFR?oc=5",
+   "date": "2026-11-30T15:01:19.000Z",
+   "source": "Giornale di Brescia",
+   "origin": "Google News · Energia"
+  },
+  {
+   "title": "Gli Art Days di Napoli e della Campania arrivano alla sesta edizione: intervista alle ideatrici",
+   "summary": "Martina Campese e Letizia Mari ci raccontano la crescita di Art Days – Napoli Campania: una manifestazione che in sei edizioni ha coinvolto oltre 170 realtà e costruito una rete di relazioni tra istituzioni, artisti e spazi indipendenti del territorio L’articolo \" Gli Art Days di Napoli e della…",
+   "link": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/11/art-days-napoli-campania-2026-intervista/",
+   "date": "2026-11-30T15:00:00.000Z",
+   "source": "Artribune",
+   "author": "Ludovica Palmieri",
+   "image": "https://www.artribune.com/wp-content/uploads/2026/11/ritratto-demichelis-aurora-the-others-attiva-cultural-projects.webp",
+   "origin": "Artribune"
+  },
+  {
+   "title": "Deutscher Tanzpreis in Essen: Gala im Aalto mit vielen Programm-Highlights",
+   "titleEn": "German Dance Award in Essen: Gala at the Aalto Theater with many program highlights",
+   "summary": "Veranstalter versprechen „einen Abend herausragender Tanzkunst“ mit intimen Duetten und großen Ensemblewerken. Beim „Bolero X“ sind auch Folkwang-Studierende dabei.",
+   "link": "https://www.waz.de/lokales/essen/article413801499/deutscher-tanzpreis-in-essen-gala-im-aalto-mit-vielen-programm-highlights.html",
+   "date": "2026-11-30T15:00:00.000Z",
+   "source": "WAZ Essen",
+   "image": "https://img.sparknews.funkemedien.de/413816966/413816966_1796048548_v16_9_600.jpeg",
+   "origin": "WAZ Essen"
+  },
+  {
+   "title": "Fundación Ibercaja cancela una charla sobre vivienda en Zaragoza: “Es un claro acto de censura”",
+   "summary": "La entidad argumenta “el elevado nivel de polarización” y “razones de oportunidad institucional y de contexto” para suspender de la presentación del libro ‘Generación inquilina’, de Javier Gil, donde denuncia las prácticas rentistas",
+   "link": "https://elpais.com/cultura/2026-11-30/fundacion-ibercaja-cancela-una-charla-sobre-vivienda-en-zaragoza-es-un-claro-acto-de-censura.html",
+   "date": "2026-11-30T14:55:07.000Z",
+   "source": "El País",
+   "author": "Sergio C Fanjul",
+   "image": "https://imagenes.elpais.com/resizer/v2/GVNSEHX7FJEK7L5VBRBWD3C2CE.jpg?auth=cba1ccedffdaad9343ae81913b7f4a927eb35802b9be5816635cc6060956e3a5",
+   "origin": "El País · Cultura"
+  },
+  {
+   "title": "ARERA approva il quadro strategico 2026-2029",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZjBVdjNhZUFjZ3ZfbzlLc1g4ejJKT3dvRlJxZ3pEXzQ1MDlHNmJiclE3LWhsLXpYV2lydkg4UUpVcGEwalF1d0tHeFZQZnk4S1NFREhWSGp0NWZzVkpVbnJ4YVpMMnJfU1JIRjFSSlI5blVJZmcyVDdlUWUtSENKRnN1UmthZw?oc=5",
+   "date": "2026-11-30T14:54:55.000Z",
+   "source": "FASI.eu",
+   "origin": "Google News · Energia"
+  },
+  {
+   "title": "Merz lobt Papst, weil er auch an Sonn- und Feiertagen arbeitet",
+   "summary": "Vatikan (dpo) - Bei seiner Privataudienz im Vatikan sprach Friedrich Merz mit Papst Leo XIV. über viele Dinge – den Ukrainekrieg, künstliche Intelligenz, die Frage nach Sündenvergebung, falls man versehentlich im Sommer 2013 mit dem Privatflugzeug einen Obdachlosen überrollt hat. Zum Schluss des…",
+   "link": "https://api.follow.it/track-rss-story-click/v3/hVR569XapuSMJm4XTKGyCwgsbnJ6wvLl?utm_source=follow.it",
+   "date": "2026-11-30T14:54:37.000Z",
+   "source": "Der Postillon",
+   "image": "https://api.follow.it/track-rss-story-loaded/v1/03kuUa3f2hbqTG5sZ7ex-2sGk81fO-bN",
+   "origin": "Der Postillon"
+  },
+  {
+   "title": "Spain's Sanchez resigns as Socialist Party leader after election loss",
+   "summary": "⁠Spain's caretaker ​Prime Minister Pedro Sanchez stepped down on Monday as ​secretary-general of his Socialist Party and as a lawmaker after losing parliamentary elections the day before, he said in a ​televised address. \"Today, ‌I am taking the first ⁠step so that this great party, this…",
+   "link": "https://www.france24.com/en/video/20261130-spain-s-sanchez-resigns-as-socialist-party-leader-after-election-loss",
+   "date": "2026-11-30T14:53:54.000Z",
+   "source": "France 24",
+   "author": "FRANCE24",
+   "image": "https://s.france24.com/media/display/6c3bfc74-ecca-11f1-8fe2-2196f73d5710/w:1024/p:16x9/EN-20261130-140523-141003-CS-01.jpg",
+   "origin": "France 24"
+  },
+  {
+   "title": "Eni reaches final investment decision for Vaca Muerta LNG in Argentina",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWXFkWlJCcWJfR0w0dVlkSE5oMkVSb19FZTR4SEFjcXZKZnVQODlCSE9CVTREOExFR3FWOUJVR25SMjY0enhNVzlqVDVsejVZOTFrMS1sZjVHei1OdEpJSDNLemRHd0xuWHEwZndLdjZnY2gwczZFVVM0SUdUNGtsdmo2Q1lCcjI1UFozcEV6U3JJT2t5NjdsV0FqV0txRkFfaGVDSkJXUlhDQ1dFMlRFeWk4Vi16WXlwckllcUNLenE2bXdYZFAwX0JmdERUUEk?oc=5",
+   "date": "2026-11-30T14:48:06.000Z",
+   "source": "la Repubblica",
+   "origin": "Google News · Energy"
+  },
+  {
+   "title": "Eni, Partners Make Final Investment Decision on Argentina LNG Project",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZWJNSWs4YTVxbk56bFFJMHBjZEVhV2VlTk9mSzFGR1daUmhDRHlhNEF5UnBIZ19IVDlRWFJEeGFPMkVqN0JJX3hiVExCQ3VTazhlUFlsOExySFVxYzRlZDJfXzFMRWVOQm1CV1BQUzBGaHU2N1RsNnZyR2dGZnNOYU1hNG11UjNQN1FaRkNZa0wtbGdYRUROUy1wVjY0UmNvZ2tKOTJOdnpQaTVuaENnOGFaZXVtTlVmU2Rlb3pn?oc=5",
+   "date": "2026-11-30T14:42:20.000Z",
+   "source": "marketscreener.com",
+   "origin": "Google News · Energy"
+  },
+  {
+   "title": "Elements Green breaks ground on 400 MW/1600 MWh Stadorf battery storage project",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUVQxd2V2ak5iQ0U0c00za0RQeTk4MmZvQlZNWW5kQ2x3bWlnUktrbGJTQ1dXcmc2NFRjcU4xRHRrV3YxTjdMYXRCZXp3ZnBicmRwS1Brd2VYUGY1QVVIOXR0VlhFSmtUckdDN0pLUU1UTDR2RWtnRTB1Uk95aGxFYTZydl9YS0t5cVEwazhfOEM0bzVCeEJ2a1dOZUtvMHhmWnV1U2hUQXFtSFJtRXlaYklqSHIxMms0TVFPOEV1WHlaVDBBZGFjR0dBOV8?oc=5",
+   "date": "2026-11-30T14:40:42.000Z",
+   "source": "Energy Global",
+   "origin": "Google News · Power markets"
+  },
+  {
+   "title": "Italy’s Eni and partners approve over $50 billion LNG project in Argentina — ANSA English",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZ2tXTHQzZ3U0VHFDa1Q5NzBrZy1rVVZVc2R0dWJfZUJ5bnpCVXpKLU0zcUZ2YXFSelBkYTRHXzFoVHA4WU1XaURmc0lGOTNyZHBVc0NMVlRQeWFPUDBFN0FqbVJwWlBkdDh5VzE5WWZzTjI5cXhoUGNHX0h5cHVtczcyVkV3UjJva20yWU1EUWlITFlVV08wR05BU3psbWoyMldiYzhwM1J4V3BkbFd1cUF5VGp4MDlmUHhrWllLSDR5cXd1X2l2bHlETnZYUQ?oc=5",
+   "date": "2026-11-30T14:36:39.000Z",
+   "source": "UA.NEWS",
+   "origin": "Google News · Energy"
+  },
+  {
+   "title": "ADNOC's XRG, YPF and Eni approve $51 billion Argentina LNG project",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQblJJZzZBTVpzTVFyTFpaa29zd1J2QVJ0SklmVUppbTVwTVE5RkJkM2k1czRQRG5wSy1jZkpkU1dIYV9kclBfeEc4R1BHYTZ1cWpUVkJYQ0ZJTGVkNVNPQUtmM3pWNFZtUDRZMU1UOU1pNkVyVnpLUkdhZXpSM1VEM0p4UHo3WFhoYzRuT2tjejZBR1g2eXR3Qlp1RHF1eUZqeW1fSjk1UndpSjktX0xZUENB0gHEAUFVX3lxTE9ySkVNQTQyNHRVYXg2OEpqQnc2RDNYYTk2dXJPcFAzMHZndng5d2hhbkFNWDdHSVhuRTB3WTQtVC1xU2FZTDF2SlpobU1wX1BhaHRCVzhLblFMZnhoOS0wTGV6MGpVcHluNWRNRnN6YmRsZ3dMcXZiUjlxZjg5ZUZFeUkyajI1a2N3c19BU1ZTd0FraEFZb3BwMjM0QmdmSmxXTGRzS0V1dS1XcTZ5ZGdIbXZJQmc2SVpjbHE3NklCeS1tUnQ?oc=5",
+   "date": "2026-11-30T14:33:17.000Z",
+   "source": "Gulf News",
+   "origin": "Google News · Energy"
+  },
+  {
+   "title": "'In Plural Form': Bravinsan's Tamil-language love letter to his roots",
+   "summary": "In this arts24 music show, Jennifer Ben Brahim chats with multi-cultural and multi-hyphenate artist Bravinsan. The composer, pianist, producer and songwriter blends neoclassical and electronic influences with the atmospheric textures of film and television scores; something he knows all too well…",
+   "link": "https://www.france24.com/en/tv-shows/arts24/20261130-in-plural-form-bravinsan-s-tamil-language-love-letter-to-his-roots",
+   "date": "2026-11-30T14:33:00.000Z",
+   "source": "France 24",
+   "author": "Jennifer BEN BRAHIM",
+   "image": "https://s.france24.com/media/display/91e4d78c-ecc7-11f1-8694-f9cf020caef6/w:1024/p:16x9/CULTURE30-11-2026-11-00-ING26-CLEAN-A-frame-72550.jpeg",
+   "origin": "France 24"
+  },
+  {
+   "title": "Nach 30 Austritten aus dem BSW: 30 neue Parteien gegründet",
+   "summary": "Dresden (dpo) - Nachdem zwei Drittel der Delegierten auf dem BSW-Parteitag einer Annäherung an die AfD grünes Licht gegeben haben, ist es noch vor Ort zu einer beispiellosen Austrittswelle gekommen: Insgesamt 30 Parteimitglieder kehrten dem BSW den Rücken und gründeten jeweils ihre eigene Partei…",
+   "link": "https://api.follow.it/track-rss-story-click/v3/hVR569XapuSVwrb1GrQiu03LW3k80xfV?utm_source=follow.it",
+   "date": "2026-11-30T14:25:47.000Z",
+   "source": "Der Postillon",
+   "image": "https://api.follow.it/track-rss-story-loaded/v1/fa2WkF2ZepyYtcULIVy1qmsGk81fO-bN",
+   "origin": "Der Postillon"
+  },
+  {
+   "title": "Alessandro Baricco: “Scriveremo opere infinite”",
+   "summary": "L’approdo su Substack per vedersi garantita “assoluta libertà”. La stesura del testo di “Waterloo” come un processo generativo che comprende anche l’interazione con eventi dal vivo. L’autore di “Novecento” racconta il suo nuovo “cantiere”",
+   "link": "https://www.repubblica.it/robinson/2026/11/30/news/alessandro_baricco_intervista_waterloo_substack_scriveremo_opere_infinite-425761029/?rss",
+   "date": "2026-11-30T14:17:04.000Z",
+   "source": "la Repubblica",
+   "image": "https://www.repstatic.it/content/nazionale/img/2026/11/30/151651033-1430b909-fcc6-4749-bb47-c65ae39229ab.jpg",
+   "origin": "la Repubblica · Cultura"
+  },
+  {
+   "title": "YPF, Eni, and XRG take FID on Argentina LNG project",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV0d5TmFGRFFYWF9fTk1QVGRkWGs2VnFPVjdxbmtWTEtsSlNYUmJIWmZzYl9CNm8wYUcwcnJtbTMxaFNBcFIxSHFnUVhoVkZjcU9jaWFNbWVtUDNjd05TalQ0S3R6UU5lSWxWa3doblB0Uk83QmhqMXFFUzJyQ1VPNmt5VFZ3aHRtMWduenJCR0s?oc=5",
+   "date": "2026-11-30T14:16:38.000Z",
+   "source": "LNG Prime",
+   "origin": "Google News · Energy"
+  },
+  {
+   "title": "Eni signs final investment decision for major Argentina LNG project",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQ0JCaHdvVGJyVEhGejdHTm92eXQwSU4zNGo3M3N5VEI1UFFGdGg0NVRxdTVKeC1GLUc2bkJ3bkJpNGVLZ25QQjludGJCT19idEZGOGlGTkRlQ2w1X2NBcFRMbXJ4cUJINEpGdEROeHhXRXJVQ0JTaWRjUjloRzJPMlBWYVpHQlhJalBZYnE4SWNtUnNYbVJfOHNfYWczb1I3Y2pzeW1NbFpFWVpyaXcxTUZvTFV2aGxuNHVGSHFZaW02X0F6NUZxRUVnNjgtSHdsVElpYnd6NHR2ZVc1TXZOaEdRemUtMkdSUGpPbzdBLVlFY0Zw0gH6AUFVX3lxTE1QZVJVVlY0c2MtTjZLWHJfZmhBa0NBNUdPS1VPNFY2R0hwLTJVS1pRUG1iM05xa1VWeDN3Nks1dVhWa1RVd3labmdQRnVfeVJFNjNOWDVPZDI4SzZBNDM2OFR5SUdRWHZwSmg3alZqTGlGOVZ5TzkwZDB5UDVHc015aGZVUElHc2YwSU56UDdSMnJsSTZLaWtuMGVPZDk1N0czcWNhb0VERTNFakVlSnN3ME5ocjVMaGhVbExzRVZBTXVyVVAtUUQzQ0liTXdxY0pOcGhGazBMNlNRZDJiZ284UXhBREMtNWhMOHFIRENhNkZVZjJwVEEtb2c?oc=5",
+   "date": "2026-11-30T14:15:00.000Z",
+   "source": "ANSA",
+   "origin": "Google News · Energy"
+  },
+  {
+   "title": "Fixing energy bills could help some households beat new price cap, experts say",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTV9yNXBlbGlhV3BDQ3cxenZtclpkMk5OSEFpcTNPM3VQNTh1eDd3VDZPMmxjVkI1NmctaEhFYXNubW9MWTNMOTdWYjA4UzQzZFo1VDdpaVVNUVd6bDRPbzJrVXhSSnJwYVdFdU9XV1Fmejl3UmZJWGNqY19KTmF0Vzkwcm1vZW1WY3RPa1RRT0FsLVZodTNqRTJ1VklaSWxpU2o0cXBhYTRoODBkajE0ZWpIZEdGbkJHOVI1VQ?oc=5",
+   "date": "2026-11-30T14:11:49.000Z",
+   "source": "Ipswich Star",
+   "origin": "Google News · Energy"
+  },
+  {
+   "title": "Ex-Philippines leader Duterte pleads not guilty at start of ICC trial",
+   "summary": "Former Philippines president Rodrigo Duterte pleaded not guilty to all charges of crimes against humanity as his landmark International Criminal Court trial opened Monday over murders allegedly committed during his \"war on drugs\". France 24's Fernande Van Tets has the latest from The Hague.",
+   "link": "https://www.france24.com/en/video/20261130-ex-philippines-leader-duterte-pleads-not-guilty-at-start-of-icc-trial",
+   "date": "2026-11-30T14:05:25.000Z",
+   "source": "France 24",
+   "author": "FRANCE24",
+   "image": "https://s.france24.com/media/display/46d7ad58-ecc4-11f1-a017-f3f429403790/w:1024/p:16x9/EN-20261130-131810-132027-CS.jpg",
+   "origin": "France 24"
+  },
+  {
+   "title": "Paris appeals court upholds Sarkozy's conspiracy conviction",
+   "summary": "A Paris appeals court on Monday upheld former French President Nicolas ​Sarkozy's conviction for criminal conspiracy over attempts to raise campaign funds from Libya, but found him not guilty of corruption due to presidential immunity at the time. While presiding ​judge Olivier ‌Géron ruled out…",
+   "link": "https://www.france24.com/en/video/20261130-paris-appeals-court-upholds-sarkozy-s-conspiracy-conviction",
+   "date": "2026-11-30T14:03:56.000Z",
+   "source": "France 24",
+   "author": "FRANCE24",
+   "image": "https://s.france24.com/media/display/5024ada6-ecc5-11f1-a0c7-f3f429403790/w:1024/p:16x9/EN-20261130-140227-140519-CS.jpg",
+   "origin": "France 24"
+  },
+  {
+   "title": "Spain's left ‘utterly distraught’ as far right poised to enter government",
+   "summary": "France 24's Antonia Kerrigan reports from Madrid following the victory by right-wing and far-right parties in the country's election. She says that Socialist Party supporters were left \"utterly distraught\" by the defeat as it will see the far-right return to power for the first time since Franco's…",
+   "link": "https://www.france24.com/en/video/20261130-spain-s-left-utterly-distraught-as-far-right-set-to-return-to-power",
+   "date": "2026-11-30T14:02:13.000Z",
+   "source": "France 24",
+   "author": "FRANCE24",
+   "image": "https://s.france24.com/media/display/a93ebd34-ecc3-11f1-bc51-7f8fe5b7a3f8/w:1024/p:16x9/EN-20261130-130258-130644-CS.jpg",
+   "origin": "France 24"
+  },
+  {
    "title": "HHS Launches Civil Sperm Corps To Boost U.S. Fertility",
    "summary": "WASHINGTON—In what federal officials described as a “life-changing” opportunity for millions of young, virile American men, the Department of Health and Human Services on Thursday launched a Civil Sperm Corps program to boost the nation’s fertility. “Currently, U.S. birth rates are at a historic…",
    "link": "https://theonion.com/hhs-launches-civil-sperm-corps-to-boost-u-s-fertility/",
@@ -21063,6 +21245,24 @@
    "image": "https://theonion.com/wp-content/uploads/2026/11/HHS_Launches_Civil_Sperm-NIB-IHA.jpg",
    "imgChecked": true,
    "origin": "The Onion"
+  },
+  {
+   "title": "Israel's Eisenkot, Netanyahu find no agreement at coalition talks",
+   "summary": "Gadi Eisenkot, leader of Israel's centre-right Yashar party, appeared to play down the prospects of forming a unity government with Israeli Prime Minister Benjamin Netanyahu after the two men held two-hour talks on Sunday in Tel Aviv. Rather than an alliance with Netanyahu, Eisenkot, a former…",
+   "link": "https://www.france24.com/en/video/20261130-israel-s-eisenkot-netanyahu-find-no-agreement-at-coalition-talks",
+   "date": "2026-11-30T13:59:17.000Z",
+   "source": "France 24",
+   "author": "FRANCE24",
+   "image": "https://s.france24.com/media/display/e671835e-ecbd-11f1-b54e-2196f73d5710/w:1024/p:16x9/EN-20261130-120847-121030-CS.jpg",
+   "origin": "France 24"
+  },
+  {
+   "title": "Who is Santiago Abascal, Vox leader who holds the key to Spain’s government",
+   "summary": "Abascal espouses an 'ethnic, exclusionary vision' of Spain directed at both internal and external enemies.",
+   "link": "https://www.aljazeera.com/news/2026/11/30/who-is-santiago-abascal-vox-leader-who-holds-the-key-to-spains-government?traffic_source=rss",
+   "date": "2026-11-30T13:57:58.000Z",
+   "source": "Al Jazeera",
+   "origin": "Al Jazeera"
   },
   {
    "title": "OSCE seeks to elect its presidency amid war and mistrust",
@@ -21075,21 +21275,14 @@
   },
   {
    "title": "Vom Kaffee zur Kunst: Henning Baum verliest „60 Bohnen für Beethoven“",
+   "titleEn": "From coffee to art: Henning Baum reads \"60 Beans for Beethoven\"",
    "summary": "Amüsanter Start ins Beethoven-Jubiläumsjahr: Schauspieler Henning Baum präsentiert den Komponisten und seine Marotten. Das Concerto Köln spielt Werke des Meisters.",
    "link": "https://www.waz.de/lokales/essen/article413716990/vom-kaffee-zur-kunst-henning-baum-verliest-60-bohnen-fuer-beethoven.html",
    "date": "2026-11-30T13:55:34.000Z",
    "source": "WAZ Essen",
    "author": "Klaus Albrecht",
-   "image": "https://img.sparknews.funkemedien.de/413819078/413819078_1796046933_v16_9_600.jpeg",
+   "image": "https://img.sparknews.funkemedien.de/413819887/413819887_1796047911_v16_9_600.jpeg",
    "origin": "WAZ Essen"
-  },
-  {
-   "title": "Arera pubblica gli stipendi, confermati gli aumenti",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kQ192MTVaZmd5YzRkbHpOT3dtVWdaTVlxY3dxYWpGTHJVdnRER1FFS2haTTFHQWVRV0cwLVZSalUzajc3bHJNblptZ1hhbmt3U1pDM0c4ckdmTGhIV2RoWVp1NnQtUQ?oc=5",
-   "date": "2026-11-30T13:54:51.000Z",
-   "source": "Staffetta Quotidiana",
-   "origin": "Google News · Energia"
   },
   {
    "title": "Cheniere takes FID on first Sabine Pass LNG expansion phase",
@@ -21098,6 +21291,15 @@
    "date": "2026-11-30T13:46:25.000Z",
    "source": "LNG Prime",
    "origin": "Google News · Energy"
+  },
+  {
+   "title": "East Java protests and Kashmiri fog: photos of the day – Monday",
+   "summary": "The Guardian’s picture editors select photographs, updated throughout the day, from around the world",
+   "link": "https://www.theguardian.com/news/gallery/2026/nov/30/east-java-protests-and-kashmiri-fog-photos-of-the-day-monday",
+   "date": "2026-11-30T13:45:11.000Z",
+   "source": "The Guardian",
+   "image": "https://i.guim.co.uk/img/media/195c8495baadcd17abe06d34c057431201d1f50f/0_0_5000_4000/master/5000.png?width=700&quality=85&auto=format&fit=max&s=abf7b9432a48438110454c4211fe6876",
+   "origin": "The Guardian · Culture"
   },
   {
    "title": "Javokhir Sindarov leads Gukesh Dommaraju in World Chess Championship final",
@@ -21118,12 +21320,28 @@
    "origin": "pv magazine Deutschland"
   },
   {
+   "title": "LNG: EU approves €330 million in Italian state aid for regasification terminals in Piombino and Ravenna",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSzRVMWVSSUVTVElfVkY5WWY0UDBYRlhUOVBfUUpVcm9TYk5JNkxJOWMzV2tjVmE0NWNJNHBTVUtTQW8ySlRYZEpXTF8xNEt4bl9Eb1lZRG5WUGhXNnlGWjhPdFkwa09ybjRvUFRWMjJkQmIwR18yN1JaUnBOY1dqNHFXcy00TmIyODFpNUh0ZDE1QXdfLVNrLW1OVU9LQWtYTXNDWlJBQWFlMl96djZ3cU9saFBTXzhhVklRZm9IQ2dhcDY5MTdkWFM3X3pmSmhVckR2RjB3?oc=5",
+   "date": "2026-11-30T13:37:28.000Z",
+   "source": "Eunews",
+   "origin": "Google News · Energy"
+  },
+  {
    "title": "Wuppertaler leitet Bundesnetzagentur",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY2hueEJzTEdfbEtYV3VaOEtNbUtBYUxSZVNYNFU2Z3JaZ2VSZ3RVZG9ZUWhCUnhWdG8xNFZQc1BSQlE1RWVzdHVLc1J2SDZXSlJ4WFFXS2F3NlEzZWVIY0o2UnBCY05iRTVFUndnX2VqemdTQ214WDFaMkRsdVZLOVJlakZlSDVjOWc?oc=5",
    "date": "2026-11-30T13:36:00.000Z",
    "source": "Radio Wuppertal",
    "origin": "Google News · Energie"
+  },
+  {
+   "title": "French court rejects Sarkozy’s appeal in Libya financing case",
+   "summary": "Former president fails in bid to overturn conviction over illegal campaign funding from Muammar Gaddafi.",
+   "link": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case?traffic_source=rss",
+   "date": "2026-11-30T13:32:07.000Z",
+   "source": "Al Jazeera",
+   "origin": "Al Jazeera"
   },
   {
    "title": "Feijóo confirma que acudirá finalmente a la entrevista con Silvia Intxaurrondo",
@@ -21153,23 +21371,6 @@
    "origin": "Google News · Energy"
   },
   {
-   "title": "Filo diretto | Notizie per gli Associati | ARERA: adottato il Quadro strategico 2026-2029",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOVVoR0U1X09HM2MydWg4WDJqZTJsOTZ1d1RBdVpINEgwTzdncFBFbUZFVFZ5MnZHVFpHMTlaUy02XzRFcmN2N2UzRFlCRXpUU1I0emVKZk03N3RlRXhwaTFWVS1QZGFfMUUzSV9EcVVEX1NxMEYyaWUxdmJ6TmJscDRLdTUyOUVrLWhSQmxoZWpwdlJKMWd2UGRrdk5wOFprU3QzTUFKS1QtcmU3V0J1OFpsYnFVbDBYaUVZSWRueWNwcDh6YWc?oc=5",
-   "date": "2026-11-30T13:15:40.000Z",
-   "source": "Elettricità Futura",
-   "origin": "Google News · Energia"
-  },
-  {
-   "title": "CER, la Toscana prepara una qualifica professionale per gli esperti",
-   "summary": "Al convegno per i quattro anni di Sienaenergie, la Regione Toscana ha annunciato un nuovo profilo professionale per accompagnare le comunità energetiche rinnovabili. La CER senese conta ora circa 470 associati.",
-   "link": "https://www.pv-magazine.it/2026/11/30/cer-la-toscana-prepara-una-qualifica-professionale-per-gli-esperti/",
-   "date": "2026-11-30T13:15:00.000Z",
-   "source": "pv magazine Italia",
-   "author": "Stefano Eleuteri",
-   "origin": "pv magazine Italia"
-  },
-  {
    "title": "Ex-Philippine President Duterte pleads not guilty in ICC trial",
    "summary": "Former Philippine President Rodrigo Duterte has pleaded not guilty to three counts of murder or attempted murder.",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/ex-philippine-president-duterte-pleads-not-guilty-in-icc-trial?traffic_source=rss",
@@ -21194,8 +21395,8 @@
    "origin": "Google News · Energy"
   },
   {
-   "title": "Spain’s PM Sanchez resigns as Socialist leader following election defeat",
-   "summary": "Left-wing leader hopes the Socialist Party 'can rise to its feet once again' as he declines to take up his Senate seat.",
+   "title": "Spain’s Sanchez resigns as Socialist Party leader following election defeat",
+   "summary": "Left-wing leader hopes party 'can rise to its feet once again' as he declines to take up his Senate seat.",
    "link": "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat?traffic_source=rss",
    "date": "2026-11-30T13:00:09.000Z",
    "source": "Al Jazeera",
@@ -21210,14 +21411,6 @@
    "author": "Carla Cantore",
    "image": "https://www.artribune.com/wp-content/uploads/2026/11/raffella-bonaudo-ritratto-2026-photo-antonello-di-gennaro.png",
    "origin": "Artribune"
-  },
-  {
-   "title": "ARERA - Approvato il Quadro strategico 2026-2029",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HNkloalJkTXp1ekVjX2hqNWN0WFNmNnFvQUpSZHg4VGUtdExnQS1QZi1abHNuY09PbkxXSVVadUZJUkxFSVRDSFpGQ3pGV09JVXVtR2NqRndiSDJ5?oc=5",
-   "date": "2026-11-30T12:47:20.000Z",
-   "source": "Euroborsa",
-   "origin": "Google News · Energia"
   },
   {
    "title": "Africa's HIV fight crumbles as US funding cuts bite",
@@ -21284,11 +21477,11 @@
    "origin": "pv magazine Deutschland"
   },
   {
-   "title": "Expanding West Coast LNG Capacity Could Add $19 Billion Annually to Canada's Real GDP",
+   "title": "Expanding West Coast LNG Capacity Could Add $19 Billion Annually to Canada’s Real GDP",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWlRRMVJfVUVzVXg0V0Y2ZDFZSFhYYy1sSU9QYVdaU20wM2cyVGRBb2ZsT0FXX2xtZFZGblZDcnNjMXVYWl9xVWhBVWZFa1o2RHFjbW5TRUgwVnZTTnZsNUhKaXh0dDRSNEpfa1d0eE5Pekc2X091TWtDcmkyRDJSajdENjJ2VnVoR2c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQmFzNzdhYlVSZV92Q1poR0VneTR0ZjFzY2pHeXFmcmNMWFg1TzhodGRUbnVCZHpCdEJZaEt1NEo1cG1Sb0hha01NN2pKMWxHM1YxUlJFRnMzc3J6dDlTbzI3QXlxbTZqN2JkWDdOTTZvcDE5UXYxTHFsc01HYjdlN2puc3BEckZuSUpOT2p5LUlYZ3BUZW5hQ3h4YnhocFFxU1VDZW1vbXBNcG9EVkh1TDBydTFjeVR30gG-AUFVX3lxTE9GYWY1LXN4U0dzSjFzNEJfcjBCVk5Ib0xPclpXSmp2LWNXOWZRVF9GVG1EU2k1Z2I1RlRqSmxmTEVxVjRfNmVPdzNic3FGc3hScldSU2RPMFh3QTBYczR4c0w3TlVqX1RDWk9YS1dQWjRDUzR5ckhLZFpINmljSHkyd0xiRnJJLUtfM05JcHR1clZidEd3V1ZweUhJb1lzWm83b293SVlEMGhyTGRHbTdsbXRiVFpXRU50ZUdTLXc?oc=5",
    "date": "2026-11-30T12:00:00.000Z",
-   "source": "Yahoo! Finance Canada",
+   "source": "BOE Report",
    "origin": "Google News · Energy"
   },
   {
@@ -21453,6 +21646,16 @@
    "origin": "Google News · Energy"
   },
   {
+   "title": "‘I was considered a one-hit wonder’: Bruce Springsteen in the 70s – in pictures",
+   "summary": "In 1978, Bruce Springsteen was at a crossroads. While his Born to Run album had made him a star overnight, he spent years in a bitter legal dispute with Mike Appel, his ex-manager and producer. Photographer Lynn Goldsmith’s new book Bruce Springsteen and the E Street Band: Darkness On the Edge of…",
+   "link": "https://www.theguardian.com/music/gallery/2026/nov/30/bruce-springsteen-e-street-band-photo-book",
+   "date": "2026-11-30T11:00:58.000Z",
+   "source": "The Guardian",
+   "author": "Owen Myers",
+   "image": "https://i.guim.co.uk/img/media/a2b7539e381db1f6427ded1a95fc43e1c0972bd3/0_32_960_768/master/960.jpg?width=700&quality=85&auto=format&fit=max&s=72ea02d9788e428026db0350e1ea94a6",
+   "origin": "The Guardian · Culture"
+  },
+  {
    "title": "Meta agrees to EU demands on reporting illegal content",
    "summary": "Meta has agreed to make content reports available in two clicks, as opposed to the 11 to 20 previously required.",
    "link": "https://www.politico.eu/article/meta-to-let-users-report-illegal-content-in-two-clicks-in-agreement-with-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
@@ -21488,6 +21691,14 @@
    "date": "2026-11-30T10:56:41.000Z",
    "source": "POLITICO Europe",
    "origin": "POLITICO Europe"
+  },
+  {
+   "title": "New 272-page manual on how to survive nuclear Armageddon released in Russia",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWkc2ZS1Ia1VBUDVXMEVmR1ZITGdUeTIwWnZ6bnFUSE55MEZ5WTFxNERpTVdobWM1dWNHcTB3SnVxczIwTzF3dTJRTHEzdzJRZk8wd0pObWpqX3RxSUtRLWpYYlR1NVl5Y1NNaXRpVHZXSWVmTmR3elRCM0o3ZlZaVDlxYVRaZHVrTVlmTmZEMTQyYkQwVFo3ZnlXZ0dVXzNObjVoYjZR0gGrAUFVX3lxTE5adE5LQm01dUZWclZyaDB3cXVROFhOSVRUSy1sUDhkMW9NX21aUnloREpnejNoWVdVSElNTklsaFR3bm1BRmVHeHluUEZHNmxQZGM4bkdGT1lBZWtkMWxWWjJQMTNpaEIyRHo1aWtLU2pNRGIyT240dEVpT3l1ZlpJYWtOMFZDcFI1NmNZb2toR0ZXQ3VNVGlCNUU3NFYwVFZ6eTY1RU90Ry1Zdw?oc=5",
+   "date": "2026-11-30T10:56:00.000Z",
+   "source": "Metro.co.uk",
+   "origin": "Google News · World"
   },
   {
    "title": "Human traffickers increasingly target girls online, UN report finds",
@@ -21836,6 +22047,16 @@
    "origin": "Google News · Energy"
   },
   {
+   "title": "Shark photographer of the year 2026 – in pictures",
+   "summary": "The Shark Trust has announced the winners of its shark photographer of the year 2026 competition, which celebrates the diversity and beauty of sharks, rays and chimaeras through underwater photography. Almost 400 images taken in 39 countries were submitted, with the Bahamas, where the waters are a…",
+   "link": "https://www.theguardian.com/environment/gallery/2026/nov/30/shark-photographer-of-the-year-2026-in-pictures",
+   "date": "2026-11-30T08:40:32.000Z",
+   "source": "The Guardian",
+   "author": "Matt Fidler",
+   "image": "https://i.guim.co.uk/img/media/c4c3be3d6f2f7e82360c54364d1bec03b236704c/657_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=db98ae094af4d8cf834dbe039f83ed6c",
+   "origin": "The Guardian · Culture"
+  },
+  {
    "title": "Martin Lewis: Fixing energy tariff is risk-averse choice for those on price cap",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ2tRLXdrdFpSM2hmRlNBVTU0ZUtzRV9pbzlNN09QeTJlM3dJeEdYTHRTX1BVYnlXUmE2TENHaTlDcG1EMnFJQ2dGdV8yVUdiUTI2TVNJTk9vbkdCTjlsVndYWWE5amdJY2xjd3VQa1g4bFNaTTMzNkk4NHFMdExPOHlPNk1YVHFGQURmcnczUlRwYlZy?oc=5",
@@ -21896,6 +22117,16 @@
    "origin": "Google News · World"
   },
   {
+   "title": "From colonial counting song to the soundtrack to the first American woman in space: the strange, tangled history of Mustang Sally",
+   "summary": "As Wilson Pickett’s classic hit turns 60, musicians, folklorists and fans explain how a popular children’s rhyme came to be a soul staple performed by everyone from Lead Belly to Patti Smith October 1966, and in the warmth of a deep south autumn, Wilson Pickett stands in the control room at Fame, a…",
+   "link": "https://www.theguardian.com/music/2026/nov/30/history-mustang-sally-wilson-pickett-commitments-mack-rice-music-soul",
+   "date": "2026-11-30T08:00:32.000Z",
+   "source": "The Guardian",
+   "author": "Laura Barton",
+   "image": "https://i.guim.co.uk/img/media/0da80386db5a74185796fedc225f8e5e4fae8c9d/783_0_3623_2899/master/3623.jpg?width=700&quality=85&auto=format&fit=max&s=eaa077311d704485a4db63840a8ee4b4",
+   "origin": "The Guardian · Culture"
+  },
+  {
    "title": "Longer battery storage durations reshape US power market",
    "summary": "US utility-scale battery capacity grew by an average of 70% er year throughout 2023-2025",
    "link": "https://www.energylivenews.com/2026/11/30/longer-battery-storage-durations-reshape-us-power-market/",
@@ -21937,6 +22168,7 @@
   },
   {
    "title": "Historische Bilder vom Essener Weihnachtsmarkt: Eindrücke der letzten Jahrzehnte",
+   "titleEn": "Historical pictures of Essen's Christmas market: impressions from the last few decades",
    "summary": "Wie sah der Weihnachtsmarkt in der Essener Innenstadt vor 20, 30, 40 Jahren aus? In über 100 Bildern zeigen wir die Eindrücke der vergangenen Jahrzehnte.",
    "link": "https://www.waz.de/lokales/article413786386/historische-bilder-vom-essener-weihnachtsmarkt-eindruecke-der-letzten-jahrzehnte.html",
    "date": "2026-11-30T07:36:34.000Z",
@@ -22016,6 +22248,16 @@
    "origin": "Euronews"
   },
   {
+   "title": "Pedro Pascal’s deeply moving interview is going viral. It’s a rare reminder of a forgotten craft",
+   "summary": "We’ve grown too used to watching stars eat hot wings, hug puppies and chat on their friends’ podcasts. But that’s not journalism; it’s entertainment Journalists don’t have to like the people they interview, but it sure helps to be curious about them. As someone who interviews a lot of famous…",
+   "link": "https://www.theguardian.com/film/2026/nov/30/pedro-pascal-moving-interview-nyt-mother-trauma",
+   "date": "2026-11-30T05:19:08.000Z",
+   "source": "The Guardian",
+   "author": "Sian Cain",
+   "image": "https://i.guim.co.uk/img/media/da60657acc0cca151ee167cb5958e5209908b1ae/382_211_4307_3446/master/4307.jpg?width=700&quality=85&auto=format&fit=max&s=b93cfc1ea3f4a7b917fa54793b62d9aa",
+   "origin": "The Guardian · Culture"
+  },
+  {
    "title": "El futbolista convertido en booktuber que consiguió convertir una novela rara de Tolstói en un éxito de ventas",
    "summary": "Gustavo Scarpa, quien en su momento fue nombrado el mejor jugador de Brasil, ha inspirado a miles de personas a convertirse en ávidos lectores, incluidos cinco futbolistas del equipo en el que juega en Argentina, gracias a su obsesión por la literatura George Saunders te cuenta por qué leer a…",
    "link": "https://www.eldiario.es/cultura/futbolista-convertido-booktuber-consiguio-convertir-novela-rara-tolstoi-exito-ventas_1_13698212.html",
@@ -22084,16 +22326,6 @@
    "origin": "POLITICO Europe"
   },
   {
-   "title": "Building security into the energy transition",
-   "summary": "Eeva Sipilä, chief financial officer at Neste, discusses how renewable fuels can reduce reliance on fossil fuels and support Europe’s transition in hard-to-electrify sectors.",
-   "link": "https://www.politico.eu/sponsored-content/building-security-into-the-energy-transition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "date": "2026-11-30T04:00:00.000Z",
-   "source": "POLITICO Europe",
-   "author": "POLITICO Studio",
-   "image": "https://www.politico.eu/cdn-cgi/image/width=759,height=1024,fit=crop,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/13/F784BF578065EDF5-Eeva-Sipila.jpg",
-   "origin": "POLITICO Europe"
-  },
-  {
    "title": "La obsesión por llegar a China a través del Ártico que hace 430 años condenó a 17 hombres a un infierno de hielo y muerte",
    "summary": "En 1596 el navegante Willem Barents y sus hombres quedaron atrapados durante meses en Nueva Zembla, con temperaturas de hasta 30 grados bajo cero. La escritora Andrea Pitzer reconstruye aquella locura en 'Prisioneros del hielo'",
    "link": "https://www.elconfidencial.com/cultura/2026-11-30/obsesion-llegar-china-artico-willem-barent-expedicion-siglo-xvi_4473148/",
@@ -22102,6 +22334,16 @@
    "author": "Irene Hdez. Velasco",
    "image": "https://images.ecestaticos.com/r6clADAja0GsdQIO1wu8eH9BUPI=/0x0:1100x619/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fdfa%2F7b1%2F080%2Fdfa7b10800ac40a87ca45e6d9cda1fe6.jpg",
    "origin": "El Confidencial · Cultura"
+  },
+  {
+   "title": "Building security into the energy transition",
+   "summary": "Eeva Sipilä, chief financial officer at Neste, discusses how renewable fuels can reduce reliance on fossil fuels and support Europe’s transition in hard-to-electrify sectors.",
+   "link": "https://www.politico.eu/sponsored-content/building-security-into-the-energy-transition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "date": "2026-11-30T04:00:00.000Z",
+   "source": "POLITICO Europe",
+   "author": "POLITICO Studio",
+   "image": "https://www.politico.eu/cdn-cgi/image/width=759,height=1024,fit=crop,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/11/13/F784BF578065EDF5-Eeva-Sipila.jpg",
+   "origin": "POLITICO Europe"
   },
   {
    "title": "Gasspeicher: RWE-Chef beunruhigt über niedrige Füllstände der Gasspeicher",
@@ -22343,91 +22585,6 @@
    "origin": "Al Jazeera"
   },
   {
-   "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
-   "summary": "Two hold a 'businesslike' meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.",
-   "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
-   "date": "2026-11-29T20:16:24.000Z",
-   "source": "Al Jazeera",
-   "origin": "Al Jazeera"
-  },
-  {
-   "title": "Spain holds breath as polls close in vote on Sanchez era",
-   "summary": "Spain's conservative opposition People's ​Party (PP) and the far-right Vox ​appeared likely to secure a parliamentary majority in Sunday's snap election, according to ​a ‌voter survey released ⁠after polling stations closed on the Spanish mainland ‌at 8 p.m.",
-   "link": "https://www.france24.com/en/spain-holds-breath-as-polls-close-in-vote-on-sanchez-era",
-   "date": "2026-11-29T20:01:04.000Z",
-   "source": "France 24",
-   "author": "FRANCE24",
-   "image": "https://s.france24.com/media/display/ae2f4b78-ec33-11f1-b04c-81bc2b1dcd65/w:1024/p:16x9/2026-11-29T191022Z-1421295196-RC2VXOAZG3HN-RTRMADP-3-SPAIN-ELECTION.jpg",
-   "origin": "France 24"
-  },
-  {
-   "title": "Economy: S&P revises France's outlook from 'stable' to 'negative'",
-   "summary": "Renaud Foucart, Senior Lecturer in Economics at Lancaster University Management School, is our guest.",
-   "link": "https://www.france24.com/en/economy-s-p-revises-france-s-outlook-from-stable-to-negative",
-   "date": "2026-11-29T19:56:47.000Z",
-   "source": "France 24",
-   "author": "FRANCE24",
-   "image": "https://s.france24.com/media/display/bf498036-ec2e-11f1-a328-f9cf020caef6/w:1024/p:16x9/capture-915ddd3b.jpg",
-   "origin": "France 24"
-  },
-  {
-   "title": "Duterte on ICC trial over Philippines drug war killings",
-   "summary": "Rodrigo Duterte goes on trial at the International Criminal Court on Monday, accused of overseeing a campaign of extrajudicial executions in his anti-drug crackdown, which prosecutors say amount to crimes against humanity.",
-   "link": "https://www.euronews.com/2026/11/29/duterte-on-icc-trial-over-philippines-drug-war-killings",
-   "date": "2026-11-29T19:40:26.000Z",
-   "source": "Euronews",
-   "image": "https://images.euronews.com/articles/stories/10/01/29/24/696x392_cmsv2_3301bdfc-cd50-5b2d-8202-a9efde04b370-10012924.jpg",
-   "origin": "Euronews"
-  },
-  {
-   "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
-   "summary": "What does it mean for the country trying to control its rapidly spreading Ebola outbreak?",
-   "link": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss",
-   "date": "2026-11-29T19:34:45.000Z",
-   "source": "Al Jazeera",
-   "origin": "Al Jazeera"
-  },
-  {
-   "title": "Where things stand after Eisenkot-Netanyahu coalition talks",
-   "summary": "Israel’s Prime Minister-designate Gadi Eisenkot is downplaying the prospect of forming a unity government.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss",
-   "date": "2026-11-29T19:32:45.000Z",
-   "source": "Al Jazeera",
-   "origin": "Al Jazeera"
-  },
-  {
-   "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
-   "summary": "As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.",
-   "link": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
-   "date": "2026-11-29T19:30:23.000Z",
-   "source": "Al Jazeera",
-   "origin": "Al Jazeera"
-  },
-  {
-   "title": "Over 1,000 migrants rescued off Greek coast",
-   "summary": "More than 1,000 rescued migrants have arrived to the Greek island of Crete in 48 hours.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss",
-   "date": "2026-11-29T19:25:44.000Z",
-   "source": "Al Jazeera",
-   "origin": "Al Jazeera"
-  },
-  {
-   "title": "Right, far-right parties set to win Spain’s elections",
-   "summary": "Alliance between People's Party and Vox may bring far right into national government for the first time since Franco.",
-   "link": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss",
-   "date": "2026-11-29T19:20:37.000Z",
-   "source": "Al Jazeera",
-   "origin": "Al Jazeera"
-  },
-  {
-   "title": "Saudi-led coalition urges Houthis to return to negotiations",
-   "summary": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
-   "date": "2026-11-29T19:14:13.000Z",
-   "source": "Al Jazeera",
-   "origin": "Al Jazeera"
-  },
-  {
    "title": "Scoperto a Foligno uno dei più grandi anfiteatri romani del Centro Italia (ma servirà tantissimo tempo a scavarlo tutto)",
    "summary": "Da tre anni, un team internazionale di archeologi è al lavoro alle porte di Foligno, dove sorgeva l’antica Fulginia, sui resti di un anfiteatro di età imperiale, di cui ora si conferma l’imponenza. In ottimo stato di conservazione, si cercano partner e finanziamenti per proseguire gli scavi…",
    "link": "https://www.artribune.com/arti-visive/archeologia-arte-antica/2026/11/foligno-scoperto-grande-anfiteatro-romano-eta-imperiale/",
@@ -22435,14 +22592,6 @@
    "source": "Artribune",
    "image": "https://www.artribune.com/wp-content/uploads/2026/11/geminigeneratedimage7d5ccs7d5ccs7d5c.jpg",
    "origin": "Artribune"
-  },
-  {
-   "title": "Arsenal survive VAR controversy to rescue stormy 2-2 draw with Man City",
-   "summary": "Timber levels with just seven minutes left as Arsenal defender's goal survives VAR check for handball and possible foul.",
-   "link": "https://www.aljazeera.com/sports/2026/11/29/arsenal-survive-var-controversy-to-rescue-stormy-2-2-draw-with-man-city?traffic_source=rss",
-   "date": "2026-11-29T18:57:53.000Z",
-   "source": "Al Jazeera",
-   "origin": "Al Jazeera"
   },
   {
    "title": "Dakota Johnson, sobre Antonio Banderas: \"Ya no están casados, pero yo diría que sigue siendo mi padrastro. Es extremadamente disciplinado a la hora de preparar las películas y sus personajes\"",
@@ -22465,6 +22614,15 @@
    "origin": "Artribune"
   },
   {
+   "title": "Fakt des Tages (287)",
+   "summary": "Weitere Fakten des Tages → mehr...",
+   "link": "https://api.follow.it/track-rss-story-click/v3/hVR569XapuSQBijLGbqtp9iqvhxE--L4?utm_source=follow.it",
+   "date": "2026-11-29T17:00:00.000Z",
+   "source": "Der Postillon",
+   "image": "https://api.follow.it/track-rss-story-loaded/v1/KEKfVaUZPUoONh2NdbAMEWsGk81fO-bN",
+   "origin": "Der Postillon"
+  },
+  {
    "title": "10 libri da regalare a Natale 2026: arte, fotografia, musica e design",
    "summary": "Se non sapete cosa regalare a Natale, vi aiutiamo noi: dai Rolling Stones a Georg Baselitz, dalla tradizione e turistificazione pugliese al rapporto tra Dalì e la moda, ecco 10 titoli da donare a un lettore appassionato di cultura a 360 gradi L’articolo \" 10 libri da regalare a Natale 2026: arte…",
    "link": "https://www.artribune.com/editoria/libri/2026/11/10-libri-natale-2026/",
@@ -22473,15 +22631,6 @@
    "author": "Dario Moalli",
    "image": "https://www.artribune.com/wp-content/uploads/2026/11/salotto-natalizio-tra-libri-e-regali.png",
    "origin": "Artribune"
-  },
-  {
-   "title": "Fakt des Tages (287)",
-   "summary": "Weitere Fakten des Tages → mehr...",
-   "link": "https://api.follow.it/track-rss-story-click/v3/hVR569XapuSQBijLGbqtp9iqvhxE--L4?utm_source=follow.it",
-   "date": "2026-11-29T17:00:00.000Z",
-   "source": "Der Postillon",
-   "image": "https://api.follow.it/track-rss-story-loaded/v1/KEKfVaUZPUoONh2NdbAMEWsGk81fO-bN",
-   "origin": "Der Postillon"
   },
   {
    "title": "Las memorias mexicanas de Salman Rushdie: “Quizás Latinoamérica sea ahora el corazón de la lengua española”",
@@ -22842,6 +22991,16 @@
    "origin": "Il Post · Cultura"
   },
   {
+   "title": "Beach Boys co-founder and singer Mike Love dies aged 85",
+   "summary": "Love co-wrote hits such as Good Vibrations and I Get Around, and fronted the group in its latter years, sometimes amid legal disputes Mike Love of the Beach Boys – a life in pictures Mike Love, the co-founder of the Beach Boys who later led the group as its sole original member, has died aged 85…",
+   "link": "https://www.theguardian.com/culture/2026/nov/29/beach-boys-co-founder-and-singer-mike-love-dies-aged-85",
+   "date": "2026-11-29T07:05:44.000Z",
+   "source": "The Guardian",
+   "author": "Ben Beaumont-Thomas",
+   "image": "https://i.guim.co.uk/img/media/94bfc9bd1d6303af9e0827920d45e14bf39fe1ba/638_0_3990_3194/master/3990.jpg?width=700&quality=85&auto=format&fit=max&s=d9b3a08e10ce1f5a9a0ec2812719716a",
+   "origin": "The Guardian · Culture"
+  },
+  {
    "title": "South Korea's Oil Price Cap Keeps November Gasoline approximately $0.07/L Higher; Refining Industry Seeks Phased Exit",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wT1d2VklNTmUtRW1rUnFyMEJfazg2dHdCSEx0eHduNkh3MVp6aU12MFpIRnlSSUkwdkg1QjAtUU9SODRLX0stUVVjQVJWMTRuUDV6M1lZVDZ6NlV6TnU1dlN5ZHhaUTRobkxaU2gwSnpXbXlVQmc?oc=5",
@@ -22850,12 +23009,30 @@
    "origin": "Google News · Energy"
   },
   {
+   "title": "Watching Pretty Woman and Terminator 2 for the first time | The Close Up Culture Swap",
+   "summary": "Carys has never seen Terminator 2: Judgment Day. Lanre has never watched Pretty Woman. In this week's Culture Swap, they watch the 90s classics they missed for the first time and rate them. Is Julia Roberts the greatest romcom actress of all time? Is Arnold Schwarzenegger better as an action hero…",
+   "link": "https://www.theguardian.com/culture/video/2026/nov/29/watching-pretty-woman-and-terminator-2-for-the-first-time-the-close-up-culture-swap",
+   "date": "2026-11-29T07:00:03.000Z",
+   "source": "The Guardian",
+   "image": "https://i.guim.co.uk/img/media/066a1279e90fdee29044f9f4a2938a420f421ef5/285_0_1350_1080/master/1350.jpg?width=700&quality=85&auto=format&fit=max&s=d613f40a8208f642a67add275ef6c121",
+   "origin": "The Guardian · Culture"
+  },
+  {
    "title": "Handynetz beim Stromausfall: Bundesnetzagentur setzt auf Notstrom und Satelliten – Empfang garantiert sie nicht",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNM0NvUEdVT3pLRDB4WXdRazh5OG84VlRWQ2FxMkJmb2F3NWhVQVNJTnR5aTJkN1VfZGQyVmhuQi1wd2Y0U1FyVFRic1ZwTTZwMWx5TDRoMmRqazQ4Z0dKNVVCMGo5d1g3c1VKNDZ0RVVHdzVqbUhuS1NwY3JqeTcyTjBwTUtPU2dyNEFZcW1RWHItVi1IaHdKb3VuTjNlYzZSZXNyeGpzVmI3b2EwT3pxOXhxLVVuYld5a2dFNkZQVTByZ2ZJR2NzenRIeWJUY0FDY2NXMVk3NFFLRlpFWjJZQ29KRl8ybjhZR09jQWRSUkU?oc=5",
    "date": "2026-11-29T06:49:16.000Z",
    "source": "Ostdeutsche Allgemeine",
    "origin": "Google News · Energie"
+  },
+  {
+   "title": "Libri per ragazzi, Babbo Natale è già arrivato",
+   "summary": "Non solo calendari dell’avvento, ma anche tanti volumi a tema riempiono la top ten dei più letti dai giovanissimi. Dall’inglese Jan Fearnley all’evergreen Geronimo Stilton",
+   "link": "https://www.repubblica.it/robinson/2026/11/29/news/libri_per_ragazzi_babbo_natale_e_gia_arrivato-425757270/?rss",
+   "date": "2026-11-29T06:00:00.000Z",
+   "source": "la Repubblica",
+   "image": "https://www.repstatic.it/content/nazionale/img/2026/11/28/160510760-0bb36d11-0551-4447-83a7-4abbf0106ad8.jpg",
+   "origin": "la Repubblica · Cultura"
   },
   {
    "title": "Alma Guillermoprieto: “¿Qué es lo que amenaza mi mundo hoy?’ Eso es lo que los lectores quieren saber\"",
@@ -23056,16 +23233,6 @@
    "origin": "Artribune"
   },
   {
-   "title": "De un cadáver en un río a las partidas con Bogart: las historias más sorprendentes del ajedrez",
-   "summary": "En 'Historias de la historia del ajedrez' Antonio Gude (antiguo secretario general y director técnico de la Federación Española de Ajedrez) rescata episodios insólitos del tablero. Publicamos dos relatos",
-   "link": "https://www.elconfidencial.com/cultura/2026-11-28/las-historias-mas-sorprendentes-del-ajedrez_4465941/",
-   "date": "2026-11-28T19:00:00.000Z",
-   "source": "El Confidencial",
-   "author": "Antonio Gude",
-   "image": "https://images.ecestaticos.com/rt065uZWFOY1EiL7JRPGccrArRc=/0x260:2931x1909/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff30%2F1e7%2F5fb%2Ff301e75fb7116249768cee7f976334a5.jpg",
-   "origin": "El Confidencial · Cultura"
-  },
-  {
    "title": "Charlie Cox, 44 años, quiso ser James Bond: \"¿Sabes lo que me dijeron? Demasiado mayor. ¡Robert Pattinson tiene la misma edad que yo!\"",
    "summary": "El protagonista de 'Daredevil' ha comentado en una entrevista de radio su frustración por no haber tenido la oportunidad de demostrar sus capacidades como agente 007",
    "link": "https://www.elconfidencial.com/cultura/cine/2026-11-28/charlie-cox-james-bond-robert-pattinson-edad-1qrt_4473462/",
@@ -23073,6 +23240,16 @@
    "source": "El Confidencial",
    "author": "A. R.",
    "image": "https://images.ecestaticos.com/huBdkMMzW1p70EmdTJFJhYMlVk8=/0x0:1628x1290/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fc7a%2F30b%2Ff8b%2Fc7a30bf8bccdf19fc99cdf94a1a4816e.jpg",
+   "origin": "El Confidencial · Cultura"
+  },
+  {
+   "title": "De un cadáver en un río a las partidas con Bogart: las historias más sorprendentes del ajedrez",
+   "summary": "En 'Historias de la historia del ajedrez' Antonio Gude (antiguo secretario general y director técnico de la Federación Española de Ajedrez) rescata episodios insólitos del tablero. Publicamos dos relatos",
+   "link": "https://www.elconfidencial.com/cultura/2026-11-28/las-historias-mas-sorprendentes-del-ajedrez_4465941/",
+   "date": "2026-11-28T19:00:00.000Z",
+   "source": "El Confidencial",
+   "author": "Antonio Gude",
+   "image": "https://images.ecestaticos.com/rt065uZWFOY1EiL7JRPGccrArRc=/0x260:2931x1909/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff30%2F1e7%2F5fb%2Ff301e75fb7116249768cee7f976334a5.jpg",
    "origin": "El Confidencial · Cultura"
   },
   {
@@ -23205,6 +23382,16 @@
    "origin": "WAZ Essen"
   },
   {
+   "title": "John Green: ‘I do have a nemesis. And my publicist would rather I not talk about it’",
+   "summary": "The Fault in Our Stars author shares why he loves Twilight ‘without apology’ and the strangest thing he’s done for love Your latest novel – Hollywood, Ending – is about a movie set in the art world. Which of those is the more fascinating for you: Hollywood or the art industry? Oh, they’re both so…",
+   "link": "https://www.theguardian.com/culture/2026/nov/29/10-chaotic-questions-john-green-author",
+   "date": "2026-11-28T14:00:41.000Z",
+   "source": "The Guardian",
+   "author": "Sian Cain",
+   "image": "https://i.guim.co.uk/img/media/b960677787433f12c89659d8487ce1b142640e97/1015_341_4323_3459/master/4323.jpg?width=700&quality=85&auto=format&fit=max&s=458f2bd29713d22019b24c21da808140",
+   "origin": "The Guardian · Culture"
+  },
+  {
    "title": "Der milliardenschwere Markt für Batteriespeicher: Wie können vietnamesische Unternehmen vermeiden, den Anschluss zu verlieren?",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZEhydGxhYUhiVm8ycFFqbG4tWFRPQjJ0ZW1HdDIwTkpKaWc3cEQ1TUxXTmo2ak8zX3kwU1RUbmtZXzFJM1E0MzlZREZNVmRfWVhiV1NDb19tUHloRG15Si0tRWVjZUZ3WkdmMnhnSVJNSmNBbTI2bkpwTUw4Q2I1UDFuaEFNVGlfbkUzc1pWTTktUmVyTTZTYXdyOVBqVFdvbWVBMV92YVVOQQ?oc=5",
@@ -23239,6 +23426,16 @@
    "date": "2026-11-28T12:35:33.000Z",
    "source": "EnergyNow.com",
    "origin": "Google News · Power markets"
+  },
+  {
+   "title": "A riot grrrl song inspired me to leave a controlling relationship",
+   "summary": "My jealous guitarist boyfriend stopped me from pursuing my own musical dreams, but then a powerful anthem by Sleater-Kinney gave my situation a soundtrack One winter afternoon in Maine in the mid-1990s, a stranger slipped a love note into my messenger bag. I was in my first year of high school. I…",
+   "link": "https://www.theguardian.com/music/2026/nov/28/my-cultural-awakening-sleater-kinney-inspired-me-leave-controlling-relationship",
+   "date": "2026-11-28T12:00:40.000Z",
+   "source": "The Guardian",
+   "author": "Eleanor Whitney",
+   "image": "https://i.guim.co.uk/img/media/520634e8ad878d428e4cbc50c8d6578991815364/15_0_2938_2350/master/2938.jpg?width=700&quality=85&auto=format&fit=max&s=c611e03a2993736796de38c6bb3b2152",
+   "origin": "The Guardian · Culture"
   },
   {
    "title": "La casa del famoso scrittore Carlo Fruttero nel Monferrato rinasce grazie a delle residenze d’artista",
@@ -23384,6 +23581,16 @@
    "origin": "taz"
   },
   {
+   "title": "The radical clarity of NAZA makes You Can See Everything seem irrelevant",
+   "summary": "When I was reporting on the arts in the 2000s, the view was ‘politics be damned’. But in times of war and catastrophe, cinema becomes committed – as it should In 2004, I was weeks into my new job as the Guardian’s arts correspondent when I was sent off to cover the Cannes film festival for the…",
+   "link": "https://www.theguardian.com/commentisfree/2026/nov/28/naza-you-can-see-everything-cannes-politics-war-cinema",
+   "date": "2026-11-28T08:00:34.000Z",
+   "source": "The Guardian",
+   "author": "Charlotte Higgins",
+   "image": "https://i.guim.co.uk/img/media/25cc293448b72328cce9003b23d7b2c8f98d6450/0_0_2637_2110/master/2637.jpg?width=700&quality=85&auto=format&fit=max&s=2d1e2be4a8f5d9b64b9127b23a78cfcd",
+   "origin": "The Guardian · Culture"
+  },
+  {
    "title": "Good News in History, November 28",
    "summary": "Happy 83rd Birthday to singer-songwriter and composer Randy Newman. Best known for his distinctive voice and film scores for 8 Pixar films—as well as Ragtime, Meet the Parents, and The Natural—he was hailed as the greatest songwriter alive by Paul McCartney. His singles included, ‘Short People’, ‘I…",
    "link": "https://www.goodnewsnetwork.org/events061128/",
@@ -23422,6 +23629,16 @@
    "author": "Annette Lehmann",
    "image": "https://img.sparknews.funkemedien.de/413784971/413784971_1795783878_v16_9_600.jpeg",
    "origin": "WAZ Essen"
+  },
+  {
+   "title": "Watching Wild Horse Nine in Santiago brings Pinochet’s tyranny back to dreadful life",
+   "summary": "Having lived through the real life horror it was chilling to see Martin McDonagh’s film so close to its historical site. Would its audience hear the urgent message? It was chilling for me, as a survivor of the 1973 coup that installed a bloody 17-year dictatorship in Chile, to watch Wild Horse Nine…",
+   "link": "https://www.theguardian.com/film/2026/nov/28/watching-wild-horse-nine-in-santiago-brings-pinochets-tyranny-back-to-dreadful-life",
+   "date": "2026-11-28T06:00:32.000Z",
+   "source": "The Guardian",
+   "author": "Ariel Dorfman",
+   "image": "https://i.guim.co.uk/img/media/fc2d9cd7fcd92005ca30aa4399ab52190acebbda/250_0_2500_2001/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=1fff661b69c2eff265e9a5bbe7e5fbcc",
+   "origin": "The Guardian · Culture"
   },
   {
    "title": "Wegen Standortsuche für neues Umspannwerk: Karlstadts Bürgermeister trifft sich in Berlin mit Präsident der Bundesnetzagentur",
@@ -23511,16 +23728,6 @@
    "origin": "El País · Cultura"
   },
   {
-   "title": "Javier Gurruchaga, el transgresor que escandalizó en Nochevieja con unas flatulencias: \"Ahora estamos más acostumbrados a los pedos\"",
-   "summary": "Llega al aniversario con un par de conciertos los días 30 de noviembre y 1 de diciembre en el Teatro La Latina de Madrid, ciudad donde vive desde hace más de 40 años. Este es un recorrido por esa trayectoria y por todo lo que ya no existe (en este país)",
-   "link": "https://www.elconfidencial.com/cultura/2026-11-28/javier-gurruchaga-cbtrntrv_4470857/",
-   "date": "2026-11-28T04:00:00.000Z",
-   "source": "El Confidencial",
-   "author": "Paula Corroto",
-   "image": "https://images.ecestaticos.com/M4LdvYRDzU4Q9VGyVgWDx5kAUww=/0x0:2272x1278/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F8cb%2F9a4%2F1c9%2F8cb9a41c9ed51d31b19b633a98e408b0.jpg",
-   "origin": "El Confidencial · Cultura"
-  },
-  {
    "title": "La historiadora Carmen Iglesias carga contra la clase política actual (\"es la peor\") y reivindica a los Reyes como freno \"al precipicio\"",
    "summary": "En los encuentros culturales entre ElConfidencial y Arquia Banca, liderados por Rubén Amón, se habló del ambiente guerracivilista actual, la Leyenda Negra, la polarización y otras cuestiones",
    "link": "https://www.elconfidencial.com/cultura/2026-11-28/la-historiadora-carmen-iglesias-bra_4474137/",
@@ -23528,6 +23735,16 @@
    "source": "El Confidencial",
    "author": "Ada Nuño",
    "image": "https://images.ecestaticos.com/kxwH6SgJomSlsI1fK1iI3VGo33M=/0x132:1900x1201/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F4f0%2F95b%2F4ab%2F4f095b4ab87cfe93ef9be839a3e4db96.jpg",
+   "origin": "El Confidencial · Cultura"
+  },
+  {
+   "title": "Javier Gurruchaga, el transgresor que escandalizó en Nochevieja con unas flatulencias: \"Ahora estamos más acostumbrados a los pedos\"",
+   "summary": "Llega al aniversario con un par de conciertos los días 30 de noviembre y 1 de diciembre en el Teatro La Latina de Madrid, ciudad donde vive desde hace más de 40 años. Este es un recorrido por esa trayectoria y por todo lo que ya no existe (en este país)",
+   "link": "https://www.elconfidencial.com/cultura/2026-11-28/javier-gurruchaga-cbtrntrv_4470857/",
+   "date": "2026-11-28T04:00:00.000Z",
+   "source": "El Confidencial",
+   "author": "Paula Corroto",
+   "image": "https://images.ecestaticos.com/M4LdvYRDzU4Q9VGyVgWDx5kAUww=/0x0:2272x1278/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F8cb%2F9a4%2F1c9%2F8cb9a41c9ed51d31b19b633a98e408b0.jpg",
    "origin": "El Confidencial · Cultura"
   },
   {
@@ -25450,6 +25667,16 @@
    "origin": "Il Post · Cultura"
   },
   {
+   "title": "Grand Theft Auto VI: The Album review – even GTA sceptics will warm to this zeitgeisty, star-packed soundtrack",
+   "summary": "(Atlantic) Justice bring some 80s nostalgia but this compilation of new material from music’s A-list – from Dua Lipa to Travis Scott and a host of Latin talent – stays at the cutting edge It can be hard to ascertain why Grand Theft Auto VI is such a phenomenon from merely watching along with it…",
+   "link": "https://www.theguardian.com/music/2026/nov/25/grand-theft-auto-vi-the-album-review",
+   "date": "2026-11-25T17:50:18.000Z",
+   "source": "The Guardian",
+   "author": "Joshua Rivera",
+   "image": "https://i.guim.co.uk/img/media/d4400bdd8ef9dff3890b5cf2bec2b033ce51a89f/568_0_2700_2160/master/2700.jpg?width=700&quality=85&auto=format&fit=max&s=44666e82d7b49f63858cf83f00fe65f2",
+   "origin": "The Guardian · Culture"
+  },
+  {
    "title": "La prossima Seoul Biennale 2027 sarà curata dall’italiano Carlo Ratti e dall’intelligenza artificiale",
    "summary": "Il sindaco Oh Se-hoon nomina l’architetto e ricercatore italiano direttore generale della sesta edizione della rassegna. Al centro del progetto un esperimento curatoriale inedito, in cui l’AI sarà chiamata a ripensare il rapporto tra architettura, città e cittadini L’articolo \" La prossima Seoul…",
    "link": "https://www.artribune.com/progettazione/architettura/2026/11/carlo-ratti-direttore-seoul-biennale-2027/",
@@ -25553,16 +25780,6 @@
    "author": "Kike García",
    "image": "https://emtstatic.com/2026/11/iStock-1405266015-600x401.jpg",
    "origin": "El Mundo Today"
-  },
-  {
-   "title": "Oggetti da usare e opere da guardare. A Milano tornano i grandi maestri dell’artigianato giapponese",
-   "summary": "Dall’1 all’8 dicembre 2026 l’ADI Design Museum ospita la seconda edizione di “KO=GHEI. La fusione di arte, ragione ed emozione” per scoprire nuove forme dell’eccellenza artigianale del Sol Levante, che unisce bellezza e praticità. In mostra anche le opere di grandi maestri detti Tesori Nazionali…",
-   "link": "https://www.artribune.com/progettazione/design/2026/11/giappone-ko-ghei-mostra-milano/",
-   "date": "2026-11-25T15:00:00.000Z",
-   "source": "Artribune",
-   "author": "Vittoria Caprotti",
-   "image": "https://www.artribune.com/wp-content/uploads/2026/11/wajima-nuripiatto-decorativosakura-nottuniakio-sakaguchi-scaled.jpg",
-   "origin": "Artribune"
   },
   {
    "title": "Power Ministry proposes mandatory battery storage for rooftop solar above 10KW",
@@ -25690,14 +25907,14 @@
    "origin": "Energy-Storage.news"
   },
   {
-   "title": "Questo libro ha 12 anni ma riesce a spiegare il mondo (dell’arte) di oggi",
-   "summary": "Pubblicato per la prima volta nel 2014, Politiche della memoria viene arricchito e ripubblicato dodici anni dopo per Meltemi. Il curatore del testo Marco Scotini, con Elisabetta Galasso, ci spiega perché in questa intervista. Il primo book launch sarà il 3 dicembre alle ore 18 alla libreria Tamu di…",
-   "link": "https://www.artribune.com/editoria/2026/11/politiche-della-memoria-meltemi-libro-marco-scotini/",
-   "date": "2026-11-25T13:00:00.000Z",
-   "source": "Artribune",
-   "author": "Santa Nastro",
-   "image": "https://www.artribune.com/wp-content/uploads/2026/11/marco-scotini-politiche-della-memoria.jpg",
-   "origin": "Artribune"
+   "title": "14th review – Ava DuVernay takes on a bully president and his viper’s-nest court of Maga sycophants",
+   "summary": "DuVernay’s follow-up to her dissection of the 13th Amendment to the US constitution is a vehement and exhilarating defence of democracy Ava DuVernay’s previous documentary 13th , energised by the Black Lives Matter movement, was a brilliant polemic about the 13th Amendment to the US constitution…",
+   "link": "https://www.theguardian.com/film/2026/nov/25/14th-review-ava-duvernay-takes-on-a-bully-president-and-his-vipers-nest-court-of-maga-sycophants",
+   "date": "2026-11-25T13:00:26.000Z",
+   "source": "The Guardian",
+   "author": "Peter Bradshaw",
+   "image": "https://i.guim.co.uk/img/media/e4eed72071cfce7ebee12d57062be46c40bb7c64/141_0_2497_1997/master/2497.jpg?width=700&quality=85&auto=format&fit=max&s=28d0716d0a9f6c7ea3d5b2070d5b03cc",
+   "origin": "The Guardian · Culture"
   },
   {
    "title": "Land Returned to Native American Ownership 400 Years After the First Thanksgiving",
@@ -25776,13 +25993,14 @@
    "origin": "Google News · Energie"
   },
   {
-   "title": "All’Aquila i talenti emergenti delle Accademie italiane: ecco chi ha vinto il Premio Nazionale delle Arti",
-   "summary": "Oltre 400 candidature e 123 opere selezionate raccontano le nuove direzioni della ricerca artistica italiana. Una mostra diffusa in quattro sedi dell’Aquila, Capitale italiana della Cultura 2026, che resterà aperta fino all’8 gennaio 2027 L’articolo \" All’Aquila i talenti emergenti delle Accademie…",
-   "link": "https://www.artribune.com/professioni-e-professionisti/didattica/2026/11/vincitori-premio-nazionale-delle-arti-2026-aquila/",
-   "date": "2026-11-25T12:00:00.000Z",
-   "source": "Artribune",
-   "image": "https://www.artribune.com/wp-content/uploads/2026/11/p1114180-scaled.jpg",
-   "origin": "Artribune"
+   "title": "‘I said no thanks to the casting couch. But other actresses had problems’: Jane Alexander on 50 years of stardom",
+   "summary": "The Great White Hope, All the President’s Men, Kramer vs Kramer … Alexander has a CV most actors can only dream of. She talks us through the highs and lows – including a ‘beautiful’ encounter with Muhammad Ali Jane Alexander will never forget the play that won her a Tony award, a husband and her…",
+   "link": "https://www.theguardian.com/film/2026/nov/25/jane-alexander-interview",
+   "date": "2026-11-25T12:00:56.000Z",
+   "source": "The Guardian",
+   "author": "Emine Saner",
+   "image": "https://i.guim.co.uk/img/media/b4088816a603819790802872b75796c85e02e935/2940_1550_2202_1761/master/2202.jpg?width=700&quality=85&auto=format&fit=max&s=bfa41eb7033975daf51e8bd754b4ce87",
+   "origin": "The Guardian · Culture"
   },
   {
    "title": "Um Ehe zu retten: Jensen Huang beginnt Therapie bei attraktiver chinesischer Psychologin",
@@ -25792,16 +26010,6 @@
    "source": "Der Postillon",
    "image": "https://api.follow.it/track-rss-story-loaded/v1/7SSGnJdt1y1J0WWdlAyw2msGk81fO-bN",
    "origin": "Der Postillon"
-  },
-  {
-   "title": "El arsenal sumergido en el fondo de un lago en el Mediterráneo de los primeros agricultores en el Neolítico no era como nos contaron: su tecnología de caza era sofisticada",
-   "summary": "El hallazgo de 19 arcos neolíticos intactos en el yacimiento sumergido de La Marmotta cambia la percepción histórica",
-   "link": "https://www.elconfidencial.com/cultura/2026-11-25/agricultores-neolitico-caza-lago-mediterraneo-1qrt_4355960/",
-   "date": "2026-11-25T11:01:00.000Z",
-   "source": "El Confidencial",
-   "author": "El Confidencial",
-   "image": "https://images.ecestaticos.com/KCbkKWgdTI76ARWQQx2GRZQzuvw=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F4d5%2Feab%2F739%2F4d5eab73970e111a4905dcc86d297de2.jpg",
-   "origin": "El Confidencial · Cultura"
   },
   {
    "title": "Potrebbe svolgersi nel 2031 il primo evento italiano senza esibizione di Andrea Bocelli",
@@ -26132,15 +26340,6 @@
    "date": "2026-11-24T15:32:09.000Z",
    "source": "ad-hoc-news.de",
    "origin": "Google News · Energie"
-  },
-  {
-   "title": "Öl: Preise stabilisieren sich sich nach Vortagsverlusten",
-   "summary": "Vorsichtiger Optimismus bei den Verhandlungen zwischen den USA und Iran hat die Ölpreise zuletzt fallen lassen. Nun zeichnet sich ein erneuter Anstieg beim Brent-Preis ab – die Lage bleibt unsicher.",
-   "link": "https://www.spiegel.de/wirtschaft/oel-preise-stabilisieren-sich-sich-nach-vortagsverlusten-a-bc31a2d2-29a0-493f-990a-53971fb94289#ref=rss",
-   "date": "2026-11-24T15:08:00.000Z",
-   "source": "DER SPIEGEL",
-   "image": "https://cdn.prod.www.spiegel.de/images/342990ca-43d0-4ffb-82d3-7db92da67497_w520_r2.08_fpx45_fpy44.jpg",
-   "origin": "DER SPIEGEL · Wirtschaft"
   },
   {
    "title": "Adult Man Unsure How To Interact With Crossing Guard",
@@ -27093,16 +27292,6 @@
    "origin": "Der Postillon"
   },
   {
-   "title": "Budderfly to invest $500M to finance and operate municipal energy upgrades",
-   "summary": "The energy-as-a-service company will recoup its investment from savings over a contract’s life. Such agreements have become more common, especially for large institutions like universities and hospitals, one expert said.",
-   "link": "https://www.utilitydive.com/news/budderfly-to-invest-500m-to-finance-and-operate-municipal-energy-upgrades/875320/",
-   "date": "2026-11-20T15:13:48.000Z",
-   "source": "Utility Dive",
-   "author": "Charles Paullin",
-   "image": "https://imgproxy.divecdn.com/GareYTGk_8Lde7ryajvZ0QvDGqOHwek_opW3bdo304w/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9taWRkbGVfc2Nob29sX3NvbGFyLmpwZw==.webp",
-   "origin": "Utility Dive"
-  },
-  {
    "title": "What Makes Notre-Dame Cathedral a Masterpiece of Gothic Architecture",
    "summary": "Most of us remember where we were when we heard that Notre-Dame had burned down. And even upon learning that the most famous of all French cathedrals had been badly damaged rather than completely destroyed, it still felt as if something irreplaceable had been lost. It made no difference whether…",
    "link": "https://www.openculture.com/2026/11/what-makes-notre-dame-cathedral-a-masterpiece-of-gothic-architecture.html",
@@ -27173,6 +27362,44 @@
    "origin": "Open Culture"
   },
   {
+   "title": "Jean-Luc Mélenchon in Berlin: Der alte weiße Hoffnungsträger",
+   "summary": "Jean-Luc Mélenchon ist besonders bei jungen Fran­zö­s*in­nen beliebt. Ein Treffen mit Berlin Insoumise zeigt, wie das auch hierzulande funktioniert. mehr...",
+   "link": "https://taz.de/Jean-Luc-Melenchon-in-Berlin/!6234596/",
+   "date": "2026-11-30T15:02:00.000Z",
+   "source": "taz",
+   "author": "Christian Jakob",
+   "image": "https://taz.de/picture/8896064/948/42665964.jpeg",
+   "origin": "taz"
+  },
+  {
+   "title": "Ukraine Signals Readiness for Ceasefire as Pressure Mounts on Putin",
+   "summary": "US President Donald Trump has described Ukrainian President Volodymyr Zelenskyy's willingness to halt fighting along the current front line as \"progress,\" suggesting a possible point of alignment between Washington and Kyiv as diplomatic efforts to end Russia's war against Ukraine gather pace…",
+   "link": "https://oilprice.com/Geopolitics/Europe/Ukraine-Signals-Readiness-for-Ceasefire-as-Pressure-Mounts-on-Putin.html",
+   "date": "2026-11-30T15:00:00.000Z",
+   "source": "OilPrice.com",
+   "author": "RFE/RL staff",
+   "origin": "OilPrice.com"
+  },
+  {
+   "title": "The Witch of Hadley’s Gravesite in Hadley, Massachusetts",
+   "summary": "Mary “Molly” Webster and her husband, William, lived on Cemetery Road, right behind 29 West Street, across from what had been the town pound. The home in which they lived, referred to as the “town house”, was built on common land in 1679 and was used to house the town’s poorest families. William…",
+   "link": "https://www.atlasobscura.com/places/the-witch-of-hadleys-gravesite",
+   "date": "2026-11-30T15:00:00.000Z",
+   "source": "Atlas Obscura",
+   "image": "https://img.atlasobscura.com/R6B_h22dFnqivIuhttT_uzdsip5CaWj7i8llSPPXo3w/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy81ZmVi/OTkyZC0zYTMwLTQ1/ZWQtYmU3Ny03NDY5/MDE1Y2U0Y2RkZDdh/MGM2YTlhNWFiMjI1/OWNfSU1HXzQxMTYu/anBlZw.jpg",
+   "origin": "Atlas Obscura"
+  },
+  {
+   "title": "Wolfram Weimer spricht von „Mediazid“: Worte, die die Welt nicht braucht",
+   "summary": "Medienminister Weimer beklagt einen „Mediazit“ des Journalismus. Statt komische Worthülsen zu bemühen, sollte er lieber politische Lösungen liefern. mehr...",
+   "link": "https://taz.de/Wolfram-Weimer-spricht-von-Mediazid/!6234487/",
+   "date": "2026-11-30T14:57:00.000Z",
+   "source": "taz",
+   "author": "Ann-Kathrin Leclere",
+   "image": "https://taz.de/picture/8895402/948/42633662.jpeg",
+   "origin": "taz"
+  },
+  {
    "title": "Lethal Injection Eyeballed",
    "summary": "",
    "link": "https://theonion.com/lethal-injection-eyeballed/",
@@ -27184,6 +27411,14 @@
    "origin": "The Onion"
   },
   {
+   "title": "Why grid-scale battery storage locations explode and burn",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObXdUTW5Xd0R2X1ZxZ2QtdFlSYlp6Z3BNZk9qZVkzZmJheFRMbHJZaHhvcVdtNXc3cm1vcmppU0E3MlhuRnFtYktwTkNLWDV1TGg1OWd4UGxVdHFQeUhnMVpDSTZsSzRFYVNGckRSX253LW55NWtUYy15c1hMbHJBUlZsQVB1VVBVemM2MmY2YzdtdlZ5RVpn?oc=5",
+   "date": "2026-11-30T13:37:33.000Z",
+   "source": "The Conversation",
+   "origin": "Google News · Power markets"
+  },
+  {
    "title": "Verstoß gegen Digital Services Act: EU erzwingt Änderungen bei Instagram und Facebook",
    "summary": "Gewalt, Betrug und Co.: Nutzer sollen illegale Inhalte auf den Meta-Plattformen Instagram und Facebook künftig leichter melden können. Was ändert sich konkret? mehr...",
    "link": "https://taz.de/Verstoss-gegen-Digital-Services-Act/!6234594/",
@@ -27191,15 +27426,6 @@
    "source": "taz",
    "image": "https://taz.de/picture/8896031/948/42675450.jpeg",
    "origin": "taz"
-  },
-  {
-   "title": "Egypt’s Gas Sector Remains Attractive Despite Production Drop",
-   "summary": "Investors are still interested in Egypt’s upstream natural gas sector despite the decline in gas production in recent years, Egypt’s former oil minister, Tarek El Molla, told Reuters in comments published on Monday. Oil and gas production in Egypt has been falling in recent years, especially gas…",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Egypts-Gas-Sector-Remains-Attractive-Despite-Production-Drop.html",
-   "date": "2026-11-30T13:30:00.000Z",
-   "source": "OilPrice.com",
-   "author": "Charles Kennedy",
-   "origin": "OilPrice.com"
   },
   {
    "title": "PP y Vox ultiman su Agenda 1930",
@@ -27242,44 +27468,6 @@
    "origin": "El Mundo Today"
   },
   {
-   "title": "European power suppliers call for lower taxes on electricity bills",
-   "summary": "European governments should strip non-energy costs from electricity bills and focus support on energy-poor households instead of intervening broadly in power markets, says Brussels-based industry association Eurelectric.",
-   "link": "https://www.pv-magazine.com/2026/11/30/european-power-suppliers-call-for-lower-taxes-on-electricity-bills/",
-   "date": "2026-11-30T09:30:00.000Z",
-   "source": "pv magazine",
-   "author": "Brian Publicover",
-   "origin": "pv magazine"
-  },
-  {
-   "title": "Americans are mad at utilities, but public-power measures keep failing",
-   "summary": "This story was originally published by Grist . Sign up for Grist’s weekly newsletter here . Climate activists around the country saw this month’s midterm elections as a win. From congressional seats to governors’ mansions to local offices, progressive candidates leveraged voters’ frustration with…",
-   "link": "https://www.canarymedia.com/articles/utilities/public-power-ballot-measures-challenges",
-   "date": "2026-11-30T08:30:00.000Z",
-   "source": "Canary Media",
-   "author": "Vivian La, Jesse Nichols",
-   "image": "https://img.canarymedia.com/content/uploads/FranKorten.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=284f1aa68c43b2c1449270bb6f9ce97a",
-   "imgChecked": true,
-   "origin": "Canary Media"
-  },
-  {
-   "title": "OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota",
-   "summary": "OPEC+ on Sunday decided to keep its oil production target for the first quarter of next year unchanged but failed to agree on further targets based on the reviewed production capacity of each member. The review, launched earlier this year, aimed at improving the accuracy of production targets, but…",
-   "link": "https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html",
-   "date": "2026-11-30T06:35:00.000Z",
-   "source": "OilPrice.com",
-   "author": "Irina Slav",
-   "origin": "OilPrice.com"
-  },
-  {
-   "title": "Oil Prices Head for Monthly Loss Despite Escalating Middle East Tensions",
-   "summary": "Crude oil prices were set for a monthly loss despite a recent rebound that followed an extended decline caused by forecasts of a glut. At the time of writing, Brent crude was trading at $96.31 per barrel, with West Texas Intermediate at $84.14 per barrel. Both were up from lows touched earlier in…",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Monthly-Loss-Despite-Escalating-Middle-East-Tensions.html",
-   "date": "2026-11-30T06:30:00.000Z",
-   "source": "OilPrice.com",
-   "author": "Irina Slav",
-   "origin": "OilPrice.com"
-  },
-  {
    "title": "„Nius“ als Wochenzeitung: Wut-Organ sucht neue Druckerei",
    "summary": "Julian Reichelts „Nius“ will als ganz normale Zeitung erscheinen. Gegen diese Inszenierung gibt es Widerstand, aber auch Unterstützung. mehr...",
    "link": "https://taz.de/Julian-Reichelts-Nius-als-Wochenzeitung-Wer-will-das-drucken/!6234078/",
@@ -27296,15 +27484,6 @@
    "date": "2026-11-30T02:20:03.000Z",
    "source": "West Orlando News",
    "origin": "Google News · Florida Man"
-  },
-  {
-   "title": "Azerbaijan’s Oil Decline Is Changing Europe’s Favourite Barrel",
-   "summary": "Europe-bound loadings of Azeri BTC from Ceyhan are on course to reach a 16-month high of around 480,000 b/d in November, with Italy expected to take roughly 350,000 b/d, or nearly three-quarters of the total. The rise follows a strong October performance of the grade, when its premium to Dated…",
-   "link": "https://oilprice.com/Energy/Crude-Oil/Azerbaijans-Oil-Decline-Is-Changing-Europes-Favourite-Barrel.html",
-   "date": "2026-11-30T00:00:00.000Z",
-   "source": "OilPrice.com",
-   "author": "Natalia Katona",
-   "origin": "OilPrice.com"
   },
   {
    "title": "Florida man 'forcibly inserted' phone up wife’s rectum after she filmed him during argument: cops",
@@ -27437,6 +27616,14 @@
    "author": "Friedrich Küppersbusch",
    "image": "https://taz.de/picture/8893162/948/Kueppersbusch-Interview.jpeg",
    "origin": "taz"
+  },
+  {
+   "title": "Police arrest Florida woman on drug charges, and the shirt she was wearing carried an ironic message: 'Retired Drug Dealer'",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOY3VwUUoyeWg2dHRmd1dSaXJkS19XbDJ0NGR5bDBodGpfclpkVU4wN01haUxxdEoyYnY4Z1RyWDN1S2d3VFZLbTdBVDZ3UHNXTHFLMG9nWV92Vk50U2owNS1iX2Z5N0dIaWdlZUFvOFdVckhpdEVIM1p1d3luaHdJMzcxc1JDVWkzZGVyYng5c0ExVGMyZTM4QlBfNkUwd2R2aGtUOHUxbzJNVFA2NEhRbW56V0dlTGMxQVI4RV9fdVdURFB4VGZ1MS14c3lPSDR3UmpzVGlhZFR4d2twOXJtejkxOEhhRG8?oc=5",
+   "date": "2026-11-29T14:00:00.000Z",
+   "source": "Operation Sports",
+   "origin": "Google News · Florida Man"
   },
   {
    "title": "Juan Amador ist tot: „Kitchen Impossible“-Star gestorben",
@@ -28105,7 +28292,7 @@
    "origin": "Google News · Florida Man"
   },
   {
-   "title": "A South Florida woman accused of posing as an immigration attorney, not providing legal services and stealing from a man was arrested on Monday, authorities said. Now, police are taking a stand and are drawing a line against these types of scams. According to police, Quely Jhoana Maya Guerrero stole from a victim, who was in New York, and lost more than $2,600 in a scam while trying to get immigration documents. #scam #immigration #lawyer #newyork #florida",
+   "title": "A South Florida woman accused of posing as an immigration attorney, not providing legal services and stealing from a man was arrested on Monday, authorities said. Now, police are taking a stand and are drawing a line against these types of scams. Accordin",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVUcyX0VQblB0WWtfNGFENmFORTRxVnFzVjlZRnVvRUx3Ynp6bjM3c1lpbWZHOXhlZUJDbXYtRUNKYzV5SUNMeXgyTW85b0RWMFVWREtjaUR5Nkw4TFR6VnItNFpkTTlZUHA3RE5QMGhWeXhRdGpjdTM2U215cFhkYncwZUd0Zl8zNmVROG5pLWx6MjRGR2puQnB5NXJjcXN6U3lDakNHbXU4RjVUQmdHb21VUDJqcXZwVk55YjhhUmx4NGNHczZmV2lMZzIxdWp2dVlZS29DNlBTVTBSdW1ndw?oc=5",
    "date": "2026-11-25T21:36:01.000Z",
@@ -28177,6 +28364,16 @@
    "source": "Atlas Obscura",
    "image": "https://img.atlasobscura.com/4LesaiZ6APDqv95nL2XO4_wP8xQcfYvo4NBDhuVhZZo/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy83YWQw/NjY2Mi00NTlhLTQ0/NGEtYjcwNi01NTZk/MGI1ZGEyYjc4MTY2/NGVlZmE0NzQxMjYw/Y2Nfa2VybWVzcy10/ZW50LWV4dGVyaW9y/LmpwZw.jpg",
    "origin": "Atlas Obscura"
+  },
+  {
+   "title": "Bill Kaulitz vs. Ordnungsamt Leipzig: Eine Entschuldigung wäre angebracht",
+   "summary": "Es ist das Markenzeichen der Kaulitz-Brüder, arrogant und abgehoben und doch irgendwie charmant zu sein. Aber der Vorfall in Leipzig war eins drüber. mehr...",
+   "link": "https://taz.de/Bill-Kaulitz-stellt-Sachbearbeiter-an-den-Pranger-und-laesst-ihn-ausbuhen--Stadt-Leipzig-kuendigt-juristische-Pruefung-an/!6233005/",
+   "date": "2026-11-25T18:54:00.000Z",
+   "source": "taz",
+   "author": "Carolina Schwarz",
+   "image": "https://taz.de/picture/8885881/948/42638685.jpeg",
+   "origin": "taz"
   },
   {
    "title": "A Florida woman charged with attacking cops after a wedding brawl will face a Montgomery County judge",
@@ -28455,16 +28652,6 @@
    "date": "2026-11-24T18:21:07.000Z",
    "source": "Fox News",
    "origin": "Google News · Florida Man"
-  },
-  {
-   "title": "Give architects proper credit",
-   "summary": "They should be appreciated, as are the creators in other artforms, writes Simon Ricketts Your article ( ‘It’s an architect’s dream’: five beautiful eco buildings around the world, 14 November ) includes an excellent list of buildings, but not one credit is given to the architects personally. A…",
-   "link": "https://www.theguardian.com/artanddesign/2026/nov/24/give-architects-proper-credit",
-   "date": "2026-11-24T17:59:32.000Z",
-   "source": "The Guardian",
-   "author": "Letters",
-   "image": "https://i.guim.co.uk/img/media/c413a930e0c56899fa1ef221bfc4d857bd7a72b2/448_0_2764_2212/master/2764.jpg?width=700&quality=85&auto=format&fit=max&s=0092684ff79e28079cd6058335d70020",
-   "origin": "The Guardian · Art and design"
   },
   {
    "title": "Florida man who called himself an 'elite ranked pedophile' sentenced to 310 years in prison",
@@ -28908,14 +29095,6 @@
    "origin": "Google News · Essen"
   },
   {
-   "title": "Bodycam Files — Florida Man Jumps Into Canal to Escape DeputiesHe punched his neighbor, then jumped in the canal to get away. Deputies just watched and asked, 'What are you doing?'Footage: Flagler County Sheriff's OfficeThe news they skip, daily.#Bo",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNSHVnNkFtbHBwOE5xTGRreXlDRmZxUFBXNU5KNXJweldjcHZYMTl2SEpmMEVYamFrTlpwWTJNbEpaaG5xbVUtT2JEOXZVbDM5WnFvWl9JaHVEcEVsbHhxYlVoYjBwWlh3M3N4UW5oekhmSFdERlBJMVJWUmJPSU5JREdzRGFvVVZ3Ri05ZGVsY1NNNHpEUVgtajNyOHRUTWpaQk5DYWJ1aDc5NjVOelZGR2gxenRSVWRDUkRzTlJzeXljelR3X1RSUGJIQnhrWWFkSlBDYW41a1lRWDRyX09ldU1yVGI0X1hGdkZMaGRaSWJ5YUUzcm5hRnl1Q1NHYTkwTnBEUmRrRzFrVHRXaEhRS3o0X3pjak5vSGx1TWx6U3RERGdPZ0xucUU2VGRGTGEtOV9zanlfSkVBVWtmNnF3NERPWnFiUnJRVTJQc2lCNU1ZR2Z6dEJObzJIb0c5VUIyc3hKTjEyX2l1SU0yTDlCcmlCVXV6ZV9NMzdZTl9XUGlnQjB2TWZHOExZVjBfVW5IQVNmdjJwOXJzNnlTNUVReGhlZmFDZWlJTHNHWU9PTEVNY2s?oc=5",
-   "date": "2026-11-21T20:50:34.000Z",
-   "source": "NewsBreak: Local News & Alerts",
-   "origin": "Google News · Florida Man"
-  },
-  {
    "title": "Weihnachtsmarkt Düsseldorf – diese Nummern an den Hütten sollte jeder kennen",
    "titleEn": "Düsseldorf Christmas Market – Everyone should know these numbers on the stalls",
    "summary": "",
@@ -28952,13 +29131,46 @@
    "origin": "Atlas Obscura"
   },
   {
-   "title": "City Island Nautical Museum in The Bronx, New York",
-   "summary": "It was perhaps inevitable that market-driven land use change would come to City Island; the beauty of the place is immediately apparent. Only a quarter-mile causeway separates the small island from the rest of the Bronx, one of the five boroughs of New York City, and yet City Island can seem a…",
-   "link": "https://www.atlasobscura.com/places/city-island-nautical-museum",
-   "date": "2026-11-20T15:00:00.000Z",
-   "source": "Atlas Obscura",
-   "image": "https://img.atlasobscura.com/_X2KY8UTUpfh-g8XQ6scuDzNuHew_cB8EFdORsIHTLg/rs:fill:300:200:1/g:ce/c:2695:1797:nowe:211:0/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9hM2Q5/MmIyNy03NTQ1LTQz/YmUtODkwYi1mNjkz/YTUwMjk4NDNhYzU3/NDFjNmU1MzY0Mjgy/ZGJfMjAyNDA2MTFf/MTM1ODUyLmpwZw.jpg",
-   "origin": "Atlas Obscura"
+   "title": "Gelehrtenstreit zur Energiewende: Ökonomen gegen Ingenieure im EEG-Streit",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRlFNNWxDOTR5a0kxdDNxZ0ZyaDdlam5CWGtHMFJaNkJ0eWNwQVV3Q3lKNzQwV2trLTFIeHVMQklQUHhIOG50djFmUVVwU1Iyc3pqajhLclh2eXZ4cER4M0xjNXNHUFBWNUlhRkJUdjA5R2RFc1VIV3NKMGI3M0xoVnY2OUhZNXVUYnR6cXlvRTYxazFFNVJMM2h4OGQ3a090MkI2WU1Zd0dGb0hLT0ZDdnRXcF84bS1iRTJ6UkVUNXVmZG5qOXc?oc=5",
+   "date": "2026-11-30T15:13:46.000Z",
+   "source": "FAZ",
+   "origin": "Google News · Energie"
+  },
+  {
+   "title": "Why Do We Exchange Holiday Greeting Cards? The Surprising History Behind the Tradition",
+   "summary": "How an anxious Victorian man with too many friends started the tradition of sending out holiday greeting cards.",
+   "link": "https://www.mentalfloss.com/holidays/christmas/why-exchange-holiday-greeting-cards-surprising-history-tradition?utm_source=RSS",
+   "date": "2026-11-30T15:00:01.000Z",
+   "source": "Mental Floss",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_2208,h_1242,x_0,y_370/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/mentalfloss/01m874x9f0mkf8dmahgq.jpg",
+   "origin": "Mental Floss"
+  },
+  {
+   "title": "Energiewende im Kreis Freudenstadt: Besucher erleben Wärmepumpen im laufenden Betrieb",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcGoxWW43VHpqQjVSdWhXYXVLWjl1UHdIZWc0WFEzZGM5RkxEa0I1QlIteXZ5TUZQNlVISF9ycW9JcmlwYzYwMWYzRVpma3VuenhjOGNLSFFnbW9BWXlnTVZQU20yajg0RGxVNldOdHZRZXphMENOQ1ZzM3FfSDJQQmtuVzB3ZHF6TnNnTnl1SUxJM0hGTlRTbk1PZGU0elhmTXlvd0VjYmFjeTEzTXhlVnJZb0hZOEY4UzFTU2ZZOFliTXVUNWtVcG5VVzFOcUZfWEpDeGhQQmdnX0MzR1B5bTVnSU5uTVVIb1VF?oc=5",
+   "date": "2026-11-30T14:35:05.000Z",
+   "source": "Schwarzwälder Bote",
+   "origin": "Google News · Energie"
+  },
+  {
+   "title": "Kunst, Kultur, Sport: Das bietet der Dezember in Düsseldorf – alle großen Events im Überblick",
+   "titleEn": "Art, culture, sports: What December has to offer in Düsseldorf – an overview of all the major events",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOc2JWUHJRa09xU0pncWNwMWJKUEw0V21qSFFzdkhZWThKZjQ2R2x2TDVsMjY4akV4Si1OM2xCUWN6STByRlFjQ18tQWh3Qml0N2ZGRzY3MWlTdXlTc240OUpzVEcyM0FFekItdVF1b2ZhYTNmdHBrT2hGTVVKTHhzSkNzdVlhVktHMnpSdzBWQTk1emZBX0lBN2FHbTJWUng1cmhuVHVuNTlsQ1gxUU1TbFB6VzVOUEZ6Q3JlVlJCUEZuZERVcEZfVERDZkJyZXA3QzNzbHBPWQ?oc=5",
+   "date": "2026-11-30T14:28:00.000Z",
+   "source": "RP Online",
+   "origin": "Google News · Essen"
+  },
+  {
+   "title": "Europas Gaspreis verdreifacht: USA bauen LNG-Exportkapazität fast aufs Doppelte aus",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdjVnZU9pQTN2Y1U3cmtjYmJsZERxOXJkV3RaNEtOMFRPYmdLUDhMRlR2Qmc0S0w2c1pmN05MSjRfcWtyQmJqZmdmR3RKLVVOUnFCNlItZFFRdGI3RnZBRzlzajNISzAzbV9CTElqYVVvcmc2X2Nzb1U5VWktdHdaVTRMMFVuVkQtZndhM2E0eDlJSktCYV8xUmNaMzNjZTdLTEpQZXdKRnl0R1NIRnZiN1JWY2VJVUhqR1RZSVBMMW40eGJvR3FDdWNjRlR2Mi0wZDBLVGxiTmk?oc=5",
+   "date": "2026-11-30T14:23:52.000Z",
+   "source": "Berliner Zeitung",
+   "origin": "Google News · Energie"
   },
   {
    "title": "Energie wird teurer: So reagieren die Stadtwerke Stendal auf die angekündgite Senkung der Stromsteuer",
@@ -29033,6 +29245,15 @@
    "origin": "Google News · Energie"
   },
   {
+   "title": "Essener Weihnachtsmarkt im Wandel: Mehr als 100 Bilder der letzten Jahrzehnte",
+   "titleEn": "Essen's Christmas Market in Transition: More than 100 Pictures from the Last Decades",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbElURGVQVXAwNURWajhFMTQtU0RmaFdEU1h2ZEJSczIxQS12MHZKSnkxRlJPUkw4aEloWDZnb1c1Rzl0ZkdSQjF5N2RKRzg5Wkk0ZjRSdjlXU0NPZFcwd3VoX21rZmFKMHFDRVdGQmNSZnN3OFA0clZWRTd4SUxtZDhHS3ptUThrQ3kySk1YMGUzR0ZVX2o0c1I5anNfdEdqM1IwU24wM09SVmhMV1NRaG5NZEViemlTQjM3cEQ3QXctRlI3QkRKOA?oc=5",
+   "date": "2026-11-30T07:36:34.000Z",
+   "source": "WAZ | Westdeutsche Allgemeine Zeitung",
+   "origin": "Google News · Essen"
+  },
+  {
    "title": "Strompreis über 600 Euro – Stahlwerk in Riesa stoppt trotz Aufträgen die Produktion",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdUVxSzMzeDgycWN5VkFUMmIyLUJTQjNqRFhhem1SZ1c4NkV0cmJSVzV4WUl3V1ZmMldxajJqRTF4SjQ2bFJnd1REV2sxM096R0lQeUxZU3pKVXlDUElFLUY0X3EzXzJ0Z3R6ZWkyMTdNclBpeHpXSTdJOGw0b3VBSTFpb3FmYzk1czg4c2hPUjZCV0NoeEktUmVXS1owakNhTF9sRU9JS3QxLUpLLU50T2FidWpVeFY5ZDhZNQ?oc=5",
@@ -29041,20 +29262,21 @@
    "origin": "Google News · Energie"
   },
   {
+   "title": "Niederländerin testet Weihnachtsmarkt Essen: Sie hat den perfekten Spar-Tipp",
+   "titleEn": "Dutch woman tries Christmas market food: She has the perfect money-saving tip",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTUc5cXdBS09XSXkwM0tOTldvS3N1d09WaU1XdmtNdV81WndSYm05cXc5cHVqeTBRUlhvM2tyUjBINktwMllTQ3Z0Nm5ZNUhNamY1ekxqandsUkM0aW1MaVJGOGtiS2xYMGg0RFVwNEwtZlM2TzdlQ2JkOFFPMXhTcWgyNWMxV185X0dtSXBERE1fd2FaX3JGb3VtdGRVNXdyc0w1TGU3OFQyaFU?oc=5",
+   "date": "2026-11-30T06:16:21.000Z",
+   "source": "DerWesten",
+   "origin": "Google News · Essen"
+  },
+  {
    "title": "EEG Aigerding – Gemeinsam Energie sparen und die regionale Energiewende gestalten",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaTdlMDZpZUYwMGplOXlyOU9EZEhWU2ZTeFc0cDJkOWNXODdqQ3ppb3A5X0lCVi1EYWxrdEREMUh1VlhaSXh5cTZRTWZmaVhHN0VqSk1oUXgtd1l5cE00THVSd3BOcTVZVDdWNGFmcmJPNTdVbk8zREVkR0NLSkxvSE5YOWREaDRZZ3dNeGhNTUVvVU80SnpjYWlodWFWZjhfalpQV0lMeVRrOVAyOF9qZjR0cjNLazk4XzN6UkE4TzdReVBYemoxcjU4Q2dzMjRUdUdGd1dHeER6MTBFbnhBcHRIaw?oc=5",
    "date": "2026-11-30T06:16:21.000Z",
    "source": "MeinBezirk.at",
    "origin": "Google News · Energie"
-  },
-  {
-   "title": "Niederländerin testet Weihnachtsmarkt Essen: Sie hat den perfekten Spar-Tipp",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTUc5cXdBS09XSXkwM0tOTldvS3N1d09WaU1XdmtNdV81WndSYm05cXc5cHVqeTBRUlhvM2tyUjBINktwMllTQ3Z0Nm5ZNUhNamY1ekxqandsUkM0aW1MaVJGOGtiS2xYMGg0RFVwNEwtZlM2TzdlQ2JkOFFPMXhTcWgyNWMxV185X0dtSXBERE1fd2FaX3JGb3VtdGRVNXdyc0w1TGU3OFQyaFU?oc=5",
-   "date": "2026-11-30T06:16:21.000Z",
-   "source": "DerWesten",
-   "origin": "Google News · Essen"
   },
   {
    "title": "Gaspreise in Deutschland: Wo Heizen jetzt besonders teuer wird",
@@ -29081,6 +29303,14 @@
    "origin": "Google News · Energie"
   },
   {
+   "title": "So entwickeln sich die Strompreise bundesweit und in Bayern",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVTVwQVBrQUN2QVZCX1YzRnlNU0xYemxJMWZvYlI5dnNuRXM3SjFlWkp2WXdkYXNtS09Ob0V6a21UMzVlcjF1ZXU3ZS11Y1VxM2tIZ1N3dFJtN3NGMkhoLWV5OUFjRE9LU1lpcHZjN0NmNWV3NmVnZ1RpSEVoeGZaRlpudlNxZ1dnRlAtU0ZOMmFtNjdLYmF5NmNoVUp3bHpDRkx6a3M1U3hMY0w4NnZ3d1NHZFVVVmtlemNRaE5IS29CLVdpMnI2X055YndlZDRsZEJNcEhncE04QTNTZUFzVy1WUnQ?oc=5",
+   "date": "2026-11-30T05:12:53.000Z",
+   "source": "Augsburger Allgemeine",
+   "origin": "Google News · Energie"
+  },
+  {
    "title": "Energie und Heizen: Halb volle Gasspeicher: Wie sicher ist die Versorgung in Trier?",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcDVRQ1dmdVVDUVpWV2I5b3J1OWQtWnpQWl9rZjVwcU9lSlZ3MzFEQVVQMk9DZkFFQ3FzWXdSTGhhQnpqZ0Q4aTJ2MU5lRHBQdUV1bmkzOU5PbHd2eHgtNjhFaDgwb0stUkFGUWhJUkpNb0FjMVNKNGZrWUQzcWUtMW9USEhFamZDTFBLcGVNT0ZKUzNDMUlfcXhKbHpIWi0xem9CRE1ISnNLc0RuY3FwRWtmazBvc2tNVlh5NGJ6Yw?oc=5",
@@ -29095,6 +29325,15 @@
    "date": "2026-11-30T04:55:00.000Z",
    "source": "t3n",
    "origin": "Google News · Energie"
+  },
+  {
+   "title": "Ruhr Museum: Dauerausstellung",
+   "titleEn": "Ruhr Museum: Permanent Exhibition",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSzBWSWphNWl0MkhKdW1HTEswdG8xdFIzTmdpdnRMdmhkVWRndGdKSWRPQTk2OWlnSkVYVTlrX1NhX1V5S1FEdUswc3ZpYWVnZWIzNFlhTFUzVEJlc2hjNEl6R0EzZFBTU1VrSzlQVk5iS0hDVXVlNEw4ck5aemJVaVhXdU45NFdMaHp6RUIxd2ZELXlZSmFxT29fTjJveUlGSktfVjdneU9adG1kcFN5MlpNdnk4WlYtUW9pUjNyUFhuVVctNzBvOWY5NkVJSWhrQnoyVU53?oc=5",
+   "date": "2026-11-30T04:51:58.000Z",
+   "source": "Visit Essen",
+   "origin": "Google News · Essen"
   },
   {
    "title": "Letztes Puzzleteil der Energiewende? Kraftwerk-Trick gegen Dunkelflauten",
@@ -29277,15 +29516,6 @@
    "origin": "RUHR24 Essen"
   },
   {
-   "title": "Essener Weihnachtsmarkt im Wandel: Mehr als 100 Bilder der letzten Jahrzehnte",
-   "titleEn": "Essen's Christmas Market in Transition: More than 100 Pictures from the Past Decades",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU0Yya0F3LWVYVFhITWpVaVZBV3RXRHNNMmFXVFBuS1RkMlZtWjVrWmJoekVab1R0Q3RqM2NmX1VOSTlFaFhmRm1hT3o4RnBEVDNhcVhteUV1NTROLW9NQl92RWYyVFRNMnphQjRWdFBoZGxLYVE0T1ZSMk5QS2x1cUNKVW90RkNUNEE?oc=5",
-   "date": "2026-11-29T14:00:00.000Z",
-   "source": "WAZ | Westdeutsche Allgemeine Zeitung",
-   "origin": "Google News · Essen"
-  },
-  {
    "title": "Alte Brücke muss weg: Wichtige Straße in Dortmund ist ein ganzes Wochenende dicht",
    "titleEn": "Old bridge has to go: Major road in Dortmund is closed for an entire weekend",
    "summary": "Von Freitagabend bis Montagfrüh ist die B54 im Dortmunder Süden in beide Richtungen gesperrt. Für Fußgänger und Radfahrer bleibt der Umweg bis 2027.",
@@ -29399,15 +29629,6 @@
    "origin": "Google News · Energie"
   },
   {
-   "title": "Ruhr Museum: Dauerausstellung",
-   "titleEn": "Ruhr Museum: Permanent Exhibition",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZ29VdzFjeFVUN3V5Qlo5VEhDQVVsbXRDRWJxUUQzQWhCcmo5cnFfdTJBdWluNDBxWG1pd0Uyd3RCbHRlRzIxVUh0MHlmbEQtX0NpYUJPMkhGMXBhTE5QVFVycEh6aHZ6d0k5Znc4RjBidmpwTEdOZ1Rfc2VzNGJSR0xJQUktZ3JGVnhZc0RlOGtQUlBBR0dKUkQ5bTFaektJZWVhb2ExcXd2WnNPblY3TmM5TjluWGNSVnNsd1RNUjJBVldNR0FOeEpET1N3MFFBTE9iMjhn?oc=5",
-   "date": "2026-11-29T04:56:17.000Z",
-   "source": "Visit Essen",
-   "origin": "Google News · Essen"
-  },
-  {
    "title": "Markt für Rohrreibahlen bis 2035: Wachstum durch Pipeline-Integrität und Energiewende",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUlU1aEc4ZldUWE4zWkEyWVZzeEJJV0RHOUtOU2ExcmxEM1ZtUWpRbjNSaG5mUGZrLUdpYlBRZVdJSEFROWptbTk5Y2NYdlpVSUIxcnJMd3NSNDR3Q1N4MnBTMnpHQVREMzc0WURsMlZfRWNxWUU4b09VMTNEYnFTRWpkcE5BNkIxU1NyU3F5UGM0MlBfbUZmTkNtUm9oQ2JJdHlhY1ZYalp5ZTFGY0FySGRkUm5Qc0w0eHM3UlluX0N6WWxvZWc?oc=5",
@@ -29475,14 +29696,6 @@
    "origin": "Google News · Energie"
   },
   {
-   "title": "So entwickeln sich die Strompreise bundesweit und in Bayern",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeUJubnUtQTJtdFhvdWdUcU9VY1lGX3ZvRWVRU1R3VjIxeW9VazFNbWVrcGYyeVdTY292UU5FUGhMTkw5MWYtaERxMVdVYThvQ2pVSEhNS0Z5S29PTmN2d2U4WVdVM1EycWdfVUFROHB4YUpPNmlSbEZwLTF1aVZfNjJIdWhPTWNZcjF2dVRCWEZmalZ4OXpCdVk5aXJldGxuMEJmYkpyem1sZ2RVTHVRUWFNbXhXUk54cHdFWHA1OGlxeGprdVVMYXN6XzRsYjNCM1diMEs2M1BpVllDc1RJMzBrX1Y?oc=5",
-   "date": "2026-11-28T17:14:29.000Z",
-   "source": "Augsburger Allgemeine",
-   "origin": "Google News · Energie"
-  },
-  {
    "title": "Strompreis vom Gaspreis entkoppeln: Gaskrise in Riesa",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82UkZQWlI3VS05Q0xONVZYSW95Q2NtWTIybGNkVHpLeHBHTUZxSnV0MzhWOV84a25CWkprWU1nZHZOS2t6MDZWa0d5LS1PMzhGeDJ4M20wUEdhUVBKM1ZPSkx6eGszZkVlVWhXM2VLWTR6T1FMelZB?oc=5",
@@ -29513,6 +29726,14 @@
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTE5WbU5vZmJDcE93VHo3ejN6MkQ0QmZvbFd3d0ZTSmFfWXJTYmhqVkpVcV9kbFRaVTBWb1BZZjE2UWRoNllzNE5rSlY2dnNQSjd2QnJZeHBDblRLV0luWjNWX3VkYXF4U011UzhZN0phMXZ0ci1sdGFpWUdYS2JfVFRYcHZYUHhucnB2UlhlcVhfQ09iRE0tSjBrd2ZRR2ZSTVJqTmotWjRNbjhBTGthTw?oc=5",
    "date": "2026-11-28T14:36:14.000Z",
    "source": "FAZ",
+   "origin": "Google News · Energie"
+  },
+  {
+   "title": "Energiemonitor: Schafft Deutschland die Energiewende?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcmZYS1EwRFd5cGs5V0Y5ZHV5bGJCbjZkeDZDMTFCWVcwYXlSM1R1Ym9QUDgtSmo2OXhUQXpoS3NYSTNHU04zc2RfTi1Yb0VaQkdIS1E0UkxhRHB4X2ZfZWpyMkdhWm5XMmlLUjN3NXZTV2NTX1lOamFzbnVPTlRfMC10WGRUMnBJaHBnR0pVd0ZUY1F1djBoYg?oc=5",
+   "date": "2026-11-28T13:51:19.000Z",
+   "source": "DIE ZEIT",
    "origin": "Google News · Energie"
   },
   {
@@ -29557,6 +29778,14 @@
    "origin": "Google News · Essen"
   },
   {
+   "title": "Macchina in panne o gioco: il macaco aiuta l’automobilista",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxTUtvamJPTkF0VTdQNzVITWdSTElTYUE1RlIxcTBZZ2toSTBWTjYxRkpxcDNjS0tuNGVjcWNGOXl1VjBfUlptWndWQm1RVXZtbktKdTBhMUNvaGdBeURaSnliWnJjOVNMWDhpcw?oc=5",
+   "date": "2026-11-28T12:10:17.000Z",
+   "source": "Virgilio",
+   "origin": "Google News · Insolito"
+  },
+  {
    "title": "„Donald Trump hat der Energiewende einen kräftigen Schub gegeben“",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWE91WUJsWW9yeWxsWmRFc09rai1OekwwVTRaZTBqVEpGM3h5SDlfRXJiNWpqUjVhTFZ5VHpCMF9LVV91emxJS3R1SHg3dkl3UEVla0RuUlNFQklGMmplaWltU0VQaXJoQUpOVG1xd19DOHJOaGE5VmtXMEk1ZlBnUzlwbmVvMHJvM1VjbUp0LU1ac0loalZJRXlLR1haUUFIRUZGSjZOMC1Ebm42dTRESnMxTS0zWlF4SUo5OGF0RkRzd3RDWFpHSDQ2M1l0dWZBT3V1SDl3cVBDZw?oc=5",
@@ -29572,14 +29801,6 @@
    "date": "2026-11-28T12:00:00.000Z",
    "source": "Ruhr Nachrichten",
    "origin": "Google News · Essen"
-  },
-  {
-   "title": "Energiemonitor: Schafft Deutschland die Energiewende?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcmZYS1EwRFd5cGs5V0Y5ZHV5bGJCbjZkeDZDMTFCWVcwYXlSM1R1Ym9QUDgtSmo2OXhUQXpoS3NYSTNHU04zc2RfTi1Yb0VaQkdIS1E0UkxhRHB4X2ZfZWpyMkdhWm5XMmlLUjN3NXZTV2NTX1lOamFzbnVPTlRfMC10WGRUMnBJaHBnR0pVd0ZUY1F1djBoYg?oc=5",
-   "date": "2026-11-28T11:51:07.000Z",
-   "source": "DIE ZEIT",
-   "origin": "Google News · Energie"
   },
   {
    "title": "SCHLAGER CAFE 120 Minuten Party am 29.11.2026 in Düsseldorf",
@@ -29616,6 +29837,7 @@
   },
   {
    "title": "Weihnachtsmarkt Bochum 2026 Öffnungszeiten, Eisstockbahn, fliegender Weihnachtsmann & mehr",
+   "titleEn": "Bochum Christmas Market 2026 Opening Hours, Curling Rink, Flying Santa & More",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRkFGSGVRMjlxdDZXb2FlV3pXTFVwb3duTS16Z3VkWEgxSU84ckhYLURCY1oyZEp6VlVHcWIwZmNydVlhUlF6Sm1VRGFWOEFzZnNOMkhhcVBLWkR0S2haMzBhMzBvelF2Ql93YlljSmw3a2gwNGpPUk9YNXI2WHBqNWZyOEpRd2lhRmYxV1J0MHRXUnJYOWNQLUhGQWdTYUEyaWEyS25VMzVqMWVCTm5xbjBISEMtOUt2M1oxekZLcVViTVZaT19DV00yVnVNTEMtQmZaYld5U0ZaS24y?oc=5",
    "date": "2026-11-28T09:00:00.000Z",
@@ -29718,6 +29940,14 @@
    "date": "2026-11-27T14:36:00.000Z",
    "source": "RP Online",
    "origin": "Google News · Essen"
+  },
+  {
+   "title": "Boto: \"Vi racconto una storia curiosa su Gustavo Varela: mi dicevano che...\"",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CNVdFVU9rQ2cyY2pZcE9yVmJOWXNzSUZSMTd6a3hPYWFBU0cyd1V6b2VKaENtQkhqeVh4RnlmRy1PR0kwNjdMbTJPdFp6MHcyR2psTklRb0Fod3ZMbUhweDZZamZ6cWkwS01VWkFyOF_SAXZBVV95cUxNLXp5YmkxeC0tZTFMRHJwcHlZYndVZ1lfU3FlNTNyY3RjdktORjV1S1Bkam00WnZxaE4xVGNrVXJ2Y3VKNTh6T25OS005VG9VWUZYZlE5V0F4eVJELTI5WTRxNURaWWl1cU56Wlp4QTUwNHdiLS13?oc=5",
+   "date": "2026-11-27T14:15:24.000Z",
+   "source": "FC Inter 1908",
+   "origin": "Google News · Insolito"
   },
   {
    "title": "8 Experiences Millennials Had That Gen Z Never Will",
@@ -30562,24 +30792,6 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWUJlQkprOG9ETm5VMXotS21jZlY4ZkJHLUdCVUgxSHdLOHdWcXgtT0pNYW5rOEJRRTZpRGd2enVWVnFUOXk3Z2lhUVpnLXV2Y21KUmNJTjlteXFvVTRKT0pRT0FDdTJLeWlXYXJhczd6bXU0RHJXWDJETFl1N0xYN3JwaC1NRnJJRjlvZnN0TVBacWpvODZFU1JOMnNOUUdvY0tjZHdoSjFicjZhWVdMSGp6ZmgxQ0RGWDkzZ3EweS1CQTdhdXZxcGxzaFE?oc=5",
    "date": "2026-11-20T16:04:00.000Z",
-   "source": "RP Online",
-   "origin": "Google News · Essen"
-  },
-  {
-   "title": "What Does “Reaping” Mean? The Dark History Behind the ‘Hunger Games’ Tradition",
-   "summary": "The word’s origins and the historical inspiration behind the Suzanne Collins’ novels.",
-   "link": "https://www.mentalfloss.com/entertainment/movies/what-reaping-mean-dark-history-behind-hunger-games?utm_source=RSS",
-   "date": "2026-11-20T15:00:03.000Z",
-   "source": "Mental Floss",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5760,h_3240,x_0,y_164/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/mentalfloss/01m7nsb641saxa7d3zf9.jpg",
-   "origin": "Mental Floss"
-  },
-  {
-   "title": "Ranking von „The Times“: Britische Zeitung kürt Düsseldorf zum zweitbesten Weihnachtsmarkt Deutschlands",
-   "titleEn": "Ranking by \"The Times\": British newspaper names Düsseldorf the second-best Christmas market in Germany",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb0owNGF4X04xMUdrR21rc2xFeTdfYjVrQlktcDNzV2JaNVVjWWU4ODN6R2NrVXl1eGtBZFExbDJ6TkJfOGMyQmN2NGx5T01aQ0xaMk01cEZVcEtDS1h6ZXRlRm0weE9OZkZuc2ZVUnAwQ3ltS0NrbkQxb2VwSVpBYVlVZ2dLV0JYaS1YckR1NXhOZGw1R1BpOEJWUWk5elAwRlVLWnJ0RFo0RGtzTXJFV2dhd1NCcnVJRTJJdG9qRE00aThZMk9uRA?oc=5",
-   "date": "2026-11-20T14:31:00.000Z",
    "source": "RP Online",
    "origin": "Google News · Essen"
   }
